@@ -1,0 +1,573 @@
+Car Name,Brand,Price Raw,Fuel Type,Transmission,Engine Raw,Mileage Raw,Seating Capacity,User Rating,Source URL
+BMW 1 Series,Bmw,Rs. 22.80 ,Diesel,Automatic,1995 cc,15 kmpl,5.0,4.3,https://www.carwale.com/bmw-cars/1-series/
+2020 BMW 2 Series Gran Coupe,Bmw,Rs. 41.50 ,Petrol,Automatic,1998 cc,14.8 kmpl,,4.6,https://www.carwale.com/bmw-cars/2-series-gran-coupe-2020-2025/
+BMW 2 Series Gran Coupe,Bmw,Rs. 45.8 Lakh,Petrol,Automatic,1499 cc,16.35 kmpl,5.0,4.8,https://www.carwale.com/bmw-cars/2-series-gran-coupe/
+BMW 3 Series Gran Limousine,Bmw,Rs. 58.90 ,Diesel,Automatic,1998 cc,15.39 kmpl,5.0,4.8,https://www.carwale.com/bmw-cars/3-series-gran-limousine/
+2016 BMW 3 Series GT,Bmw,Rs. 42.50 ,Petrol,Automatic,1998 cc,13.95 kmpl,,4.7,https://www.carwale.com/bmw-cars/3-series-gt-2016-2021/
+BMW 3 Series LWB,Bmw,Rs. 62.7 Lakh,Petrol,Automatic,1998 cc,11.5 kmpl,5.0,4.8,https://www.carwale.com/bmw-cars/3-series/
+BMW 5 Series [2021-2024],Bmw,Rs. 65.38 ,Petrol,Automatic,2993 cc,14.81 kmpl,5.0,4.6,https://www.carwale.com/bmw-cars/5-series-2021-2024/
+BMW 5-Series LWB,Bmw,Rs. 76.60 Lakh,Petrol,Automatic,1998 cc,15.7 kmpl,5.0,4.9,https://www.carwale.com/bmw-cars/5-series-lwb/
+BMW 6 Series Gran Coupe,Bmw,Rs. 1.16 ,Diesel,Automatic,2993 cc,17.54 kmpl,5.0,,https://www.carwale.com/bmw-cars/6-series-gran-coupe/
+BMW 6 Series GT,Bmw,Rs. 71.49 ,Diesel,Automatic,2993 cc,13.31 kmpl,5.0,4.8,https://www.carwale.com/bmw-cars/6-series-gt/
+BMW 7 Series,Bmw,Rs. 1.95 ,Petrol,Automatic,2998 cc,9 kmpl,5.0,5.0,https://www.carwale.com/bmw-cars/7-series/
+BMW 8 Series,Bmw,Rs. 1.31 ,Petrol,Automatic,2998 cc,11.3 kmpl,5.0,4.7,https://www.carwale.com/bmw-cars/8-series/
+Expert Reviews,Bmw,,,,,,,,https://www.carwale.com/bmw-cars/expert-reviews/
+BMW i4,Bmw,Rs. 72.50 ,Electric,Automatic,,,5.0,4.6,https://www.carwale.com/bmw-cars/i4/
+BMW i5 LWB,Bmw,Rs. 79.60 lakh,Electric,Automatic,1998 cc,16 kmpl,4.0,4.3,https://www.carwale.com/bmw-cars/i5-lwb/
+BMW i5,Bmw,Rs. 1.20 Crore,Electric,Automatic,2999 cc,10 kmpl,4.0,4.3,https://www.carwale.com/bmw-cars/i5/
+BMW i7,Bmw,Rs. 1.95 crore,Electric,Automatic,2998 cc,62 kmpl,5.0,5.0,https://www.carwale.com/bmw-cars/i7/
+BMW i8 [2015-2019],Bmw,Rs. 2.62 Crore,Hybrid,Automatic,1499 cc,47.45 kmpl,4.0,5.0,https://www.carwale.com/bmw-cars/i8-2015-2019/
+BMW iX,Bmw,Rs. 1.40 Crore,Electric,Automatic,2998 cc,14 kmpl,5.0,4.7,https://www.carwale.com/bmw-cars/ix/
+BMW iX1 LWB,Bmw,Rs. 52.7 Lakh,Electric,Automatic,1499 cc,16 kmpl,5.0,4.7,https://www.carwale.com/bmw-cars/ix1-lwb/
+BMW iX1,Bmw,Rs. 66.90 Lakh,Electric,Automatic,490 L,,5.0,4.4,https://www.carwale.com/bmw-cars/ix1/
+BMW iX3,Bmw,Rs. 65.00 Lakh,Electric,Automatic,2487 cc,,,4.5,https://www.carwale.com/bmw-cars/ix3/
+2018 BMW M2,Bmw,Rs. 81.80 ,Petrol,Automatic,2979 cc,9.4 kmpl,,4.9,https://www.carwale.com/bmw-cars/m2-2018-2022/
+BMW M2,Bmw,Rs. 1.07 ,Petrol,Automatic,2993 cc,10 kmpl,4.0,4.7,https://www.carwale.com/bmw-cars/m2/
+BMW M3 [2018-2019],Bmw,Rs. 1.30 Crore,Petrol,Automatic,2979 cc,,5.0,4.7,https://www.carwale.com/bmw-cars/m3-2018-2019/
+BMW M3,Bmw,Rs. 3.00 Crore,Electric,,,,,,https://www.carwale.com/bmw-cars/m3/
+2021 BMW M340i,Bmw,Rs. 65.90 ,Petrol,Automatic,2998 cc,11.86 kmpl,,5.0,https://www.carwale.com/bmw-cars/m340i-2021-2022/
+BMW M340i,Bmw,"rs, ",Petrol,Automatic,2998 cc,13.02 kmpl,5.0,1.0,https://www.carwale.com/bmw-cars/m340i/
+2022 BMW M4 Competition,Bmw,Rs. 1.48 ,Petrol,Automatic,2993 cc,9.7 kmpl,,4.8,https://www.carwale.com/bmw-cars/m4-competition-2022-2024/
+BMW M4 CS,Bmw,Rs. 3.00 Lakh,,,,,,,https://www.carwale.com/bmw-cars/m4-cs/
+BMW M4,Bmw,"rs, ",Petrol,Automatic,2993 cc,10 kmpl,4.0,4.9,https://www.carwale.com/bmw-cars/m4/
+BMW M440i,Bmw,Rs. 1.09 Crore,Petrol,Automatic,2998 cc,10.24 kmpl,4.0,4.7,https://www.carwale.com/bmw-cars/m440i/
+2021 BMW M5,Bmw,Rs. 1.74 ,Petrol,Automatic,4395 cc,9.1 kmpl,,4.9,https://www.carwale.com/bmw-cars/m5-2021-2023/
+BMW M5 Touring,Bmw,Rs. 2.70 Crore,Hybrid,Automatic,4395 cc,,,4.7,https://www.carwale.com/bmw-cars/m5-touring/
+BMW M5,Bmw,"rs, ",Hybrid,Automatic,4395 cc,14 kmpl,5.0,4.8,https://www.carwale.com/bmw-cars/m5/
+BMW M6,Bmw,Rs. 1.76 ,Petrol,Automatic,4395 cc,14 kmpl,4.0,4.8,https://www.carwale.com/bmw-cars/m6/
+BMW M8,Bmw,Rs. 2.38 ,Petrol,Automatic,4395 cc,8.01 kmpl,4.0,4.8,https://www.carwale.com/bmw-cars/m8/
+BMW New X5,Bmw,Rs. 1.00 Crore,Petrol,,,,,,https://www.carwale.com/bmw-cars/new-x5/
+BMW Car News,Bmw,Rs. 1.95 Crore,,,,,,,https://www.carwale.com/bmw-cars/news/
+2023 BMW 7 Series,Bmw,Rs. 1.70 ,Petrol,Automatic,2998 cc,12.61 kmpl,,4.8,https://www.carwale.com/bmw-cars/old-generation-7-series-2023/
+2023 BMW i7,Bmw,Rs. 1.95 ,Electric,Automatic,,,,4.9,https://www.carwale.com/bmw-cars/old-generation-i7-2023/
+2020 BMW X6,Bmw,Rs. 1.05 ,Petrol,Automatic,2998 cc,10.3 kmpl,,4.9,https://www.carwale.com/bmw-cars/old-generation-x6-2020/
+Videos,Bmw,,Electric,,,,,,https://www.carwale.com/bmw-cars/videos/
+2020 BMW X1,Bmw,Rs. 41.50 ,Petrol,Automatic,1998 cc,14.8 kmpl,,4.4,https://www.carwale.com/bmw-cars/x1-2020-2023/
+BMW X1 LWB,Bmw,Rs. 49.90 lakh,Petrol,Automatic,1499 cc,15.5 kmpl,5.0,5.0,https://www.carwale.com/bmw-cars/x1-lwb/
+BMW X1,Bmw,Rs. 50.9 Lakh,Petrol,Automatic,1499 cc,16.14 kmpl,5.0,4.5,https://www.carwale.com/bmw-cars/x1/
+2022 BMW X3,Bmw,Rs. 61.90 ,Diesel,Automatic,1998 cc,13.1 kmpl,,4.6,https://www.carwale.com/bmw-cars/x3-2022-2025/
+BMW X3 M,Bmw,Rs. 99.90 Lakh,Petrol,Automatic,2993 cc,13.17 kmpl,5.0,,https://www.carwale.com/bmw-cars/x3-m/
+BMW X3 M40i,Bmw,Rs. 87.70 Lakh,Petrol,Automatic,2998 cc,10.49 kmpl,5.0,4.3,https://www.carwale.com/bmw-cars/x3-m40i/
+BMW X3,Bmw,Rs. 69.9 Lakh,Petrol,Automatic,1998 cc,13.38 kmpl,5.0,4.8,https://www.carwale.com/bmw-cars/x3/
+BMW X4 M40i,Bmw,Rs. 91.00 Lakh,Petrol,Automatic,2998 cc,10.4 kmpl,5.0,4.6,https://www.carwale.com/bmw-cars/x4/
+2019 BMW X5,Bmw,Rs. 73.30 ,Diesel,Automatic,2993 cc,13.38 kmpl,,4.7,https://www.carwale.com/bmw-cars/x5-2019-2023/
+BMW X5 M,Bmw,Rs. 2.08 ,Petrol,Automatic,4395 cc,8.2 kmpl,5.0,4.9,https://www.carwale.com/bmw-cars/x5-m/
+BMW X5,Bmw,Rs. 96.90 Lakh,Petrol,Automatic,2998 cc,12 kmpl,5.0,4.9,https://www.carwale.com/bmw-cars/x5/
+BMW X6,Bmw,Rs. 1.78 Crore,Electric,Automatic,4395 cc,7.89 kmpl,5.0,5.0,https://www.carwale.com/bmw-cars/x6/
+2019 BMW X7,Bmw,Rs. 92.50 Lakh,Diesel,Automatic,2993 cc,13.38 kmpl,,4.8,https://www.carwale.com/bmw-cars/x7-2019-2023/
+BMW X7,Bmw,Rs. 1.31 Crore,Hybrid,Automatic,2993 cc,14.31 kmpl,7.0,4.7,https://www.carwale.com/bmw-cars/x7/
+BMW X8,Bmw,Rs. 5.35 Lakh,,,,,,,https://www.carwale.com/bmw-cars/x8/
+BMW XM,Bmw,Rs. 2.55 Crore,Hybrid,Automatic,4395 cc,61.9 kmpl,5.0,4.7,https://www.carwale.com/bmw-cars/xm/
+BMW Z3,Bmw,Rs. 70.00 Lakh,Petrol,Automatic,,,,4.0,https://www.carwale.com/bmw-cars/z3/
+BMW Z4,Bmw,Rs. 90.50 ,Petrol,Automatic,2998 cc,12.09 kmpl,,4.7,https://www.carwale.com/bmw-cars/z4/
+Honda 0 Alpha,Honda,Rs. 17.00 Lakh,Electric,,,,,,https://www.carwale.com/honda-cars/0-alpha/
+Honda Accord,Honda,Rs. 44.28 Lakh,Hybrid,Automatic,1993 cc,23.1 kmpl,5.0,4.5,https://www.carwale.com/honda-cars/accord/
+2018 Honda Amaze,Honda,Rs. 6.02 ,Diesel,Automatic,1199 cc,19.05 kmpl,,4.2,https://www.carwale.com/honda-cars/amaze-2018-2021/
+Honda Amaze 2nd Gen,Honda,Rs. 7.06 Lakh,Petrol,Automatic,1199 cc,18.6 kmpl,7.0,4.3,https://www.carwale.com/honda-cars/amaze-2nd-gen/
+Honda Amaze,Honda,Rs. 7.74 Lakh,Petrol,Automatic,1199 cc,19.46 kmpl,5.0,4.6,https://www.carwale.com/honda-cars/amaze/
+Honda BR-V,Honda,Rs. 9.61 ,Petrol,Automatic,1498 cc,15.39 kmpl,7.0,4.3,https://www.carwale.com/honda-cars/br-v/
+Honda Brio,Honda,Rs. 4.82 ,Petrol,Automatic,1198 cc,16.5 kmpl,5.0,4.5,https://www.carwale.com/honda-cars/brio/
+Honda City Hybrid eHEV,Honda,Rs. 21.00 Lakh,Hybrid,Automatic,1498 cc,27.1 kmpl,5.0,5.0,https://www.carwale.com/honda-cars/city-hybrid-ehev/
+Honda City,Honda,Rs. 12.1 Lakh,Petrol,Automatic,1498 cc,25.25 kmpl,5.0,4.4,https://www.carwale.com/honda-cars/city/
+Honda Civic,Honda,Rs. 17.95 ,Diesel,Automatic,1799 cc,16.5 kmpl,5.0,4.5,https://www.carwale.com/honda-cars/civic/
+Honda Compact SUV,Honda,Rs. 7.00 Lakh,,,,,,,https://www.carwale.com/honda-cars/compact-suv/
+Honda Concerto,Honda,"Rs. 50,000",Hybrid,Manual,,,5.0,,https://www.carwale.com/honda-cars/concerto/
+Honda CR-V Hybrid,Honda,Rs. 40.00 Lakh,Hybrid,Automatic,,,,,https://www.carwale.com/honda-cars/cr-v-hybrid/
+Honda CR-V,Honda,Rs. 28.34 ,Diesel,Automatic,1997 cc,14.4 kmpl,5.0,4.4,https://www.carwale.com/honda-cars/cr-v/
+Honda CR-X,Honda,Rs. 31.00 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/honda-cars/crx/
+Honda Elevate based three-row SUV,Honda,Rs. 17.00 Lakh,Petrol,Automatic,1490 cc,15.31 kmpl,,4.5,https://www.carwale.com/honda-cars/elevate-based-three-row-suv/
+Honda Elevate EV,Honda,"rs, ",Electric,,,,,,https://www.carwale.com/honda-cars/elevate-ev/
+Honda Elevate,Honda,RS. 11.80 lakh,Petrol,Automatic,1498 cc,27.1 kmpl,5.0,4.8,https://www.carwale.com/honda-cars/elevate/
+Expert Reviews,Honda,,Petrol,Manual,,,,,https://www.carwale.com/honda-cars/expert-reviews/
+Honda Jazz,Honda,Rs. 8.11 ,Diesel,Automatic,1199 cc,16.6 kmpl,5.0,4.4,https://www.carwale.com/honda-cars/jazz/
+Honda Mobilio,Honda,Rs. 7.29 ,Diesel,Manual,1498 cc,17.3 kmpl,7.0,4.1,https://www.carwale.com/honda-cars/mobilio/
+Honda Car News,Honda,Rs. 11.80 Lakh,Hybrid,Automatic,,,,,https://www.carwale.com/honda-cars/news/
+2023 Honda City,Honda,Rs. 11.92 ,Petrol,Automatic,1498 cc,17.8 kmpl,,4.6,https://www.carwale.com/honda-cars/old-generation-city-2023/
+2023 Honda Elevate,Honda,Rs. 11.79 ,Petrol,Automatic,1498 cc,15.31 kmpl,,4.5,https://www.carwale.com/honda-cars/old-generation-elevate-2023/
+Honda Prelude,Honda,Rs. 50.00 Lakh,Electric,,,,,,https://www.carwale.com/honda-cars/prelude/
+Honda Step WGN,Honda,Rs. 7.49 Lakh,,Automatic,,,,,https://www.carwale.com/honda-cars/stepwgn/
+Honda Super One,Honda,Rs. 20.00 Lakh,Electric,,,,,,https://www.carwale.com/honda-cars/super-one/
+Videos,Honda,Rs. 12 Lakh,Hybrid,Automatic,,,,,https://www.carwale.com/honda-cars/videos/
+Honda WR-V,Honda,Rs. 3.00 Lakh,Petrol,,1.0 L,,,,https://www.carwale.com/honda-cars/wr-v/
+Honda ZR-V,Honda,Rs. 47.99 lakh,Hybrid,Automatic,1993 cc,22.80 kmpl,5.0,3.8,https://www.carwale.com/honda-cars/zr-v/
+Hyundai Accent,Hyundai,Rs. 5.24 ,CNG,Manual,1495 cc,11.26 kmpl,5.0,3.8,https://www.carwale.com/hyundai-cars/accent/
+2023 Hyundai Alcazar,Hyundai,Rs. 16.10 ,Petrol,Automatic,1999 cc,14.5 kmpl,7.0,4.6,https://www.carwale.com/hyundai-cars/alcazar-2023-2024/
+Hyundai Alcazar,Hyundai,Rs. 14.51 Lakh,Petrol,Automatic,1482 cc,10 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/alcazar/
+2020 Hyundai Aura,Hyundai,Rs. 6.20 ,Petrol,Automatic,1197 cc,21 kmpl,,4.6,https://www.carwale.com/hyundai-cars/aura-2020-2023/
+Hyundai Aura,Hyundai,Rs. 6 Lakh,CNG,Automatic,1197 cc,20 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/aura/
+Hyundai Bayon,Hyundai,Rs. 9.79 Lakh,Petrol,Automatic,,,,4.8,https://www.carwale.com/hyundai-cars/bayon/
+Hyundai Boulder,Hyundai,Rs. 60.00 Lakh,,,,,,,https://www.carwale.com/hyundai-cars/boulder/
+Hyundai Casper,Hyundai,Rs. 6.00 Lakh,Electric,,,,,,https://www.carwale.com/hyundai-cars/casper/
+2023 Hyundai Creta,Hyundai,Rs. 10.87 Lakh,Petrol,Automatic,1497 cc,16.75 kmpl,,4.7,https://www.carwale.com/hyundai-cars/creta-2023-2024/
+Hyundai Creta Electric,Hyundai,Rs. 18.03 Lakh,Electric,Automatic,2 L,,5.0,4.8,https://www.carwale.com/hyundai-cars/creta-electric/
+Hyundai Creta N Line,Hyundai,Rs. 19.03 Lakh,Petrol,Automatic,1482 cc,20 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/creta-n-line/
+Hyundai Creta,Hyundai,Rs. 10.91 Lakh,Petrol,Automatic,1497 cc,16 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/creta/
+Hyundai Elantra,Hyundai,Rs. 15.90 ,Petrol,Automatic,1999 cc,14.8 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/elantra/
+Hyundai Eon,Hyundai,Rs. 2.96 ,Petrol,Manual,998 cc,20.3 kmpl,5.0,3.9,https://www.carwale.com/hyundai-cars/eon/
+Expert Reviews,Hyundai,,Diesel,Automatic,,,,,https://www.carwale.com/hyundai-cars/expert-reviews/
+Hyundai Exter,Hyundai,Rs. 5.81 Lakh,CNG,Automatic,1197 cc,21 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/exter/
+Hyundai Genesis,Hyundai,Rs. 35.00 Lakh,,Automatic,,,,,https://www.carwale.com/hyundai-cars/genesis/
+Hyundai Getz Prime [2007-2010],Hyundai,Rs. 3.60 ,Petrol,Manual,1493 cc,20 kmpl,5.0,3.9,https://www.carwale.com/hyundai-cars/getzprime20072010/
+2019 Hyundai Grand i10 Nios,Hyundai,Rs. 5.54 ,Petrol,Automatic,1197 cc,21 kmpl,,4.5,https://www.carwale.com/hyundai-cars/grand-i10-nios-2019-2023/
+Hyundai Grand i10 Nios,Hyundai,Rs. 5.6 Lakh,Petrol,Automatic,1197 cc,20 kmpl,5.0,4.5,https://www.carwale.com/hyundai-cars/grand-i10-nios/
+Hyundai Grand i10,Hyundai,Rs. 5.00 ,Petrol,Automatic,1197 cc,17.49 kmpl,5.0,4.3,https://www.carwale.com/hyundai-cars/grand-i10/
+Hyundai i10 [2010-2017],Hyundai,Rs. 3.82 ,Petrol,Automatic,1197 cc,16.95 kmpl,5.0,3.7,https://www.carwale.com/hyundai-cars/i10-2010-2017/
+Hyundai i20 [2012-2014],Hyundai,Rs. 4.88 ,Petrol,Automatic,1396 cc,15.04 kmpl,5.0,3.8,https://www.carwale.com/hyundai-cars/i20-2012-2014/
+2020 Hyundai i20,Hyundai,Rs. 7.19 ,Petrol,Automatic,1197 cc,20.3 kmpl,,4.0,https://www.carwale.com/hyundai-cars/i20-2020-2023/
+Hyundai i20 Active,Hyundai,Rs. 7.13 ,Petrol,Automatic,1396 cc,17.19 kmpl,5.0,4.5,https://www.carwale.com/hyundai-cars/i20-active/
+2021 Hyundai i20 N Line,Hyundai,Rs. 10.19 ,Petrol,Automatic,998 cc,20.2 kmpl,,4.2,https://www.carwale.com/hyundai-cars/i20-n-line-2021-2023/
+Hyundai i20 N Line,Hyundai,Rs. 9.27 Lakh,Petrol,Automatic,998 cc,14.6 kmpl,5.0,4.7,https://www.carwale.com/hyundai-cars/i20-n-line/
+Hyundai i20,Hyundai,Rs. 6 Lakh,Petrol,Automatic,1197 cc,19 kmpl,5.0,4.6,https://www.carwale.com/hyundai-cars/i20/
+Hyundai Ioniq 5,Hyundai,Rs. 55.70 lakh,Electric,Automatic,1984 cc,15 kmpl,5.0,4.0,https://www.carwale.com/hyundai-cars/ioniq-5/
+Hyundai Ioniq 6,Hyundai,Rs. 50.00 Lakh,Electric,,,,,,https://www.carwale.com/hyundai-cars/ioniq-6/
+Hyundai Ioniq 9,Hyundai,Rs. 1.20 Crore,Electric,Automatic,2998 cc,,,4.5,https://www.carwale.com/hyundai-cars/ioniq-9/
+Hyundai mid-size SUV,Hyundai,Rs. 10.00 Lakh,Petrol,,,,,,https://www.carwale.com/hyundai-cars/mid-size-suv/
+Hyundai New i20,Hyundai,Rs. 5.99 Lakh,Petrol,Automatic,1197 cc,,,4.6,https://www.carwale.com/hyundai-cars/new-i20/
+Hyundai New Kona,Hyundai,Rs. 9.00 Lakh,Electric,,2 L,,,,https://www.carwale.com/hyundai-cars/new-kona/
+Hyundai New Santa Fe,Hyundai,Rs. 45.00 Lakh,Hybrid,,,,,4.9,https://www.carwale.com/hyundai-cars/new-santa-fe/
+Hyundai Car News,Hyundai,"Rs. 11,000 ",Hybrid,,,,,,https://www.carwale.com/hyundai-cars/news/
+Hyundai Next-gen Aura,Hyundai,Rs. 6.00 Lakh,Petrol,Automatic,1197 cc,,,4.8,https://www.carwale.com/hyundai-cars/next-gen-aura/
+Hyundai Next-gen Creta,Hyundai,Rs. 11.00 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/hyundai-cars/next-gen-creta/
+Hyundai Next-gen Grand i10 Nios,Hyundai,Rs. 5.60 Lakh,Petrol,Automatic,1197 cc,,,4.5,https://www.carwale.com/hyundai-cars/next-gen-grand-i10-nios/
+2023 Hyundai Exter,Hyundai,Rs. 5.74 ,Petrol,Automatic,1197 cc,19.4 kmpl,,4.7,https://www.carwale.com/hyundai-cars/old-generation-exter-2023/
+2023 Hyundai Ioniq 5,Hyundai,Rs. 46.30 Lakh,Electric,Automatic,,,,4.6,https://www.carwale.com/hyundai-cars/old-generation-ioniq-5-2023/
+2023 Hyundai Verna,Hyundai,Rs. 10.80 ,Petrol,Automatic,1497 cc,18.6 kmpl,,4.7,https://www.carwale.com/hyundai-cars/old-generation-verna-2023/
+Hyundai Palisade,Hyundai,Rs. 40.00 Lakh,Petrol,Automatic,32 L,,,4.7,https://www.carwale.com/hyundai-cars/palisade/
+2014 Hyundai Santa Fe,Hyundai,Rs. 27.93 ,Hybrid,Automatic,,12 kmpl,,4.6,https://www.carwale.com/hyundai-cars/santa-fe-2014-2017/
+Hyundai Santro,Hyundai,Rs. 3.91 ,Petrol,Automatic,1086 cc,20.15 kmpl,5.0,4.3,https://www.carwale.com/hyundai-cars/santro/
+Hyundai Sonata,Hyundai,Rs. 19.46 ,Petrol,Automatic,2359 cc,7 kmpl,5.0,3.9,https://www.carwale.com/hyundai-cars/sonata/
+Hyundai Stargazer,Hyundai,Rs. 9.60 Lakh,Petrol,Automatic,,,,4.8,https://www.carwale.com/hyundai-cars/stargazer/
+Hyundai Staria,Hyundai,Rs. 55.00 Lakh,Electric,,,,,,https://www.carwale.com/hyundai-cars/staria/
+Hyundai sub-compact EV SUV,Hyundai,Rs. 12.00 Lakh,Electric,Automatic,998 cc,,,4.7,https://www.carwale.com/hyundai-cars/sub-compact-ev-suv/
+Hyundai Terracan [2003-2006],Hyundai,Rs. 18.49 Lakh,,Manual,,,,,https://www.carwale.com/hyundai-cars/terracan20032006/
+Hyundai Tucson Facelift,Hyundai,Rs. 29.00 Lakh,Diesel,Automatic,,,,4.8,https://www.carwale.com/hyundai-cars/tucson-facelift/
+2022 Hyundai Tucson,Hyundai,Rs. 27.32 ,Diesel,Automatic,1997 cc,17.5 kmpl,,4.0,https://www.carwale.com/hyundai-cars/tucson/
+2023 Hyundai Venue,Hyundai,Rs. 7.26 ,Petrol,Automatic,1197 cc,17.5 kmpl,,4.6,https://www.carwale.com/hyundai-cars/venue-2023/
+2023 Hyundai Venue N Line,Hyundai,Rs. 11.11 ,Petrol,Automatic,998 cc,18.1 kmpl,,4.8,https://www.carwale.com/hyundai-cars/venue-n-line-2023/
+Hyundai Venue N Line,Hyundai,Rs. 10.66 Lakh,Petrol,Automatic,998 cc,9.20 kmpl,5.0,4.8,https://www.carwale.com/hyundai-cars/venue-n-line/
+Hyundai Venue,Hyundai,Rs. 8.40 lakh,Petrol,Automatic,1197 cc,18.74 kmpl,5.0,4.7,https://www.carwale.com/hyundai-cars/venue/
+Hyundai Verna,Hyundai,Rs. 10.99 Lakh,Petrol,Automatic,1497 cc,7 kmpl,5.0,4.8,https://www.carwale.com/hyundai-cars/verna/
+Videos,Hyundai,Rs 10 Lakh,Electric,Automatic,,,6.0,,https://www.carwale.com/hyundai-cars/videos/
+Hyundai Xcent,Hyundai,Rs. 5.81 ,Diesel,Automatic,1197 cc,16.1 kmpl,5.0,4.2,https://www.carwale.com/hyundai-cars/xcent/
+2023 Kia Carens,Kia,Rs. 10.45 ,Diesel,Automatic,1497 cc,16 kmpl,7.0,4.5,https://www.carwale.com/kia-cars/carens-2023-2024/
+Kia Carens Clavis EV,Kia,Rs. 18.04 Lakh,Electric,Automatic,1497 cc,20 kmpl,7.0,4.8,https://www.carwale.com/kia-cars/carens-clavis-ev/
+Kia Carens Clavis,Kia,"rs, ",Petrol,Automatic,1497 cc,16.66 kmpl,7.0,4.7,https://www.carwale.com/kia-cars/carens-clavis/
+Kia Carens,Kia,Rs. 11.12 Lakh,Petrol,Automatic,1497 cc,15 kmpl,7.0,4.5,https://www.carwale.com/kia-cars/carens/
+2020 Kia Carnival,Kia,Rs. 25.15 Lakh,Diesel,Automatic,2199 cc,13.9 kmpl,7.0,4.4,https://www.carwale.com/kia-cars/carnival-2020-2023/
+Kia Carnival,Kia,Rs. 59.65 Lakh,Diesel,Automatic,2151 cc,14.85 kmpl,7.0,3.1,https://www.carwale.com/kia-cars/carnival/
+Kia EV3,Kia,Rs. 20.00 Lakh,Electric,,,,,,https://www.carwale.com/kia-cars/ev3/
+Kia EV5,Kia,Rs. 30.00 Lakh,Electric,,,,,,https://www.carwale.com/kia-cars/ev5/
+2022 Kia EV6,Kia,Rs. 60.97 ,Electric,Automatic,,,,4.6,https://www.carwale.com/kia-cars/ev6-2022-2025/
+Kia EV6,Kia,Rs. 65.98 Lakh,Electric,Automatic,1995 cc,13 kmpl,5.0,5.0,https://www.carwale.com/kia-cars/ev6/
+Kia EV9,Kia,Rs. 1.3 crore,Electric,Automatic,2998 cc,14 kmpl,6.0,4.5,https://www.carwale.com/kia-cars/ev9/
+Expert Reviews,Kia,,Diesel,Automatic,,,,,https://www.carwale.com/kia-cars/expert-reviews/
+Kia New Sonet,Kia,Rs. 8.00 Lakh,,,,,,,https://www.carwale.com/kia-cars/new-sonet/
+Kia Car News,Kia,Rs. 27.99 Lakh,CNG,Automatic,,,,,https://www.carwale.com/kia-cars/news/
+Kia Old Generation Seltos 2024,Kia,Rs. 10.79 ,Petrol,Automatic,1497 cc,17 kmpl,5.0,4.7,https://www.carwale.com/kia-cars/old-generation-seltos-2024/
+2025 Kia Syros,Kia,Rs. 8.67 ,Diesel,Automatic,998 cc,18.2 kmpl,,4.6,https://www.carwale.com/kia-cars/old-generation-syros-2025/
+Kia Rio,Kia,Rs. 3.00 Lakh,,,,,,,https://www.carwale.com/kia-cars/rio/
+Kia Seltos,Kia,Rs. 11 Lakh,Petrol,Automatic,1497 cc,10.7 kmpl,5.0,4.5,https://www.carwale.com/kia-cars/seltos/
+2024 Kia Sonet,Kia,Rs. 7.99 ,Petrol,Automatic,1197 cc,17.5 kmpl,,4.5,https://www.carwale.com/kia-cars/sonet-2024-2024/
+Kia Sonet,Kia,Rs. 7.41 Lakh,Petrol,Automatic,1197 cc,19.2 kmpl,5.0,4.0,https://www.carwale.com/kia-cars/sonet/
+Kia Sorento,Kia,Rs. 27.99 lakh,Hybrid,Automatic,2151 cc,17.66 kmpl,7.0,5.0,https://www.carwale.com/kia-cars/sorento/
+Kia Syros EV,Kia,Rs. 13.49 lakh,Electric,Automatic,1493 cc,,5.0,3.6,https://www.carwale.com/kia-cars/syros-ev/
+Kia Syros Flex fuel,Kia,Rs. 16.00 Lakh,,,,,,,https://www.carwale.com/kia-cars/syros-flex-fuel/
+Kia Syros,Kia,Rs. 8.42 Lakh,Petrol,Automatic,998 cc,18.2 kmpl,5.0,4.7,https://www.carwale.com/kia-cars/syros/
+Kia Tasman,Kia,Rs. 40.00 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/kia-cars/tasman/
+Videos,Kia,₹5 Lakh,Diesel,Automatic,,,,,https://www.carwale.com/kia-cars/videos/
+Mahindra Alturas G4,Mahindra,Rs. 27.70 ,Diesel,Automatic,2157 cc,11.5 kmpl,7.0,4.7,https://www.carwale.com/mahindra-cars/alturas-g4/
+Mahindra Armada,Mahindra,Rs. 4.68 ,Petrol,Manual,2112 cc,,10.0,4.5,https://www.carwale.com/mahindra-cars/armada/
+Mahindra BE 6 Facelift,Mahindra,Rs. 5.00 Lakh,Electric,,,,,4.7,https://www.carwale.com/mahindra-cars/be-6-facelift/
+Mahindra BE 6 FE 2026,Mahindra,Rs. 6.00 Lakh,Electric,,,,,5.0,https://www.carwale.com/mahindra-cars/be-6-fe-2026/
+Mahindra BE 6 Sporteq,Mahindra,Rs. 19.45 lakh,Electric,Automatic,,,5.0,5.0,https://www.carwale.com/mahindra-cars/be-6-sporteq/
+Mahindra BE.07,Mahindra,Rs. 25.00 Lakh,Electric,,,,,,https://www.carwale.com/mahindra-cars/be07/
+Mahindra BE.09,Mahindra,Rs. 22.00 Lakh,Electric,,,,,,https://www.carwale.com/mahindra-cars/be09/
+2022 Mahindra Bolero,Mahindra,Rs. 7.99 ,Petrol,Automatic,1493 cc,16.7 kmpl,,4.6,https://www.carwale.com/mahindra-cars/bolero-2022/
+Mahindra Bolero 2027,Mahindra,Rs. 10.00 Lakh,Diesel,Automatic,,,7.0,4.7,https://www.carwale.com/mahindra-cars/bolero-2027/
+2022 Mahindra Bolero Neo,Mahindra,Rs. 8.49 ,Diesel,Manual,1493 cc,17.2 kmpl,,4.6,https://www.carwale.com/mahindra-cars/bolero-neo-2022/
+Mahindra Bolero Neo Plus,Mahindra,Rs. 11.39 ,Diesel,Automatic,2184 cc,17 kmpl,9.0,4.7,https://www.carwale.com/mahindra-cars/bolero-neo-plus/
+Mahindra Bolero Neo,Mahindra,Rs. 8.99 Lakh,Diesel,Automatic,1493 cc,16 kmpl,7.0,4.2,https://www.carwale.com/mahindra-cars/bolero-neo/
+Mahindra Bolero,Mahindra,"rs, ",Diesel,Automatic,1493 cc,16 kmpl,7.0,4.6,https://www.carwale.com/mahindra-cars/bolero/
+Mahindra e2o [2014-2016],Mahindra,Rs. 6.17 ,Electric,Automatic,,80 kmpl,,2.7,https://www.carwale.com/mahindra-cars/e2o-2014-2016/
+Mahindra e2o PLUS,Mahindra,Rs. 7.48 ,Electric,Automatic,,,,4.1,https://www.carwale.com/mahindra-cars/e2o-plus/
+Mahindra eKUV100,Mahindra,Rs. 2.00 Lakh,Electric,,,,,,https://www.carwale.com/mahindra-cars/ekuv100/
+Expert Reviews,Mahindra,,Diesel,Automatic,,,,,https://www.carwale.com/mahindra-cars/expert-reviews/
+Mahindra Jeep,Mahindra,Rs. 1.40 ,Diesel,Automatic,2200 cc,8 kmpl,5.0,3.9,https://www.carwale.com/mahindra-cars/jeep/
+Mahindra KUV100 NXT,Mahindra,Rs. 4.96 ,Petrol,Manual,1198 cc,18.15 kmpl,5.0,4.0,https://www.carwale.com/mahindra-cars/kuv100-nxt/
+2018 Mahindra Marazzo,Mahindra,Rs. 10.00 ,Petrol,Manual,1497 cc,17.3 kmpl,7.0,4.7,https://www.carwale.com/mahindra-cars/marazzo-2018-2020/
+Mahindra Marazzo,Mahindra,Rs. 14.06 ,Diesel,Automatic,1497 cc,16.5 kmpl,7.0,4.3,https://www.carwale.com/mahindra-cars/marazzo/
+Mahindra Marshal,Mahindra,Rs. 5.99 ,Petrol,Manual,1.0 L,,,,https://www.carwale.com/mahindra-cars/marshal/
+Mahindra Car News,Mahindra,Rs. 10.32 lakh,,,,,,,https://www.carwale.com/mahindra-cars/news/
+2016 Mahindra NuvoSport,Mahindra,Rs. 7.98 ,Diesel,Automatic,1493 cc,17.4 kmpl,,4.6,https://www.carwale.com/mahindra-cars/nuvosport/
+Mahindra Old Generation XUV700,Mahindra,Rs. 13.45 ,Diesel,Automatic,1997 cc,14.9 kmpl,5.0,4.6,https://www.carwale.com/mahindra-cars/old-generation-xuv700/
+2012 Mahindra Quanto,Mahindra,Rs. 7.03 ,Petrol,Manual,1493 cc,17.1 kmpl,,3.4,https://www.carwale.com/mahindra-cars/quanto-2012-2016/
+Mahindra REVAi,Mahindra,Rs. 3.79 ,Electric,,,65 kmpl,,3.3,https://www.carwale.com/mahindra-cars/revai/
+Mahindra Scorpio 2021,Mahindra,Rs. 10.24 ,Diesel,Manual,2523 cc,14.93 kmpl,7.0,4.6,https://www.carwale.com/mahindra-cars/scorpio-2021/
+Mahindra Scorpio Facelift,Mahindra,Rs. 13.00 Lakh,,,,,,,https://www.carwale.com/mahindra-cars/scorpio-facelift/
+Mahindra Scorpio Lifestyler,Mahindra,Rs. 17.25 Lakh,Diesel,Automatic,2184 cc,,,4.5,https://www.carwale.com/mahindra-cars/scorpio-lifestyler/
+Mahindra Scorpio N Facelift,Mahindra,Rs. 13.69 Lakh,Diesel,Automatic,1997 cc,,5.0,4.7,https://www.carwale.com/mahindra-cars/scorpio-n-facelift/
+Mahindra Scorpio N,Mahindra,Rs. 13.69 lakh,Diesel,Automatic,1997 cc,14.6 kmpl,7.0,4.7,https://www.carwale.com/mahindra-cars/scorpio-n/
+Mahindra Scorpio,Mahindra,Rs. 13.37 Lakh,Diesel,Automatic,2184 cc,15 kmpl,7.0,4.8,https://www.carwale.com/mahindra-cars/scorpio/
+2025 Mahindra Thar,Mahindra,Rs. 10.32 ,Diesel,Automatic,1497 cc,14.25 kmpl,,4.6,https://www.carwale.com/mahindra-cars/thar-2025/
+Mahindra Thar.e,Mahindra,Rs. 20.00 Lakh,Electric,,,,,4.3,https://www.carwale.com/mahindra-cars/thar-electric/
+Mahindra Thar OG,Mahindra,Rs. 10.32 lakh,Diesel,Automatic,1497 cc,10 kmpl,4.0,4.8,https://www.carwale.com/mahindra-cars/thar-og/
+Mahindra Thar Roxx,Mahindra,Rs. 12.52 Lakh,Diesel,Automatic,1997 cc,15.2 kmpl,5.0,4.7,https://www.carwale.com/mahindra-cars/thar-roxx/
+Mahindra TUV300,Mahindra,Rs. 8.59 ,Petrol,Manual,1493 cc,18.49 kmpl,7.0,4.5,https://www.carwale.com/mahindra-cars/tuv300/
+Mahindra Verito Vibe CS,Mahindra,Rs. 6.55 ,Diesel,Manual,1461 cc,20.8 kmpl,5.0,4.1,https://www.carwale.com/mahindra-cars/veritovibecs/
+Videos,Mahindra,₹19.45 Lakh,Diesel,Automatic,,,,,https://www.carwale.com/mahindra-cars/videos/
+Mahindra Vision S Compact SUV,Mahindra,Rs. 10.50 Lakh,Diesel,Manual,1.5 L,,,4.6,https://www.carwale.com/mahindra-cars/vision-s-compact-suv/
+Mahindra Vision S Sub Compact SUV,Mahindra,Rs. 9.30 Lakh,Diesel,,,,,4.7,https://www.carwale.com/mahindra-cars/vision-s-sub-compact-suv/
+Mahindra Vision SXT,Mahindra,Rs. 13.50 Lakh,Hybrid,,,,,,https://www.carwale.com/mahindra-cars/vision-sxt/
+Mahindra Vision T,Mahindra,Rs. 12.50 Lakh,Hybrid,,,,,,https://www.carwale.com/mahindra-cars/vision-t/
+Mahindra Vision X Compact SUV,Mahindra,Rs. 11.00 Lakh,Electric,,,,,4.6,https://www.carwale.com/mahindra-cars/vision-x-compact-suv/
+Mahindra Vision X Sub Compact SUV,Mahindra,Rs. 9.50 Lakh,,,,,,,https://www.carwale.com/mahindra-cars/vision-x-sub-compact-suv/
+Mahindra Voyager,Mahindra,Rs. 5.81 ,,Manual,2118 cc,,,,https://www.carwale.com/mahindra-cars/voyager/
+Mahindra XEV 7e,Mahindra,"Rs. 90,000",Electric,,,,,,https://www.carwale.com/mahindra-cars/xev-7e/
+Mahindra XEV 9e,Mahindra,Rs. 21.9 Lakh,Electric,Automatic,,,5.0,4.7,https://www.carwale.com/mahindra-cars/xev-9e/
+Mahindra XEV 9S,Mahindra,Rs. 20.65 Lakh,Electric,Automatic,2184 cc,16 kmpl,7.0,4.6,https://www.carwale.com/mahindra-cars/xev-9s/
+Mahindra XUV 3XO EV,Mahindra,Rs. 13.89 Lakh,Electric,Automatic,7 L,,5.0,4.7,https://www.carwale.com/mahindra-cars/xuv-3xo-ev/
+Mahindra XUV 3XO,Mahindra,Rs. 7.79 Lakh,Petrol,Automatic,1197 cc,20.1 kmpl,5.0,3.9,https://www.carwale.com/mahindra-cars/xuv-3xo/
+Mahindra XUV 7XO,Mahindra,Rs. 13.99 Lakh,Diesel,Automatic,1997 cc,16 kmpl,7.0,4.5,https://www.carwale.com/mahindra-cars/xuv-7xo/
+Mahindra XUV300 TurboSport,Mahindra,Rs. 9.31 ,Petrol,Manual,1197 cc,18.2 kmpl,5.0,4.7,https://www.carwale.com/mahindra-cars/xuv300-turbosport/
+Mahindra XUV400,Mahindra,Rs. 15.49 Lakh,Petrol,Automatic,998 cc,20 kmpl,5.0,4.0,https://www.carwale.com/mahindra-cars/xuv400/
+Mahindra XUV500,Mahindra,Rs. 12.37 ,Diesel,Automatic,2179 cc,15.1 kmpl,7.0,4.4,https://www.carwale.com/mahindra-cars/xuv500/
+Mahindra Xylo,Mahindra,Rs. 8.86 ,Diesel,Manual,2489 cc,13.9 kmpl,8.0,4.5,https://www.carwale.com/mahindra-cars/xylo/
+Maruti Suzuki 1000 [1990-2000],Maruti Suzuki,Rs. 3.20 ,,Manual,1000 cc,11 kmpl,,4.2,https://www.carwale.com/maruti-suzuki-cars/1000-1990-2000/
+Maruti Suzuki 800 [2008-2014],Maruti Suzuki,Rs. 2.06 ,Petrol,Manual,796 cc,12 kmpl,4.0,4.3,https://www.carwale.com/maruti-suzuki-cars/800-2008-2014/
+Maruti Suzuki A-Star,Maruti Suzuki,Rs. 3.88 ,Petrol,Automatic,998 cc,16.98 kmpl,5.0,3.9,https://www.carwale.com/maruti-suzuki-cars/a-star/
+Maruti Suzuki Alto 800,Maruti Suzuki,Rs. 3.25 ,CNG,Automatic,796 cc,22.03 kmpl,4.0,4.5,https://www.carwale.com/maruti-suzuki-cars/alto-800/
+Maruti Suzuki Alto K10 [2014-2020],Maruti Suzuki,Rs. 3.56 ,Petrol,Automatic,998 cc,24.01 kmpl,4.0,4.4,https://www.carwale.com/maruti-suzuki-cars/alto-k10-2014-2020/
+Maruti Suzuki Alto K10,Maruti Suzuki,Rs. 3.7 Lakh,Petrol,Automatic,998 cc,14.5 kmpl,4.0,4.6,https://www.carwale.com/maruti-suzuki-cars/alto-k10/
+Maruti Suzuki Baleno [1999-2007],Maruti Suzuki,Rs. 6.01 ,Petrol,Automatic,1590 cc,11.2 kmpl,5.0,4.5,https://www.carwale.com/maruti-suzuki-cars/baleno-1999-2007/
+Maruti Suzuki Baleno,Maruti Suzuki,Rs. 6.10 lakh,CNG,Automatic,1197 cc,24.77 kmpl,5.0,2.9,https://www.carwale.com/maruti-suzuki-cars/baleno/
+Maruti Suzuki Brezza,Maruti Suzuki,Rs. 7.40 lakh,Petrol,Automatic,998 cc,19.96 kmpl,5.0,4.9,https://www.carwale.com/maruti-suzuki-cars/brezza/
+2017 Maruti Celerio,Maruti Suzuki,Rs. 4.36 ,Petrol,Automatic,998 cc,22.61 kmpl,,4.4,https://www.carwale.com/maruti-suzuki-cars/celerio-2017-2021/
+Maruti Suzuki Celerio X,Maruti Suzuki,Rs. 4.85 ,Petrol,Automatic,998 cc,22.61 kmpl,5.0,4.5,https://www.carwale.com/maruti-suzuki-cars/celerio-x/
+Maruti Suzuki Celerio,Maruti Suzuki,Rs. 4.7 Lakh,CNG,Automatic,998 cc,18.42 kmpl,5.0,4.1,https://www.carwale.com/maruti-suzuki-cars/celerio/
+Maruti Suzuki Ciaz,Maruti Suzuki,"rs, ",Diesel,Automatic,1462 cc,28.09 kmpl,,4.4,https://www.carwale.com/maruti-suzuki-cars/ciaz/
+2020 Maruti Dzire,Maruti Suzuki,Rs. 6.52 ,Petrol,Automatic,1197 cc,22.8 kmpl,,4.6,https://www.carwale.com/maruti-suzuki-cars/dzire-2020-2024/
+Maruti Suzuki Dzire,Maruti Suzuki,Rs. 6.31 Lakh,CNG,Automatic,1197 cc,25.71 kmpl,5.0,4.8,https://www.carwale.com/maruti-suzuki-cars/dzire/
+Maruti Suzuki e Vitara,Maruti Suzuki,Rs. 16.19 Lakh,Electric,Automatic,2 L,,5.0,4.3,https://www.carwale.com/maruti-suzuki-cars/e-vitara/
+2010 Maruti Eeco,Maruti Suzuki,Rs. 3.54 ,CNG,Manual,1196 cc,16.16 kmpl,5.0,4.4,https://www.carwale.com/maruti-suzuki-cars/eeco-2010-2022/
+Maruti Suzuki Eeco,Maruti Suzuki,Rs. 5.28 Lakh,CNG,Automatic,1197 cc,19.7 kmpl,5.0,4.6,https://www.carwale.com/maruti-suzuki-cars/eeco/
+2018 Maruti Ertiga,Maruti Suzuki,Rs. 8.13 ,Petrol,Automatic,1462 cc,19.01 kmpl,,4.5,https://www.carwale.com/maruti-suzuki-cars/ertiga-2018-2022/
+Maruti Suzuki Ertiga,Maruti Suzuki,Rs. 8.80 lakh,CNG,Automatic,1462 cc,18.01 km/kg,7.0,4.6,https://www.carwale.com/maruti-suzuki-cars/ertiga/
+Maruti Suzuki Esteem,Maruti Suzuki,Rs. 4.44 ,Petrol,Manual,1298 cc,11.3 kmpl,5.0,4.1,https://www.carwale.com/maruti-suzuki-cars/esteem/
+Maruti Suzuki Estilo,Maruti Suzuki,Rs. 3.55 ,Petrol,Manual,998 cc,19 kmpl,5.0,3.7,https://www.carwale.com/maruti-suzuki-cars/estilo/
+Expert Reviews,Maruti Suzuki,,CNG,Automatic,,,,,https://www.carwale.com/maruti-suzuki-cars/expert-reviews/
+Maruti Suzuki Fronx Facelift,Maruti Suzuki,Rs. 7.00 Lakh,Hybrid,,,,,4.3,https://www.carwale.com/maruti-suzuki-cars/fronx-facelift/
+Maruti Suzuki Fronx Flex Fuel,Maruti Suzuki,Rs. 5.00 Lakh,Petrol,Manual,1.0 L,,,,https://www.carwale.com/maruti-suzuki-cars/fronx-flex-fuel/
+Maruti Suzuki Fronx,Maruti Suzuki,"rs, ",Petrol,Automatic,1197 cc,21.5 kmpl,5.0,4.6,https://www.carwale.com/maruti-suzuki-cars/fronx/
+Maruti Suzuki Futuro-E,Maruti Suzuki,Rs. 10.00 Lakh,,,,,,,https://www.carwale.com/maruti-suzuki-cars/futuro-e/
+Maruti Suzuki Grand Vitara [2009-2015],Maruti Suzuki,Rs. 23.71 ,Petrol,Automatic,2393 cc,9 kmpl,5.0,4.0,https://www.carwale.com/maruti-suzuki-cars/grand-vitara-2009-2015/
+Maruti Suzuki Grand Vitara,Maruti Suzuki,Rs. 10.77 Lakh,Petrol,Automatic,1462 cc,27.97 kmpl,5.0,4.5,https://www.carwale.com/maruti-suzuki-cars/grand-vitara/
+Maruti Suzuki Gypsy,Maruti Suzuki,Rs. 6.50 ,Petrol,Manual,1298 cc,11.96 kmpl,8.0,4.5,https://www.carwale.com/maruti-suzuki-cars/gypsy/
+Maruti Suzuki Ignis,Maruti Suzuki,Rs. 5.35 ,Petrol,Automatic,1197 cc,20.85 kmpl,,4.6,https://www.carwale.com/maruti-suzuki-cars/ignis/
+Maruti Suzuki Invicto,Maruti Suzuki,Rs. 24.97 Lakh,Hybrid,Automatic,1987 cc,23 kmpl,7.0,4.5,https://www.carwale.com/maruti-suzuki-cars/invicto/
+Maruti Suzuki Jimny,Maruti Suzuki,Rs. 12.32 lakh,Petrol,Automatic,1462 cc,16.94 kmpl,4.0,3.7,https://www.carwale.com/maruti-suzuki-cars/jimny/
+Maruti Suzuki Kizashi,Maruti Suzuki,Rs. 16.98 ,Petrol,Automatic,2393 cc,8 kmpl,5.0,4.3,https://www.carwale.com/maruti-suzuki-cars/kizashi/
+Maruti Suzuki New Ertiga,Maruti Suzuki,Rs. 10.00 Lakh,,,,,,,https://www.carwale.com/maruti-suzuki-cars/new-ertiga/
+Maruti Suzuki Car News,Maruti Suzuki,"Rs 2,500 ",CNG,Automatic,1.5 L,,,,https://www.carwale.com/maruti-suzuki-cars/news/
+2022 Maruti Baleno,Maruti Suzuki,Rs. 5.99 ,CNG,Automatic,1197 cc,22.33 kmpl,,4.5,https://www.carwale.com/maruti-suzuki-cars/old-generation-baleno-2022/
+2022 Maruti Brezza,Maruti Suzuki,Rs. 8.26 ,Petrol,Automatic,1462 cc,19.32 kmpl,,4.5,https://www.carwale.com/maruti-suzuki-cars/old-generation-brezza-2022/
+Maruti Suzuki Omni,Maruti Suzuki,Rs. 2.08 ,Petrol,Manual,796 cc,10.9 kmpl,2.0,4.4,https://www.carwale.com/maruti-suzuki-cars/omni/
+Maruti Suzuki Ritz,Maruti Suzuki,Rs. 4.51 ,Petrol,Automatic,1248 cc,17.1 kmpl,5.0,4.0,https://www.carwale.com/maruti-suzuki-cars/ritz/
+Maruti Suzuki S Cross,Maruti Suzuki,Rs. 2.00 Lakh,,,,,,,https://www.carwale.com/maruti-suzuki-cars/s-cross/
+2019 Maruti S-Presso,Maruti Suzuki,Rs. 3.86 ,Petrol,Automatic,998 cc,21.53 kmpl,4.0,4.4,https://www.carwale.com/maruti-suzuki-cars/s-presso-2019-2022/
+Maruti Suzuki S-Presso,Maruti Suzuki,Rs. 3.5 Lakh,CNG,Automatic,998 cc,25.3 kmpl,4.0,4.5,https://www.carwale.com/maruti-suzuki-cars/s-presso/
+Maruti Suzuki Seven seat EV MPV YMC,Maruti Suzuki,Rs. 14.00 Lakh,,,,,,,https://www.carwale.com/maruti-suzuki-cars/seven-seat-ev-mpv-ymc/
+Maruti Suzuki Sub-compact SUV,Maruti Suzuki,Rs. 5.50 Lakh,,,,,,4.6,https://www.carwale.com/maruti-suzuki-cars/sub-compact-suv/
+2021 Maruti Swift,Maruti Suzuki,Rs. 5.99 ,CNG,Automatic,1197 cc,22.38 kmpl,,4.5,https://www.carwale.com/maruti-suzuki-cars/swift-2021-2024/
+Maruti Suzuki Swift Dzire [2015-2017],Maruti Suzuki,Rs. 5.44 ,Diesel,Automatic,1248 cc,18.5 kmpl,5.0,4.5,https://www.carwale.com/maruti-suzuki-cars/swift-dzire-2015-2017/
+Maruti Suzuki Swift,Maruti Suzuki,Rs. 5.84 Lakh,CNG,Automatic,1197 cc,24.8 kmpl,5.0,4.6,https://www.carwale.com/maruti-suzuki-cars/swift/
+Maruti Suzuki SX4,Maruti Suzuki,Rs. 7.47 ,Diesel,Manual,1586 cc,16.51 kmpl,5.0,4.0,https://www.carwale.com/maruti-suzuki-cars/sx4/
+Maruti Suzuki Versa,Maruti Suzuki,Rs. 3.63 ,Petrol,Manual,1298 cc,12 kmpl,5.0,4.2,https://www.carwale.com/maruti-suzuki-cars/versa/
+Maruti Suzuki Victoris,Maruti Suzuki,Rs. 10.5 Lakh,Petrol,Automatic,1462 cc,14.78 kmpl,5.0,4.6,https://www.carwale.com/maruti-suzuki-cars/victoris/
+Videos,Maruti Suzuki,Rs. 14.57 Lakh,CNG,Automatic,,,,,https://www.carwale.com/maruti-suzuki-cars/videos/
+Maruti Suzuki Wagon R,Maruti Suzuki,Rs. 4.99 Lakh,Petrol,Automatic,998 cc,19.31 kmpl,5.0,4.5,https://www.carwale.com/maruti-suzuki-cars/wagon-r/
+2019 Maruti Wagon R,Maruti Suzuki,Rs. 4.39 ,Petrol,Automatic,998 cc,22.14 kmpl,,4.5,https://www.carwale.com/maruti-suzuki-cars/wagonr-2019-2022/
+2019 Maruti XL6,Maruti Suzuki,Rs. 10.14 ,Petrol,Automatic,1462 cc,19.01 kmpl,,4.4,https://www.carwale.com/maruti-suzuki-cars/xl6-2019-2022/
+Maruti Suzuki XL6 Facelift,Maruti Suzuki,Rs. 11.52 Lakh,Petrol,Automatic,1462 cc,,,4.5,https://www.carwale.com/maruti-suzuki-cars/xl6-facelift/
+Maruti Suzuki XL6,Maruti Suzuki,Rs. 11.62 Lakh,CNG,Automatic,1462 cc,20.97 kmpl,6.0,4.5,https://www.carwale.com/maruti-suzuki-cars/xl6/
+Maruti Suzuki Zen,Maruti Suzuki,Rs. 3.32 ,Petrol,Manual,993 cc,12.6 kmpl,5.0,4.0,https://www.carwale.com/maruti-suzuki-cars/zen/
+Mercedes-Benz 190,Mercedes Benz,Rs. 41.00 Lakh,Petrol,Automatic,,,5.0,,https://www.carwale.com/mercedes-benz-cars/190/
+Mercedes-Benz 200,Mercedes Benz,Rs. 61.85 ,Diesel,Manual,,,,,https://www.carwale.com/mercedes-benz-cars/200/
+Mercedes-Benz A-Class [2015-2019],Mercedes Benz,Rs. 27.86 ,Petrol,Automatic,2143 cc,15.5 kmpl,4.0,4.7,https://www.carwale.com/mercedes-benz-cars/a-class-2015-2019/
+Mercedes-Benz A-Class Limousine,Mercedes Benz,Rs. 44.46 lakh,Petrol,Automatic,1332 cc,17.5 kmpl,,4.7,https://www.carwale.com/mercedes-benz-cars/a-class-limousine/
+Mercedes-Benz AMG A35,Mercedes Benz,Rs. 58.00 ,Petrol,Automatic,1991 cc,13.3 kmpl,5.0,4.5,https://www.carwale.com/mercedes-benz-cars/amg-a35/
+2021 Mercedes-Benz AMG A45 S,Mercedes Benz,Rs. 92.50 Lakh,Petrol,Automatic,1991 cc,12 kmpl,,,https://www.carwale.com/mercedes-benz-cars/amg-a45-s-2021-2023/
+Mercedes-Benz AMG A45 S,Mercedes Benz,Rs. 87.00 Lakh,Petrol,Automatic,1991 cc,13 kmpl,5.0,4.6,https://www.carwale.com/mercedes-benz-cars/amg-a45-s/
+Mercedes-Benz AMG C 43,Mercedes Benz,Rs. 94.05 Lakh,Petrol,Automatic,1991 cc,13 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/amg-c-43/
+Mercedes-Benz AMG C 63 S E Performance,Mercedes Benz,Rs. 1.91 Crore,Petrol,Automatic,1991 cc,8 kmpl,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/amg-c-63-s-e-performance/
+Mercedes-Benz AMG CLE,Mercedes Benz,Rs. 1.33 Crore,Petrol,Automatic,2999 cc,10 kmpl,4.0,4.9,https://www.carwale.com/mercedes-benz-cars/amg-cle/
+Mercedes-Benz AMG E53 Cabriolet,Mercedes Benz,Rs. 1.23 Crore,Petrol,Automatic,2999 cc,6.5 kmpl,4.0,4.8,https://www.carwale.com/mercedes-benz-cars/amg-e53-cabriolet/
+Mercedes-Benz AMG E53 PHEV,Mercedes Benz,Rs. 1.45 crore,Hybrid,Automatic,2999 cc,,5.0,4.9,https://www.carwale.com/mercedes-benz-cars/amg-e53-phev/
+Mercedes-Benz AMG E53,Mercedes Benz,Rs. 1.06 ,Petrol,Automatic,2999 cc,11.7 kmpl,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/amg-e53/
+Mercedes-Benz AMG EQS,Mercedes Benz,Rs. 2.45 Crore,Electric,Automatic,3996 cc,62 kmpl,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/amg-eqs/
+Mercedes-Benz AMG G-Class,Mercedes Benz,Rs. 3.74 ,Petrol,Automatic,3982 cc,8 kmpl,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/amg-g-class/
+Mercedes-Benz AMG GLA35,Mercedes Benz,Rs. 60.07 Lakh,Petrol,Automatic,1991 cc,20 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/amg-gla35/
+2020 Mercedes-Benz AMG GLC43 Coupe,Mercedes Benz,Rs. 87.00 Lakh,Petrol,Automatic,2996 cc,9.5 kmpl,,4.8,https://www.carwale.com/mercedes-benz-cars/amg-glc43-coupe-2020-2024/
+Mercedes-Benz AMG GLC43 Coupe,Mercedes Benz,Rs. 99.86 Lakh,Petrol,Automatic,1991 cc,,5.0,4.3,https://www.carwale.com/mercedes-benz-cars/amg-glc43-coupe/
+2020 Mercedes-Benz AMG GLE Coupe,Mercedes Benz,Rs. 1.61 ,Petrol,Automatic,2999 cc,9.5 kmpl,,,https://www.carwale.com/mercedes-benz-cars/amg-gle-coupe-2020-2024/
+Mercedes-Benz AMG GLE Coupe,Mercedes Benz,Rs. 1.52 Crore,Petrol,Automatic,2999 cc,8 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/amg-gle-coupe/
+Mercedes-Benz AMG GT 63 S 4Matic Plus,Mercedes Benz,Rs. 2.55 Crore,Petrol,Automatic,3982 cc,8.8 kmpl,5.0,4.9,https://www.carwale.com/mercedes-benz-cars/amg-gt-63-s-4matic-plus/
+Mercedes-Benz AMG GT 63 S E Performance,Mercedes Benz,Rs. 3.27 Crore,Petrol,Automatic,3982 cc,34 kmpl,4.0,4.4,https://www.carwale.com/mercedes-benz-cars/amg-gt-63-s-e-performance/
+Mercedes-Benz AMG GT 63,Mercedes Benz,Rs. 3 Crore,Petrol,Automatic,3982 cc,,2.0,4.9,https://www.carwale.com/mercedes-benz-cars/amg-gt-63/
+Mercedes-Benz AMG GT,Mercedes Benz,Rs. 2.16 ,Petrol,Automatic,3982 cc,8.06 kmpl,2.0,4.8,https://www.carwale.com/mercedes-benz-cars/amg-gt/
+Mercedes-Benz AMG S 63 E Performance,Mercedes Benz,Rs. 3.34 Crore,Petrol,Automatic,3982 cc,34 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/amg-s-63-e-performance/
+Mercedes-Benz AMG SL55 Roadster,Mercedes Benz,Rs. 2.34 Crore,Petrol,Automatic,3982 cc,12 kmpl,4.0,4.9,https://www.carwale.com/mercedes-benz-cars/amg-sl55-roadster/
+Mercedes-Benz B-Class,Mercedes Benz,Rs. 30.10 ,Petrol,Automatic,2143 cc,14.8 kmpl,5.0,4.6,https://www.carwale.com/mercedes-benz-cars/b-class/
+2022 Mercedes-Benz C-Class,Mercedes Benz,Rs. 60.00 ,Petrol,Automatic,1496 cc,17.42 kmpl,,4.5,https://www.carwale.com/mercedes-benz-cars/c-class-2022-2024/
+Mercedes-Benz C-Class Cabriolet,Mercedes Benz,Rs. 64.29 ,Petrol,Automatic,1991 cc,10.6 kmpl,4.0,4.8,https://www.carwale.com/mercedes-benz-cars/c-class-cabriolet/
+Mercedes-Benz C-Class EV,Mercedes Benz,Rs. 80.00 Lakh,Electric,,,,,,https://www.carwale.com/mercedes-benz-cars/c-class-ev/
+Mercedes-Benz C-Class,Mercedes Benz,Rs. 61.2 Lakh,Hybrid,Automatic,1993 cc,14.65 kmpl,5.0,4.6,https://www.carwale.com/mercedes-benz-cars/c-class/
+Mercedes-Benz C-Coupe,Mercedes Benz,Rs. 75.00 Lakh,Petrol,Automatic,3982 cc,9.26 kmpl,4.0,4.5,https://www.carwale.com/mercedes-benz-cars/c-coupe/
+Mercedes-Benz CLA 2026,Mercedes Benz,Rs. 7.99 Lakh,Electric,,,,,,https://www.carwale.com/mercedes-benz-cars/cla-2026/
+Mercedes-Benz CLA EV,Mercedes Benz,Rs. 55 lakh,Electric,Automatic,1950 cc,,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/cla-ev/
+Mercedes-Benz CLE Cabriolet,Mercedes Benz,Rs. 1.15 Crore,Petrol,Automatic,1999 cc,10 kmpl,4.0,4.8,https://www.carwale.com/mercedes-benz-cars/cle-cabriolet/
+Mercedes-Benz CLK,Mercedes Benz,Rs. 31.43 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/mercedes-benz-cars/clk/
+Mercedes-Benz CLS,Mercedes Benz,Rs. 84.70 ,Diesel,Automatic,1950 cc,16.13 kmpl,5.0,4.3,https://www.carwale.com/mercedes-benz-cars/cls/
+Mercedes-Benz E-Class All Terrain,Mercedes Benz,Rs. 75.00 ,Diesel,Automatic,1950 cc,12.06 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/e-class-all-terrain/
+Mercedes-Benz E-Class Cabriolet,Mercedes Benz,Rs. 77.26 Lakh,Petrol,Automatic,2996 cc,,4.0,5.0,https://www.carwale.com/mercedes-benz-cars/e-class-cabriolet/
+Mercedes-Benz E-Class,Mercedes Benz,Rs. 81.5 Lakh,Hybrid,Automatic,1999 cc,16 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/e-class/
+Mercedes-Benz EQA,Mercedes Benz,Rs. 67.20 Lakh,Electric,Automatic,,,5.0,,https://www.carwale.com/mercedes-benz-cars/eqa/
+Mercedes-Benz EQB,Mercedes Benz,Rs. 72.20 ,Electric,Automatic,,,,4.4,https://www.carwale.com/mercedes-benz-cars/eqb/
+Mercedes-Benz EQC,Mercedes Benz,Rs. 99.51 Lakh,Electric,Automatic,,,5.0,4.5,https://www.carwale.com/mercedes-benz-cars/eqc/
+Mercedes-Benz EQE SUV,Mercedes Benz,Rs. 1.41 Crore,Electric,Automatic,2999 cc,,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/eqe-suv/
+Mercedes-Benz EQS SUV,Mercedes Benz,Rs. 1.34 ,Electric,Automatic,2999 cc,14 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/eqs-suv/
+Mercedes-Benz EQS,Mercedes Benz,Rs. 1.30 Crore,Electric,Automatic,2999 cc,,5.0,4.7,https://www.carwale.com/mercedes-benz-cars/eqs/
+Expert Reviews,Mercedes Benz,,Electric,,,,,,https://www.carwale.com/mercedes-benz-cars/expert-reviews/
+2018 Mercedes-Benz G-Class,Mercedes Benz,Rs. 1.50 ,Diesel,Automatic,2925 cc,9.3 kmpl,,4.8,https://www.carwale.com/mercedes-benz-cars/g-class-2018-2023/
+Mercedes-Benz G-Class Electric,Mercedes Benz,Rs. 3.1 Crore,Electric,Automatic,3982 cc,34 kmpl,5.0,4.9,https://www.carwale.com/mercedes-benz-cars/g-class-electric/
+Mercedes-Benz G-Class,Mercedes Benz,Rs. 2.9 Crore,Diesel,Automatic,2989 cc,7 kmpl,5.0,4.7,https://www.carwale.com/mercedes-benz-cars/g-class/
+Mercedes-Benz GL,Mercedes Benz,Rs. 77.68 Lakh,Petrol,Automatic,5461 cc,10 kmpl,7.0,4.0,https://www.carwale.com/mercedes-benz-cars/gl/
+2021 Mercedes-Benz GLA,Mercedes Benz,Rs. 48.50 ,Diesel,Automatic,1332 cc,17.4 kmpl,7.0,4.6,https://www.carwale.com/mercedes-benz-cars/gla-2021-2024/
+Mercedes-Benz GLA,Mercedes Benz,Rs. 51.8 Lakh,Petrol,Automatic,1332 cc,15 kmpl,5.0,4.7,https://www.carwale.com/mercedes-benz-cars/gla/
+Mercedes-Benz GLB [2022-2025],Mercedes Benz,Rs. 63.80 ,Diesel,Automatic,1950 cc,18 kmpl,7.0,4.8,https://www.carwale.com/mercedes-benz-cars/glb-2022-2025/
+2023 Mercedes-Benz GLC,Mercedes Benz,Rs. 74.45 ,Petrol,Automatic,1999 cc,14.72 kmpl,,4.7,https://www.carwale.com/mercedes-benz-cars/glc-2023-2024/
+Mercedes-Benz GLC Coupe,Mercedes Benz,Rs. 72.46 ,Petrol,Automatic,1991 cc,12.7 kmpl,5.0,4.9,https://www.carwale.com/mercedes-benz-cars/glc-coupe/
+Mercedes-Benz GLC EV,Mercedes Benz,Rs. 80.00 Lakh,Electric,Automatic,1999 cc,,,4.7,https://www.carwale.com/mercedes-benz-cars/glc-ev/
+Mercedes-Benz GLC,Mercedes Benz,Rs. 77 Lakh,Petrol,Automatic,1993 cc,10.5 kmpl,5.0,4.7,https://www.carwale.com/mercedes-benz-cars/glc/
+2020 Mercedes-Benz GLE,Mercedes Benz,Rs. 91.20 Lakh,Diesel,Automatic,1950 cc,14 kmpl,7.0,4.6,https://www.carwale.com/mercedes-benz-cars/gle-2020-2023/
+Mercedes-Benz GLE Coupe [2016-2020],Mercedes Benz,Rs. 91.49 Lakh,Petrol,Automatic,2999 cc,10.75 kmpl,5.0,4.6,https://www.carwale.com/mercedes-benz-cars/gle-coupe-2016-2020/
+Mercedes-Benz GLE,Mercedes Benz,Rs. 100.00 Lakh,Hybrid,Automatic,2999 cc,11 kmpl,5.0,4.6,https://www.carwale.com/mercedes-benz-cars/gle/
+2020 Mercedes-Benz GLS,Mercedes Benz,Rs. 1.21 ,Diesel,Automatic,2999 cc,10.1 kmpl,,4.5,https://www.carwale.com/mercedes-benz-cars/gls-2020-2024/
+Mercedes-Benz GLS,Mercedes Benz,Rs. 1.38 ,Diesel,Automatic,2999 cc,11 kmpl,7.0,4.6,https://www.carwale.com/mercedes-benz-cars/gls/
+Mercedes-Benz Maybach EQS SUV,Mercedes Benz,Rs. 2.40 ,Electric,Automatic,4395 cc,62 kmpl,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/maybach-eqs-suv/
+2021 Mercedes-Benz Maybach GLS,Mercedes Benz,Rs. 2.92 ,Petrol,Automatic,3982 cc,8.5 kmpl,,4.8,https://www.carwale.com/mercedes-benz-cars/maybach-gls-2021-2024/
+Mercedes-Benz Maybach GLS,Mercedes Benz,Rs. 2.75 ,Hybrid,Automatic,3982 cc,10 kmpl,5.0,4.7,https://www.carwale.com/mercedes-benz-cars/maybach-gls/
+Mercedes-Benz Maybach S-Class,Mercedes Benz,Rs. 3.35 crore,Hybrid,Automatic,2998 cc,34.48 kmpl,5.0,4.8,https://www.carwale.com/mercedes-benz-cars/maybach-s-class/
+Mercedes-Benz Maybach SL 680,Mercedes Benz,Rs. 4.3 Crore,Petrol,Automatic,3982 cc,,2.0,4.6,https://www.carwale.com/mercedes-benz-cars/maybach-sl-680/
+Mercedes-Benz MB-Class,Mercedes Benz,Rs. 25.00 ,Diesel,Automatic,,,6.0,,https://www.carwale.com/mercedes-benz-cars/mbclass/
+Mercedes-Benz M-Class,Mercedes Benz,Rs. 56.74 Lakh,Diesel,Automatic,5461 cc,9 kmpl,5.0,4.6,https://www.carwale.com/mercedes-benz-cars/mclass/
+Mercedes-Benz New GLE,Mercedes Benz,Rs. 97.00 Lakh,,,,,,,https://www.carwale.com/mercedes-benz-cars/new-gle/
+Mercedes-Benz New GLS,Mercedes Benz,Rs. 1.28 Crore,,,,,,,https://www.carwale.com/mercedes-benz-cars/new-gls/
+Mercedes-Benz Car News,Mercedes Benz,Rs. 3.35 crore,Electric,,,,,,https://www.carwale.com/mercedes-benz-cars/news/
+2022 Mercedes-Benz Maybach S-Class,Mercedes Benz,Rs. 2.69 ,Petrol,Automatic,3982 cc,9.8 kmpl,,4.7,https://www.carwale.com/mercedes-benz-cars/old-generation-maybach-s-class-2022/
+2021 Mercedes-Benz S-Class,Mercedes Benz,Rs. 1.71 ,Diesel,Automatic,2925 cc,12.82 kmpl,,4.5,https://www.carwale.com/mercedes-benz-cars/old-generation-s-class-2021/
+Mercedes-Benz R-Class,Mercedes Benz,Rs. 60.23 ,Diesel,Automatic,3496 cc,6 kmpl,7.0,3.0,https://www.carwale.com/mercedes-benz-cars/rclass/
+Mercedes-Benz S-Class Cabriolet,Mercedes Benz,Rs. 2.33 Crore,Petrol,Automatic,4663 cc,,4.0,,https://www.carwale.com/mercedes-benz-cars/s-class-cabriolet/
+Mercedes-Benz S-Class,Mercedes Benz,Rs. 2.20 crore,Petrol,Automatic,2999 cc,32.3 kmpl,5.0,5.0,https://www.carwale.com/mercedes-benz-cars/s-class/
+Mercedes-Benz S-Coupe,Mercedes Benz,Rs. 1.98 ,Petrol,Automatic,5461 cc,7.75 kmpl,4.0,5.0,https://www.carwale.com/mercedes-benz-cars/s-coupe/
+Mercedes-Benz SDL,Mercedes Benz,Rs. 2.44 Lakh,,,,,,,https://www.carwale.com/mercedes-benz-cars/sdl/
+Mercedes-Benz SL,Mercedes Benz,Rs. 99.94 Lakh,Petrol,Automatic,3498 cc,,5.0,,https://www.carwale.com/mercedes-benz-cars/sl/
+Mercedes-Benz SLC,Mercedes Benz,Rs. 82.86 Lakh,Petrol,Automatic,2996 cc,,2.0,4.7,https://www.carwale.com/mercedes-benz-cars/slc/
+Mercedes-Benz SLK,Mercedes Benz,Rs. 79.60 Lakh,Petrol,Automatic,5461 cc,11.11 kmpl,2.0,4.3,https://www.carwale.com/mercedes-benz-cars/slk/
+Mercedes-Benz V-Class [2025],Mercedes Benz,Rs. 30.00 Lakh,Petrol,Automatic,1999 cc,,7.0,,https://www.carwale.com/mercedes-benz-cars/v-class-2025/
+Mercedes-Benz V-Class,Mercedes Benz,Rs. 1.40 crore,Hybrid,Automatic,1951 cc,19 kmpl,6.0,4.4,https://www.carwale.com/mercedes-benz-cars/v-class/
+Mercedes-Benz Viano,Mercedes Benz,Rs. 40.00 Lakh,Petrol,Automatic,,,7.0,,https://www.carwale.com/mercedes-benz-cars/viano/
+Videos,Mercedes Benz,Rs 1.32 crore,Electric,,,,,,https://www.carwale.com/mercedes-benz-cars/videos/
+Mercedes-Benz W123,Mercedes Benz,Rs. 25.68 Lakh,Petrol,Automatic,1598 cc,,,5.0,https://www.carwale.com/mercedes-benz-cars/w123/
+MG 4,Mg,"Rs. 90,000",,,,,,,https://www.carwale.com/mg-cars/4/
+MG 5 Estate,Mg,Rs. 1.00 Lakh,,,,,,,https://www.carwale.com/mg-cars/5-estate/
+MG 6,Mg,Rs. 5.00 Lakh,Electric,,,,,,https://www.carwale.com/mg-cars/6/
+MG Astor Facelift,Mg,Rs. 11.00 Lakh,Hybrid,Automatic,,,,,https://www.carwale.com/mg-cars/astor-facelift/
+MG Astor,Mg,Rs. 9.79 Lakh,Petrol,Automatic,1498 cc,8 kmpl,5.0,4.3,https://www.carwale.com/mg-cars/astor/
+MG Comet EV,Mg,"rs, ",Electric,Automatic,1197 cc,25 kmpl,4.0,4.4,https://www.carwale.com/mg-cars/comet-ev/
+MG Cyberster,Mg,Rs. 82.5 Lakh,Electric,Automatic,1984 cc,16 kmpl,2.0,4.7,https://www.carwale.com/mg-cars/cyberster/
+MG eHS,Mg,Rs. 10.00 Lakh,,,,,,,https://www.carwale.com/mg-cars/ehs/
+MG eRX5,Mg,Rs. 10.00 Lakh,Electric,,,,,,https://www.carwale.com/mg-cars/erx5/
+MG Euniq 7,Mg,Rs. 9.50 Lakh,,,,,,,https://www.carwale.com/mg-cars/euniq-7/
+Expert Reviews,Mg,,,,,,,,https://www.carwale.com/mg-cars/expert-reviews/
+MG Gloster,Mg,Rs. 32.60 ,Diesel,Automatic,1996 cc,13.27 kmpl,7.0,4.2,https://www.carwale.com/mg-cars/gloster/
+MG Hector Plus,Mg,Rs. 17.29 Lakh,Petrol,Automatic,1451 cc,16 kmpl,7.0,4.6,https://www.carwale.com/mg-cars/hector-plus/
+MG Hector Tomahawk EV,Mg,Rs. 19.49 lakh,Electric,Automatic,1451 cc,,7.0,4.5,https://www.carwale.com/mg-cars/hector-tomahawk-ev/
+MG Hector Tomahawk PHEV,Mg,Rs. 25.69 lakh,Hybrid,Automatic,1451 cc,19 kmpl,7.0,5.0,https://www.carwale.com/mg-cars/hector-tomahawk/
+MG Hector,Mg,Rs. 11.99 Lakh,Petrol,Automatic,1451 cc,8.8 kmpl,5.0,4.6,https://www.carwale.com/mg-cars/hector/
+MG IM6,Mg,Rs. 60.00 Lakh,Electric,Automatic,1995 cc,,,5.0,https://www.carwale.com/mg-cars/im6/
+MG M9,Mg,Rs. 79.95 Lakh,Electric,Automatic,2487 cc,19 kmpl,7.0,4.6,https://www.carwale.com/mg-cars/m9/
+MG Majestor,Mg,Rs. 42.49 Lakh,Diesel,Automatic,1996 cc,,7.0,4.5,https://www.carwale.com/mg-cars/majestor/
+MG Marvel R,Mg,Rs. 5.90 Lakh,,,,,,,https://www.carwale.com/mg-cars/marvel-r/
+MG Car News,Mg,Rs. 6 Lakh,Hybrid,,,,,,https://www.carwale.com/mg-cars/news/
+2023 MG Hector,Mg,Rs. 14.00 ,Petrol,Automatic,1451 cc,14.75 kmpl,5.0,4.6,https://www.carwale.com/mg-cars/old-generation-hector-2023/
+2023 MG Hector Plus,Mg,Rs. 16.05 Lakh,Diesel,Automatic,1956 cc,16.6 kmpl,7.0,4.5,https://www.carwale.com/mg-cars/old-generation-hector-plus-2023/
+Videos,Mg,Rs. 9.99 Lakh,Electric,,,,,,https://www.carwale.com/mg-cars/videos/
+MG Windsor EV,Mg,Rs. 14.7 Lakh,Electric,Automatic,,,5.0,4.4,https://www.carwale.com/mg-cars/windsor-ev/
+2020 MG ZS EV,Mg,Rs. 20.88 ,Electric,Automatic,,,,4.3,https://www.carwale.com/mg-cars/zs-ev-2020-2022/
+MG ZS EV,Mg,Rs. 17.99 Lakh,Electric,Automatic,1498 cc,,5.0,4.2,https://www.carwale.com/mg-cars/zs-ev/
+Renault Boreal (Bigster),Renault,Rs. 13.00 Lakh,Petrol,Automatic,1.5 L,,,4.8,https://www.carwale.com/renault-cars/boreal-bigster/
+Renault Bridger,Renault,Rs. 6.00 Lakh,Hybrid,Automatic,,,,,https://www.carwale.com/renault-cars/bridger/
+Renault Captur,Renault,Rs. 9.50 ,Diesel,Automatic,1498 cc,13.87 kmpl,5.0,4.2,https://www.carwale.com/renault-cars/captur/
+Renault Duster,Renault,"rs, ",Petrol,Automatic,999 cc,19.41 kmpl,5.0,4.6,https://www.carwale.com/renault-cars/duster/
+Expert Reviews,Renault,,Petrol,Automatic,1.0 L,,,,https://www.carwale.com/renault-cars/expert-reviews/
+Renault Fluence [2014-2017],Renault,Rs. 15.00 ,Diesel,Manual,1461 cc,17 kmpl,5.0,2.9,https://www.carwale.com/renault-cars/fluence-2014-2017/
+2023 Renault Kiger,Renault,Rs. 6.00 ,CNG,Automatic,999 cc,20.16 kmpl,,4.5,https://www.carwale.com/renault-cars/kiger-2023-2025/
+Renault Kiger,Renault,Rs. 5.81 Lakh,Petrol,Automatic,999 cc,10.5 kmpl,5.0,4.5,https://www.carwale.com/renault-cars/kiger/
+Renault Koleos [2014-2017],Renault,Rs. 23.92 ,Diesel,Automatic,1995 cc,13 kmpl,5.0,3.8,https://www.carwale.com/renault-cars/koleos-2014-2017/
+Renault Kwid EV,Renault,Rs. 8.00 Lakh,Electric,,200 L,,,,https://www.carwale.com/renault-cars/kwid-ev/
+Renault Kwid,Renault,Rs. 4.53 Lakh,CNG,Automatic,999 cc,21.7 kmpl,5.0,4.3,https://www.carwale.com/renault-cars/kwid/
+Renault Lodgy,Renault,Rs. 8.84 ,Diesel,Manual,1461 cc,20.45 kmpl,7.0,3.8,https://www.carwale.com/renault-cars/lodgy/
+Renault Megane,Renault,Rs. 24.25 Lakh,Petrol,,,,,,https://www.carwale.com/renault-cars/megane/
+Renault Car News,Renault,Rs. 7.84 Lakh,Petrol,,,,,,https://www.carwale.com/renault-cars/news/
+Renault Old Generation Duster [2020-2022],Renault,Rs. 8.59 ,Petrol,Automatic,1498 cc,14.19 kmpl,,4.2,https://www.carwale.com/renault-cars/old-generation-duster-2020-2022/
+2023 Renault Kwid,Renault,Rs. 4.30 Lakh,CNG,Automatic,999 cc,21.5 km/kg,,4.4,https://www.carwale.com/renault-cars/old-generation-kwid-2023/
+Renault Pulse [2015-2017],Renault,Rs. 5.10 ,Diesel,Automatic,1461 cc,18.1 kmpl,5.0,4.1,https://www.carwale.com/renault-cars/pulse-2015-2017/
+Renault Scala [2012-2017],Renault,Rs. 7.60 ,Petrol,Automatic,1498 cc,15.8 kmpl,5.0,3.7,https://www.carwale.com/renault-cars/scala-2012-2017/
+Renault Scenic,Renault,Rs. 8.00 Lakh,Electric,,1.0 L,,,,https://www.carwale.com/renault-cars/scenic/
+2023 Renault Triber,Renault,Rs. 6.00 ,CNG,Automatic,999 cc,19 kmpl,7.0,4.5,https://www.carwale.com/renault-cars/triber-2023-2025/
+Renault Triber,Renault,Rs. 5.81 Lakh,Petrol,Automatic,999 cc,21 kmpl,7.0,4.6,https://www.carwale.com/renault-cars/triber/
+Videos,Renault,₹10 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/renault-cars/videos/
+Skoda Elroq,Skoda,Rs. 25.00 Lakh,Electric,,,,,,https://www.carwale.com/skoda-cars/elroq/
+Skoda Enyaq,Skoda,Rs. 50.00 Lakh,Electric,Automatic,1984 cc,,,4.0,https://www.carwale.com/skoda-cars/enyaq/
+Skoda Epiq,Skoda,Rs. 21.00 Lakh,Electric,Automatic,,,,4.0,https://www.carwale.com/skoda-cars/epiq/
+Expert Reviews,Skoda,,,Automatic,,,,,https://www.carwale.com/skoda-cars/expert-reviews/
+Skoda Fabia Scout,Skoda,Rs. 6.91 ,Petrol,Manual,1199 cc,16.4 kmpl,5.0,,https://www.carwale.com/skoda-cars/fabia-scout/
+Skoda Kamiq,Skoda,Rs. 10.00 Lakh,,,,,,,https://www.carwale.com/skoda-cars/kamiq/
+Skoda Karoq,Skoda,Rs. 24.99 Lakh,Electric,Automatic,1498 cc,14.49 kmpl,5.0,4.0,https://www.carwale.com/skoda-cars/karoq/
+2022 Skoda Kodiaq,Skoda,Rs. 37.49 ,Petrol,Automatic,1984 cc,17 kmpl,,4.4,https://www.carwale.com/skoda-cars/kodiaq-2022-2025/
+Skoda Kodiaq RS,Skoda,RS 4.3 ,Petrol,Automatic,1984 cc,13 kmpl,7.0,4.3,https://www.carwale.com/skoda-cars/kodiaq-rs/
+Skoda Kodiaq,Skoda,Rs. 36.99 Lakh,Petrol,Automatic,1984 cc,14.86 kmpl,5.0,4.6,https://www.carwale.com/skoda-cars/kodiaq/
+Skoda Kushaq,Skoda,Rs. 10.69 Lakh,Petrol,Automatic,999 cc,19.09 kmpl,5.0,4.8,https://www.carwale.com/skoda-cars/kushaq/
+Skoda Kylaq,Skoda,Rs. 7.59 Lakh,Petrol,Automatic,999 cc,19.68 kmpl,5.0,4.0,https://www.carwale.com/skoda-cars/kylaq/
+Skoda Laura,Skoda,Rs. 12.58 ,Diesel,Automatic,1968 cc,10.94 kmpl,5.0,3.9,https://www.carwale.com/skoda-cars/laura/
+Skoda New Superb,Skoda,Rs. 55.00 Lakh,Petrol,Automatic,2.0 L,,,,https://www.carwale.com/skoda-cars/new-superb/
+Skoda Car News,Skoda,Rs. 10 lakh,Diesel,,,,,,https://www.carwale.com/skoda-cars/news/
+Skoda Octavia Facelift,Skoda,Rs. 35.00 Lakh,Petrol,Automatic,2.0 L,,,4.2,https://www.carwale.com/skoda-cars/octavia-facelift/
+2021 Skoda Octavia,Skoda,Rs. 27.35 ,Petrol,Automatic,1984 cc,15.8 kmpl,,3.9,https://www.carwale.com/skoda-cars/octavia/
+Skoda Octavia RS,Skoda,RS 4.8 ,Petrol,Automatic,1984 cc,8.54 kmpl,5.0,4.8,https://www.carwale.com/skoda-cars/octaviars/
+2024 Skoda Kushaq,Skoda,Rs. 10.66 ,Petrol,Automatic,999 cc,19.76 kmpl,5.0,4.4,https://www.carwale.com/skoda-cars/old-generation-kushaq-2024/
+2024 Skoda Slavia,Skoda,Rs. 10.00 ,Petrol,Automatic,999 cc,20.32 kmpl,,4.7,https://www.carwale.com/skoda-cars/old-generation-slavia-2024/
+Skoda Peaq,Skoda,Rs. 41.00 Lakh,Electric,Automatic,1984 cc,,,5.0,https://www.carwale.com/skoda-cars/peaq/
+Skoda Rapid TSI,Skoda,Rs. 7.80 ,Petrol,Automatic,999 cc,16.23 kmpl,5.0,4.2,https://www.carwale.com/skoda-cars/rapid-tsi/
+Skoda Slavia,Skoda,Rs. 9.99 lakh,Petrol,Automatic,999 cc,18.79 kmpl,5.0,4.7,https://www.carwale.com/skoda-cars/slavia/
+2024 Skoda Superb,Skoda,Rs. 54.00 Lakh,Petrol,Automatic,1984 cc,12.5 kmpl,,3.6,https://www.carwale.com/skoda-cars/superb-2024/
+Videos,Skoda,₹11.32 Lakh,Diesel,,,,,,https://www.carwale.com/skoda-cars/videos/
+Skoda Yeti,Skoda,Rs. 21.85 ,Diesel,Manual,1968 cc,14 kmpl,5.0,4.3,https://www.carwale.com/skoda-cars/yeti/
+Tata 1991 Sierra [1991-2003],Tata,Rs. 25.00 Lakh,,Manual,1900 cc,14 kmpl,,4.2,https://www.carwale.com/tata-cars/1991-sierra-1991-2003/
+Tata Aeris EV,Tata,Rs. 12.49 ,Electric,Automatic,1498 cc,,,3.8,https://www.carwale.com/tata-cars/aeris-ev/
+Tata Aeris,Tata,Rs. 5.29 lakh,CNG,Automatic,1199 cc,19.2 kmpl,5.0,4.7,https://www.carwale.com/tata-cars/aeris/
+2020 Tata Altroz,Tata,Rs. 6.00 ,CNG,Automatic,1199 cc,19.04 kmpl,,4.6,https://www.carwale.com/tata-cars/altroz-2020-2025/
+Tata Altroz EV,Tata,Rs. 12.00 Lakh,Electric,Automatic,1333 cc,,,4.5,https://www.carwale.com/tata-cars/altroz-ev/
+Tata Altroz,Tata,Rs. 6 Lakh,CNG,Automatic,1199 cc,19.80 km/kg,5.0,4.7,https://www.carwale.com/tata-cars/altroz/
+Tata Aria [2014-2017],Tata,Rs. 11.43 ,Diesel,Manual,2179 cc,15 kmpl,7.0,3.4,https://www.carwale.com/tata-cars/aria-2014-2017/
+Tata Avinya,Tata,Rs. 45.00 Lakh,Electric,Automatic,,,4.0,4.5,https://www.carwale.com/tata-cars/avinya/
+Tata Bolt,Tata,Rs. 5.25 ,Diesel,Manual,1248 cc,17.57 kmpl,5.0,4.0,https://www.carwale.com/tata-cars/bolt/
+Tata Curvv EV,Tata,Rs. 17.19 Lakh,Electric,Automatic,1497 cc,,5.0,4.5,https://www.carwale.com/tata-cars/curvv-ev/
+Tata Curvv,Tata,Rs. 9.99 lakh,Petrol,Automatic,1199 cc,18 kmpl,5.0,4.7,https://www.carwale.com/tata-cars/curvv/
+Tata Estate,Tata,Rs. 7.08 Lakh,,Manual,,14 kmpl,,4.0,https://www.carwale.com/tata-cars/estate/
+Expert Reviews,Tata,,CNG,Automatic,,,,,https://www.carwale.com/tata-cars/expert-reviews/
+Tata Harrier EV,Tata,Rs. 21.79 Lakh,Electric,Automatic,1956 cc,17 kmpl,5.0,4.6,https://www.carwale.com/tata-cars/harrier-ev/
+Tata Harrier Old Generation [2023-2023],Tata,Rs. 15.20 ,Diesel,Automatic,1956 cc,16.35 kmpl,,4.8,https://www.carwale.com/tata-cars/harrier-old-generation/
+Tata Harrier,Tata,Rs. 13 Lakh,Diesel,Automatic,1498 cc,16.8 kmpl,5.0,4.7,https://www.carwale.com/tata-cars/harrier/
+Tata Hexa,Tata,Rs. 13.69 ,Diesel,Automatic,2179 cc,14.4 kmpl,6.0,4.7,https://www.carwale.com/tata-cars/hexa/
+Tata Indica eV2 [2012-2013],Tata,Rs. 4.06 ,Diesel,Manual,1396 cc,25 kmpl,5.0,4.8,https://www.carwale.com/tata-cars/indica-ev2-2012-2013/
+Tata Indigo eCS [2013-2018],Tata,Rs. 5.13 ,Diesel,Manual,1405 cc,18.24 kmpl,5.0,3.7,https://www.carwale.com/tata-cars/indigo-ecs-2013-2018/
+Tata Manza [2011-2015],Tata,Rs. 5.80 ,Petrol,Manual,1368 cc,14.1 kmpl,5.0,3.5,https://www.carwale.com/tata-cars/manza-2011-2015/
+Tata Movus,Tata,Rs. 7.88 ,Petrol,Manual,2179 cc,,7.0,2.5,https://www.carwale.com/tata-cars/movus/
+Tata Nano GenX,Tata,Rs. 2.47 ,Petrol,Automatic,624 cc,21.9 kmpl,5.0,4.5,https://www.carwale.com/tata-cars/nano-genx/
+Tata Car News,Tata,"Rs. 11,000 ",Petrol,,,,,,https://www.carwale.com/tata-cars/news/
+2020 Tata Nexon,Tata,Rs. 7.79 Lakh,Petrol,Automatic,1199 cc,17.39 kmpl,,4.5,https://www.carwale.com/tata-cars/nexon-2020-2023/
+Tata Nexon EV Prime,Tata,Rs. 14.49 ,Electric,Automatic,,,,4.8,https://www.carwale.com/tata-cars/nexon-ev-prime/
+Tata Nexon EV,Tata,Rs. 12.49 Lakh,Electric,Automatic,2 L,,5.0,4.4,https://www.carwale.com/tata-cars/nexon-ev/
+Tata Nexon,Tata,Rs. 9.99 lakh,CNG,Automatic,1199 cc,17 kmpl,5.0,4.0,https://www.carwale.com/tata-cars/nexon/
+2021 Tata Punch,Tata,Rs. 5.50 ,CNG,Automatic,1199 cc,20.34 kmpl,,4.4,https://www.carwale.com/tata-cars/old-generation-punch-2021/
+2024 Tata Punch EV,Tata,Rs. 9.99 ,Electric,Automatic,1.0 L,,,4.4,https://www.carwale.com/tata-cars/old-generation-punch-ev-2024/
+2022 Tata Tiago EV,Tata,Rs. 7.99 ,Electric,Automatic,1.0 L,,,4.5,https://www.carwale.com/tata-cars/old-generation-tiago-ev-2022/
+Tata Old Generation Tigor 2020,Tata,Rs. 5.70 ,CNG,Automatic,1199 cc,19.2 kmpl,,4.5,https://www.carwale.com/tata-cars/old-generation-tigor-2020/
+Tata Punch EV,Tata,Rs. 9.79 Lakh,Electric,Automatic,1199 cc,24 kmpl,5.0,4.5,https://www.carwale.com/tata-cars/punch-ev/
+Tata Punch,Tata,Rs. 5.75 Lakh,CNG,Automatic,1199 cc,19 kmpl,5.0,4.7,https://www.carwale.com/tata-cars/punch/
+Tata Safari EV,Tata,Rs. 26.00 Lakh,Electric,Automatic,,,,4.9,https://www.carwale.com/tata-cars/safari-ev/
+Tata Safari Old Generation [2023-2023],Tata,Rs. 15.85 ,Electric,Automatic,1956 cc,16.14 kmpl,7.0,4.8,https://www.carwale.com/tata-cars/safari-old-generation/
+Tata Safari,Tata,Rs. 13.4 Lakh,Petrol,Automatic,1498 cc,16.3 kmpl,7.0,4.6,https://www.carwale.com/tata-cars/safari/
+Tata Sierra EV,Tata,Rs. 18.79 Lakh,Electric,Automatic,2 L,,5.0,4.0,https://www.carwale.com/tata-cars/sierra-ev/
+Tata Sierra,Tata,Rs. 11.49 Lakh,Petrol,Automatic,1498 cc,21.26 kmpl,5.0,4.7,https://www.carwale.com/tata-cars/sierra/
+Tata Sumo Gold,Tata,Rs. 5.26 ,Diesel,Manual,2956 cc,14.65 kmpl,10.0,4.4,https://www.carwale.com/tata-cars/sumo-gold/
+Tata Tiago EV,Tata,"rs, ",Electric,Automatic,1199 cc,26 kmpl,5.0,4.5,https://www.carwale.com/tata-cars/tiago-ev/
+Tata Tiago JTP,Tata,Rs. 6.39 ,Petrol,Manual,1199 cc,23.84 kmpl,5.0,4.5,https://www.carwale.com/tata-cars/tiago-jtp/
+Tata Tiago NRG [2018-2020],Tata,Rs. 5.98 ,Diesel,Automatic,1199 cc,23.84 kmpl,5.0,4.3,https://www.carwale.com/tata-cars/tiago-nrg-2018-2020/
+Tata Tiago NRG,Tata,Rs. 6.50 ,CNG,Automatic,1199 cc,20.09 kmpl,5.0,4.7,https://www.carwale.com/tata-cars/tiago-nrg/
+Tata Tiago,Tata,Rs. 4.77 Lakh,CNG,Automatic,1199 cc,17 kmpl,5.0,4.5,https://www.carwale.com/tata-cars/tiago/
+2021 Tata Tigor EV,Tata,Rs. 12.49 ,Electric,Automatic,14 L,,,3.9,https://www.carwale.com/tata-cars/tigor-ev-2021-2022/
+Tata Tigor EV,Tata,Rs. 12.49 Lakh,Electric,Automatic,1498 cc,20 kmpl,5.0,3.8,https://www.carwale.com/tata-cars/tigor-ev/
+Tata Tigor JTP,Tata,Rs. 7.49 ,Petrol,Manual,1199 cc,15.87 kmpl,5.0,4.3,https://www.carwale.com/tata-cars/tigor-jtp/
+Tata TL,Tata,Rs. 40.00 Lakh,,Manual,,,,,https://www.carwale.com/tata-cars/tl/
+Tata Venture,Tata,Rs. 4.37 ,Diesel,Manual,1405 cc,15.42 kmpl,7.0,4.0,https://www.carwale.com/tata-cars/venture/
+Videos,Tata,Rs. 13.99 Lakh,CNG,Automatic,,,,,https://www.carwale.com/tata-cars/videos/
+Tata Vista Tech,Tata,Rs. 5.08 ,Diesel,Manual,1405 cc,19.1 kmpl,5.0,4.3,https://www.carwale.com/tata-cars/vistatech/
+Tata Winger [2011-2016],Tata,Rs. 4.51 ,Diesel,Automatic,1948 cc,10.67 kmpl,7.0,3.9,https://www.carwale.com/tata-cars/winger-2011-2016/
+Tata Xenon XT,Tata,Rs. 9.37 ,Diesel,Automatic,2179 cc,13.49 kmpl,5.0,4.1,https://www.carwale.com/tata-cars/xenonxt/
+Tata Zest,Tata,Rs. 5.82 ,Diesel,Automatic,1248 cc,17.58 kmpl,5.0,4.0,https://www.carwale.com/tata-cars/zest/
+Toyota Belta,Toyota,Rs. 10.00 Lakh,Petrol,Automatic,1462 cc,20.04 kmpl,5.0,,https://www.carwale.com/toyota-cars/belta/
+Toyota BZ4X,Toyota,Rs. 60.00 Lakh,Electric,,,,,,https://www.carwale.com/toyota-cars/bz4x/
+2022 Toyota Camry,Toyota,Rs. 46.17 Lakh,Hybrid,Automatic,2487 cc,19.1 kmpl,,4.4,https://www.carwale.com/toyota-cars/camry-2022-2024/
+Toyota Camry,Toyota,Rs. 48.69 Lakh,Hybrid,Automatic,2487 cc,25.49 kmpl,5.0,4.7,https://www.carwale.com/toyota-cars/camry/
+Toyota Celica,Toyota,Rs. 24.00 Lakh,Hybrid,Manual,,,,,https://www.carwale.com/toyota-cars/celica/
+Toyota Commuter,Toyota,Rs. 58.00 Lakh,,Automatic,,,13.0,,https://www.carwale.com/toyota-cars/commuter/
+Toyota Corolla Altis,Toyota,Rs. 16.46 ,Petrol,Automatic,1798 cc,16.7 kmpl,5.0,4.6,https://www.carwale.com/toyota-cars/corolla-altis/
+Toyota Corolla Ceres,Toyota,"Rs. 80,000",Petrol,Automatic,,13 kmpl,5.0,2.0,https://www.carwale.com/toyota-cars/corollaceres/
+Toyota Corona,Toyota,Rs. 5.25 ,Diesel,Manual,,20 kmpl,5.0,4.0,https://www.carwale.com/toyota-cars/corona/
+Toyota Cressida,Toyota,Rs. 2.00 Crore,Petrol,Automatic,,,,,https://www.carwale.com/toyota-cars/cressida/
+Toyota Cresta,Toyota,Rs. 19.99 Lakh,Diesel,Manual,2446 cc,,5.0,,https://www.carwale.com/toyota-cars/cresta/
+Toyota Crown,Toyota,Rs. 10.14 Lakh,,,,,,,https://www.carwale.com/toyota-cars/crown/
+Toyota Cynos,Toyota,Rs. 3.08 Lakh,,Manual,,13 kmpl,,4.0,https://www.carwale.com/toyota-cars/cynos/
+Toyota Estima,Toyota,Rs. 12.00 Lakh,Petrol,Automatic,1.0 L,,,,https://www.carwale.com/toyota-cars/estima/
+Toyota Etios Liva,Toyota,Rs. 5.68 ,Petrol,Manual,1364 cc,18.16 kmpl,5.0,4.3,https://www.carwale.com/toyota-cars/etios-liva/
+Expert Reviews,Toyota,,Hybrid,Manual,,,,,https://www.carwale.com/toyota-cars/expert-reviews/
+2016 Toyota Fortuner,Toyota,Rs. 28.18 ,Petrol,Automatic,2694 cc,10.01 kmpl,,4.7,https://www.carwale.com/toyota-cars/fortuner-2016-2021/
+Toyota Fortuner Facelift,Toyota,Rs. 34.16 Lakh,Diesel,Automatic,2694 cc,,,4.5,https://www.carwale.com/toyota-cars/fortuner-facelift/
+Toyota Fortuner Legender,Toyota,Rs. 42.92 Lakh,Diesel,Automatic,2755 cc,14.4 kmpl,7.0,4.8,https://www.carwale.com/toyota-cars/fortuner-legender/
+Toyota Fortuner,Toyota,Rs. 34.76 Lakh,Diesel,Automatic,2694 cc,14.6 kmpl,7.0,4.5,https://www.carwale.com/toyota-cars/fortuner/
+2019 Toyota Glanza,Toyota,Rs. 7.70 ,Petrol,Automatic,1197 cc,21.96 kmpl,,4.5,https://www.carwale.com/toyota-cars/glanza-2019-2022/
+Toyota Glanza Facelift,Toyota,Rs. 6.46 Lakh,Hybrid,,,,,,https://www.carwale.com/toyota-cars/glanza-facelift/
+Toyota Glanza,Toyota,Rs. 6.73 Lakh,Petrol,Automatic,1197 cc,14 kmpl,5.0,4.6,https://www.carwale.com/toyota-cars/glanza/
+Toyota Hiace,Toyota,Rs. 35.00 Lakh,,Manual,,,,5.0,https://www.carwale.com/toyota-cars/hiace/
+Toyota Hilux,Toyota,Rs. 31.99 lakh,Diesel,Automatic,2755 cc,15 kmpl,5.0,2.6,https://www.carwale.com/toyota-cars/hilux/
+Toyota Urban Cruiser Hyryder,Toyota,Rs. 11.31 Lakh,Hybrid,Automatic,1462 cc,16.7 kmpl,5.0,4.5,https://www.carwale.com/toyota-cars/hyryder/
+Toyota Innova [2015-2016],Toyota,Rs. 13.22 ,Diesel,Automatic,2494 cc,13.75 kmpl,7.0,4.6,https://www.carwale.com/toyota-cars/innova-2015-2016/
+2023 Toyota Innova Crysta,Toyota,Rs. 19.18 ,Diesel,Automatic,2393 cc,14.15 kmpl,7.0,4.7,https://www.carwale.com/toyota-cars/innova-crysta-2023-2026/
+Toyota Innova Crysta,Toyota,Rs. 19.72 Lakh,Diesel,Automatic,2393 cc,23 kmpl,7.0,5.0,https://www.carwale.com/toyota-cars/innova-crysta/
+Toyota Innova Hycross Facelift,Toyota,Rs. 20.00 Lakh,,,,,,,https://www.carwale.com/toyota-cars/innova-hycross-facelift/
+Toyota Innova Hycross,Toyota,Rs. 19.53 Lakh,Hybrid,Automatic,1987 cc,13.1 kmpl,7.0,4.6,https://www.carwale.com/toyota-cars/innova-hycross/
+2015 Toyota Land Cruiser,Toyota,Rs. 1.47 Crore,Diesel,Automatic,4461 cc,4 kmpl,,4.7,https://www.carwale.com/toyota-cars/land-cruiser-2015-2020/
+Toyota Land Cruiser,Toyota,Rs. 2.18 Crore,Diesel,Automatic,3346 cc,15 kmpl,5.0,4.8,https://www.carwale.com/toyota-cars/land-cruiser/
+Toyota Land Cruiser Prado,Toyota,Rs. 96.30 Lakh,Petrol,Automatic,2982 cc,11.13 kmpl,7.0,4.6,https://www.carwale.com/toyota-cars/landcruiserprado/
+Toyota Lexus,Toyota,Rs. 35.00 Lakh,,Automatic,,,,,https://www.carwale.com/toyota-cars/lexus/
+Toyota Majesta,Toyota,Rs. 20.02 Lakh,,Automatic,,,,,https://www.carwale.com/toyota-cars/majesta/
+Toyota Mark II,Toyota,Rs. 46.17 Lakh,,Manual,,,,,https://www.carwale.com/toyota-cars/markii/
+Toyota MasterAce,Toyota,Rs. 1.00 Lakh,Diesel,Manual,,,,,https://www.carwale.com/toyota-cars/masterace/
+Toyota MR2,Toyota,Rs. 25.00 Lakh,Hybrid,Automatic,,,,5.0,https://www.carwale.com/toyota-cars/mr2/
+Toyota New Land Cruiser FJ,Toyota,Rs. 20.00 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/toyota-cars/new-land-cruiser-fj/
+Toyota New Rumion,Toyota,Rs. 11.00 Lakh,Petrol,Automatic,,20.30 kmpl,,,https://www.carwale.com/toyota-cars/new-rumion/
+Toyota New Toyota Rumion,Toyota,Rs. 2.80 Lakh,,,,,,,https://www.carwale.com/toyota-cars/new-toyota-rumion/
+Toyota Car News,Toyota,Rs. 1.27 lakh,,,,,,,https://www.carwale.com/toyota-cars/news/
+Toyota Old Generation Hilux 2022,Toyota,Rs. 28.52 ,Diesel,Automatic,2755 cc,11.25 kmpl,,4.2,https://www.carwale.com/toyota-cars/old-generation-hilux-2022/
+Toyota Platinum Etios,Toyota,Rs. 7.04 ,Diesel,Automatic,1496 cc,16.78 kmpl,5.0,4.5,https://www.carwale.com/toyota-cars/platinum-etios/
+Toyota Prius,Toyota,Rs. 45.43 Lakh,Hybrid,Automatic,1798 cc,23.91 kmpl,5.0,3.8,https://www.carwale.com/toyota-cars/prius/
+Toyota Qualis [2002-2004],Toyota,Rs. 3.80 ,,Manual,,,7.0,4.1,https://www.carwale.com/toyota-cars/qualis-2002-2004/
+Toyota RAV-4,Toyota,Rs. 35.00 Lakh,Petrol,Automatic,,,,,https://www.carwale.com/toyota-cars/rav4/
+Toyota Rumion,Toyota,"rs, ",CNG,Automatic,1462 cc,26.1 km/kg,7.0,4.7,https://www.carwale.com/toyota-cars/rumion/
+Toyota Rush,Toyota,Rs. 9.50 Lakh,,,,,,,https://www.carwale.com/toyota-cars/rush/
+Toyota Sera,Toyota,Rs. 15.00 Lakh,Hybrid,Manual,,9 kmpl,5.0,4.0,https://www.carwale.com/toyota-cars/sera/
+Toyota Urban Cruiser Taisor,Toyota,Rs. 7.43 Lakh,Petrol,Automatic,1197 cc,21.18 kmpl,5.0,4.6,https://www.carwale.com/toyota-cars/taisor/
+Toyota Tercel,Toyota,Rs. 4.50 Lakh,,,,,,,https://www.carwale.com/toyota-cars/tercel/
+Toyota Tundra,Toyota,Rs. 1.40 Crore,Petrol,Automatic,1.0 L,,5.0,,https://www.carwale.com/toyota-cars/tundra/
+Toyota Urban Cruiser Ebella,Toyota,Rs. 23.60 lakh,Electric,Automatic,,,5.0,3.1,https://www.carwale.com/toyota-cars/urban-cruiser-ebella/
+Toyota Urban Cruiser Hyryder 7 seater,Toyota,Rs. 21.00 Lakh,Hybrid,Automatic,,,7.0,4.6,https://www.carwale.com/toyota-cars/urban-cruiser-hyryder-7-seater/
+Toyota Urban Cruiser Taisor Facelift,Toyota,Rs. 7.25 Lakh,Petrol,,,,,,https://www.carwale.com/toyota-cars/urban-cruiser-taisor-facelift/
+Toyota Urban Cruiser,Toyota,Rs. 9.02 ,Petrol,Automatic,1462 cc,17.01 kmpl,5.0,4.2,https://www.carwale.com/toyota-cars/urban-cruiser/
+Toyota Vellfire [2014],Toyota,Rs. 19.95 Lakh,Petrol,Automatic,1.0 L,,,,https://www.carwale.com/toyota-cars/vellfire-2014/
+2020 Toyota Vellfire,Toyota,Rs. 96.55 Lakh,Hybrid,Automatic,2494 cc,16.3 kmpl,,4.4,https://www.carwale.com/toyota-cars/vellfire-2020-2023/
+Toyota Vellfire,Toyota,Rs. 1.2 Crore,Hybrid,Automatic,2487 cc,19.28 kmpl,7.0,4.9,https://www.carwale.com/toyota-cars/vellfire/
+Toyota Ventury,Toyota,Rs. 1.00 Lakh,Petrol,Manual,1.0 L,,5.0,,https://www.carwale.com/toyota-cars/ventury/
+Videos,Toyota,₹31.99 Lakh,Hybrid,,,,,,https://www.carwale.com/toyota-cars/videos/
+Toyota Yaris,Toyota,Rs. 8.76 ,Petrol,Automatic,1496 cc,17.11 kmpl,5.0,4.3,https://www.carwale.com/toyota-cars/yaris/

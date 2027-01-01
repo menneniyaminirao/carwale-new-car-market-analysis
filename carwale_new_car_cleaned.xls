@@ -1,0 +1,573 @@
+Car Name,Brand,Price_Lakh,Fuel Type,Transmission,Engine_CC,Mileage,Seating Capacity,User Rating,Price Segment,Engine Category,Mileage Category,Price per CC,Rating Category,Automatic Flag,Fuel Efficiency Score,Source URL
+BMW 1 Series,Bmw,22.8,Diesel,Automatic,1995.0,15.0,5.0,4.3,Premium,Large Engine,Medium Mileage,11.428571428571429,Very Good,1,7.518796992481203,https://www.carwale.com/bmw-cars/1-series/
+2020 BMW 2 Series Gran Coupe,Bmw,41.5,Petrol,Automatic,1998.0,14.8,,4.6,Luxury,Large Engine,Low Mileage,20.77077077077077,Excellent,1,7.407407407407407,https://www.carwale.com/bmw-cars/2-series-gran-coupe-2020-2025/
+BMW 2 Series Gran Coupe,Bmw,45.8,Petrol,Automatic,1499.0,16.35,5.0,4.8,Luxury,Medium Engine,Medium Mileage,30.553702468312206,Excellent,1,10.907271514342897,https://www.carwale.com/bmw-cars/2-series-gran-coupe/
+BMW 3 Series Gran Limousine,Bmw,58.9,Diesel,Automatic,1998.0,15.39,5.0,4.8,Luxury,Large Engine,Medium Mileage,29.47947947947948,Excellent,1,7.702702702702703,https://www.carwale.com/bmw-cars/3-series-gran-limousine/
+2016 BMW 3 Series GT,Bmw,42.5,Petrol,Automatic,1998.0,13.95,,4.7,Luxury,Large Engine,Low Mileage,21.27127127127127,Excellent,1,6.981981981981982,https://www.carwale.com/bmw-cars/3-series-gt-2016-2021/
+BMW 3 Series LWB,Bmw,62.7,Petrol,Automatic,1998.0,11.5,5.0,4.8,Luxury,Large Engine,Low Mileage,31.381381381381384,Excellent,1,5.755755755755756,https://www.carwale.com/bmw-cars/3-series/
+BMW 5 Series [2021-2024],Bmw,65.38,Petrol,Automatic,2993.0,14.81,5.0,4.6,Luxury,Very Large Engine,Low Mileage,21.84430337454059,Excellent,1,4.948212495823588,https://www.carwale.com/bmw-cars/5-series-2021-2024/
+BMW 5-Series LWB,Bmw,76.6,Petrol,Automatic,1998.0,15.7,5.0,4.9,Luxury,Large Engine,Medium Mileage,38.33833833833834,Excellent,1,7.857857857857857,https://www.carwale.com/bmw-cars/5-series-lwb/
+BMW 6 Series Gran Coupe,Bmw,1.16,Diesel,Automatic,2993.0,17.54,5.0,,Budget,Very Large Engine,Medium Mileage,0.3875709989976612,,1,5.860340795188773,https://www.carwale.com/bmw-cars/6-series-gran-coupe/
+BMW 6 Series GT,Bmw,71.49,Diesel,Automatic,2993.0,13.31,5.0,4.8,Luxury,Very Large Engine,Low Mileage,23.88573337788172,Excellent,1,4.447043100567992,https://www.carwale.com/bmw-cars/6-series-gt/
+BMW 7 Series,Bmw,1.95,Petrol,Automatic,2998.0,9.0,5.0,5.0,Budget,Very Large Engine,Low Mileage,0.6504336224149433,Excellent,1,3.002001334222815,https://www.carwale.com/bmw-cars/7-series/
+BMW 8 Series,Bmw,1.31,Petrol,Automatic,2998.0,11.3,5.0,4.7,Budget,Very Large Engine,Low Mileage,0.4369579719813209,Excellent,1,3.769179452968646,https://www.carwale.com/bmw-cars/8-series/
+Expert Reviews,Bmw,,,,,,,,,,,,,0,,https://www.carwale.com/bmw-cars/expert-reviews/
+BMW i4,Bmw,72.5,Electric,Automatic,,,5.0,4.6,Luxury,,,,Excellent,1,,https://www.carwale.com/bmw-cars/i4/
+BMW i5 LWB,Bmw,79.6,Electric,Automatic,1998.0,16.0,4.0,4.3,Luxury,Large Engine,Medium Mileage,39.83983983983984,Very Good,1,8.008008008008009,https://www.carwale.com/bmw-cars/i5-lwb/
+BMW i5,Bmw,120.0,Electric,Automatic,2999.0,10.0,4.0,4.3,Luxury,Very Large Engine,Low Mileage,40.01333777925975,Very Good,1,3.334444814938313,https://www.carwale.com/bmw-cars/i5/
+BMW i7,Bmw,195.0,Electric,Automatic,2998.0,62.0,5.0,5.0,Luxury,Very Large Engine,High Mileage,65.04336224149434,Excellent,1,20.68045363575717,https://www.carwale.com/bmw-cars/i7/
+BMW i8 [2015-2019],Bmw,262.0,Hybrid,Automatic,1499.0,47.45,4.0,5.0,Luxury,Medium Engine,High Mileage,174.78318879252836,Excellent,1,31.654436290860573,https://www.carwale.com/bmw-cars/i8-2015-2019/
+BMW iX,Bmw,140.0,Electric,Automatic,2998.0,14.0,5.0,4.7,Luxury,Very Large Engine,Low Mileage,46.6977985323549,Excellent,1,4.66977985323549,https://www.carwale.com/bmw-cars/ix/
+BMW iX1 LWB,Bmw,52.7,Electric,Automatic,1499.0,16.0,5.0,4.7,Luxury,Medium Engine,Medium Mileage,35.156771180787196,Excellent,1,10.67378252168112,https://www.carwale.com/bmw-cars/ix1-lwb/
+BMW iX1,Bmw,66.9,Electric,Automatic,,,5.0,4.4,Luxury,,,,Very Good,1,,https://www.carwale.com/bmw-cars/ix1/
+BMW iX3,Bmw,65.0,Electric,Automatic,2487.0,,,4.5,Luxury,Large Engine,,26.13590671491757,Very Good,1,,https://www.carwale.com/bmw-cars/ix3/
+2018 BMW M2,Bmw,81.8,Petrol,Automatic,2979.0,9.4,,4.9,Luxury,Very Large Engine,Low Mileage,27.458878818395434,Excellent,1,3.1554212823095,https://www.carwale.com/bmw-cars/m2-2018-2022/
+BMW M2,Bmw,1.07,Petrol,Automatic,2993.0,10.0,4.0,4.7,Budget,Very Large Engine,Low Mileage,0.35750083528232546,Excellent,1,3.341129301703976,https://www.carwale.com/bmw-cars/m2/
+BMW M3 [2018-2019],Bmw,130.0,Petrol,Automatic,2979.0,,5.0,4.7,Luxury,Very Large Engine,,43.6388049681101,Excellent,1,,https://www.carwale.com/bmw-cars/m3-2018-2019/
+BMW M3,Bmw,300.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/bmw-cars/m3/
+2021 BMW M340i,Bmw,65.9,Petrol,Automatic,2998.0,11.86,,5.0,Luxury,Very Large Engine,Low Mileage,21.98132088058706,Excellent,1,3.9559706470980647,https://www.carwale.com/bmw-cars/m340i-2021-2022/
+BMW M340i,Bmw,,Petrol,Automatic,2998.0,13.02,5.0,1.0,,Very Large Engine,Low Mileage,,Low,1,4.342895263509005,https://www.carwale.com/bmw-cars/m340i/
+2022 BMW M4 Competition,Bmw,1.48,Petrol,Automatic,2993.0,9.7,,4.8,Budget,Very Large Engine,Low Mileage,0.4944871366521884,Excellent,1,3.2408954226528564,https://www.carwale.com/bmw-cars/m4-competition-2022-2024/
+BMW M4 CS,Bmw,3.0,,,,,,,Budget,,,,,0,,https://www.carwale.com/bmw-cars/m4-cs/
+BMW M4,Bmw,,Petrol,Automatic,2993.0,10.0,4.0,4.9,,Very Large Engine,Low Mileage,,Excellent,1,3.341129301703976,https://www.carwale.com/bmw-cars/m4/
+BMW M440i,Bmw,109.00000000000001,Petrol,Automatic,2998.0,10.24,4.0,4.7,Luxury,Very Large Engine,Low Mileage,36.35757171447632,Excellent,1,3.4156104069379585,https://www.carwale.com/bmw-cars/m440i/
+2021 BMW M5,Bmw,1.74,Petrol,Automatic,4395.0,9.1,,4.9,Budget,Very Large Engine,Low Mileage,0.3959044368600682,Excellent,1,2.0705346985210467,https://www.carwale.com/bmw-cars/m5-2021-2023/
+BMW M5 Touring,Bmw,270.0,Hybrid,Automatic,4395.0,,,4.7,Luxury,Very Large Engine,,61.43344709897611,Excellent,1,,https://www.carwale.com/bmw-cars/m5-touring/
+BMW M5,Bmw,,Hybrid,Automatic,4395.0,14.0,5.0,4.8,,Very Large Engine,Low Mileage,,Excellent,1,3.185437997724687,https://www.carwale.com/bmw-cars/m5/
+BMW M6,Bmw,1.76,Petrol,Automatic,4395.0,14.0,4.0,4.8,Budget,Very Large Engine,Low Mileage,0.4004550625711035,Excellent,1,3.185437997724687,https://www.carwale.com/bmw-cars/m6/
+BMW M8,Bmw,2.38,Petrol,Automatic,4395.0,8.01,4.0,4.8,Budget,Very Large Engine,Low Mileage,0.5415244596131968,Excellent,1,1.8225255972696246,https://www.carwale.com/bmw-cars/m8/
+BMW New X5,Bmw,100.0,Petrol,,,,,,Luxury,,,,,0,,https://www.carwale.com/bmw-cars/new-x5/
+BMW Car News,Bmw,195.0,,,,,,,Luxury,,,,,0,,https://www.carwale.com/bmw-cars/news/
+2023 BMW 7 Series,Bmw,1.7,Petrol,Automatic,2998.0,12.61,,4.8,Budget,Very Large Engine,Low Mileage,0.5670446964643095,Excellent,1,4.206137424949966,https://www.carwale.com/bmw-cars/old-generation-7-series-2023/
+2023 BMW i7,Bmw,1.95,Electric,Automatic,,,,4.9,Budget,,,,Excellent,1,,https://www.carwale.com/bmw-cars/old-generation-i7-2023/
+2020 BMW X6,Bmw,1.05,Petrol,Automatic,2998.0,10.3,,4.9,Budget,Very Large Engine,Low Mileage,0.35023348899266177,Excellent,1,3.435623749166111,https://www.carwale.com/bmw-cars/old-generation-x6-2020/
+Videos,Bmw,,Electric,,,,,,,,,,,0,,https://www.carwale.com/bmw-cars/videos/
+2020 BMW X1,Bmw,41.5,Petrol,Automatic,1998.0,14.8,,4.4,Luxury,Large Engine,Low Mileage,20.77077077077077,Very Good,1,7.407407407407407,https://www.carwale.com/bmw-cars/x1-2020-2023/
+BMW X1 LWB,Bmw,49.9,Petrol,Automatic,1499.0,15.5,5.0,5.0,Luxury,Medium Engine,Medium Mileage,33.28885923949299,Excellent,1,10.340226817878586,https://www.carwale.com/bmw-cars/x1-lwb/
+BMW X1,Bmw,50.9,Petrol,Automatic,1499.0,16.14,5.0,4.5,Luxury,Medium Engine,Medium Mileage,33.95597064709806,Very Good,1,10.767178118745832,https://www.carwale.com/bmw-cars/x1/
+2022 BMW X3,Bmw,61.9,Diesel,Automatic,1998.0,13.1,,4.6,Luxury,Large Engine,Low Mileage,30.980980980980977,Excellent,1,6.556556556556557,https://www.carwale.com/bmw-cars/x3-2022-2025/
+BMW X3 M,Bmw,99.9,Petrol,Automatic,2993.0,13.17,5.0,,Luxury,Very Large Engine,Low Mileage,33.37788172402272,,1,4.400267290344136,https://www.carwale.com/bmw-cars/x3-m/
+BMW X3 M40i,Bmw,87.7,Petrol,Automatic,2998.0,10.49,5.0,4.3,Luxury,Very Large Engine,Low Mileage,29.25283522348232,Very Good,1,3.4989993328885927,https://www.carwale.com/bmw-cars/x3-m40i/
+BMW X3,Bmw,69.9,Petrol,Automatic,1998.0,13.38,5.0,4.8,Luxury,Large Engine,Low Mileage,34.98498498498498,Excellent,1,6.696696696696697,https://www.carwale.com/bmw-cars/x3/
+BMW X4 M40i,Bmw,91.0,Petrol,Automatic,2998.0,10.4,5.0,4.6,Luxury,Very Large Engine,Low Mileage,30.353569046030685,Excellent,1,3.468979319546364,https://www.carwale.com/bmw-cars/x4/
+2019 BMW X5,Bmw,73.3,Diesel,Automatic,2993.0,13.38,,4.7,Luxury,Very Large Engine,Low Mileage,24.490477781490142,Excellent,1,4.47043100567992,https://www.carwale.com/bmw-cars/x5-2019-2023/
+BMW X5 M,Bmw,2.08,Petrol,Automatic,4395.0,8.2,5.0,4.9,Budget,Very Large Engine,Low Mileage,0.4732650739476678,Excellent,1,1.8657565415244595,https://www.carwale.com/bmw-cars/x5-m/
+BMW X5,Bmw,96.9,Petrol,Automatic,2998.0,12.0,5.0,4.9,Luxury,Very Large Engine,Low Mileage,32.32154769846564,Excellent,1,4.0026684456304205,https://www.carwale.com/bmw-cars/x5/
+BMW X6,Bmw,178.0,Electric,Automatic,4395.0,7.89,5.0,5.0,Luxury,Very Large Engine,Low Mileage,40.50056882821388,Excellent,1,1.7952218430034128,https://www.carwale.com/bmw-cars/x6/
+2019 BMW X7,Bmw,92.5,Diesel,Automatic,2993.0,13.38,,4.8,Luxury,Very Large Engine,Low Mileage,30.905446040761777,Excellent,1,4.47043100567992,https://www.carwale.com/bmw-cars/x7-2019-2023/
+BMW X7,Bmw,131.0,Hybrid,Automatic,2993.0,14.31,7.0,4.7,Luxury,Very Large Engine,Low Mileage,43.76879385232209,Excellent,1,4.78115603073839,https://www.carwale.com/bmw-cars/x7/
+BMW X8,Bmw,5.35,,,,,,,Budget,,,,,0,,https://www.carwale.com/bmw-cars/x8/
+BMW XM,Bmw,254.99999999999997,Hybrid,Automatic,4395.0,61.9,5.0,4.7,Luxury,Very Large Engine,High Mileage,58.02047781569966,Excellent,1,14.08418657565415,https://www.carwale.com/bmw-cars/xm/
+BMW Z3,Bmw,70.0,Petrol,Automatic,,,,4.0,Luxury,,,,Good,1,,https://www.carwale.com/bmw-cars/z3/
+BMW Z4,Bmw,90.5,Petrol,Automatic,2998.0,12.09,,4.7,Luxury,Very Large Engine,Low Mileage,30.18679119412942,Excellent,1,4.032688458972649,https://www.carwale.com/bmw-cars/z4/
+Honda 0 Alpha,Honda,17.0,Electric,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/honda-cars/0-alpha/
+Honda Accord,Honda,44.28,Hybrid,Automatic,1993.0,23.1,5.0,4.5,Luxury,Large Engine,Medium Mileage,22.217762167586553,Very Good,1,11.59056698444556,https://www.carwale.com/honda-cars/accord/
+2018 Honda Amaze,Honda,6.02,Diesel,Automatic,1199.0,19.05,,4.2,Budget,Small Engine,Medium Mileage,5.020850708924103,Very Good,1,15.888240200166805,https://www.carwale.com/honda-cars/amaze-2018-2021/
+Honda Amaze 2nd Gen,Honda,7.06,Petrol,Automatic,1199.0,18.6,7.0,4.3,Budget,Small Engine,Medium Mileage,5.8882402001668055,Very Good,1,15.512927439532946,https://www.carwale.com/honda-cars/amaze-2nd-gen/
+Honda Amaze,Honda,7.74,Petrol,Automatic,1199.0,19.46,5.0,4.6,Budget,Small Engine,Medium Mileage,6.455379482902419,Excellent,1,16.230191826522102,https://www.carwale.com/honda-cars/amaze/
+Honda BR-V,Honda,9.61,Petrol,Automatic,1498.0,15.39,7.0,4.3,Mid-Range,Medium Engine,Medium Mileage,6.415220293724967,Very Good,1,10.27369826435247,https://www.carwale.com/honda-cars/br-v/
+Honda Brio,Honda,4.82,Petrol,Automatic,1198.0,16.5,5.0,4.5,Budget,Small Engine,Medium Mileage,4.023372287145242,Very Good,1,13.772954924874792,https://www.carwale.com/honda-cars/brio/
+Honda City Hybrid eHEV,Honda,21.0,Hybrid,Automatic,1498.0,27.1,5.0,5.0,Premium,Medium Engine,High Mileage,14.018691588785046,Excellent,1,18.090787716955944,https://www.carwale.com/honda-cars/city-hybrid-ehev/
+Honda City,Honda,12.1,Petrol,Automatic,1498.0,25.25,5.0,4.4,Mid-Range,Medium Engine,High Mileage,8.07743658210948,Very Good,1,16.85580774365821,https://www.carwale.com/honda-cars/city/
+Honda Civic,Honda,17.95,Diesel,Automatic,1799.0,16.5,5.0,4.5,Mid-Range,Large Engine,Medium Mileage,9.977765425236242,Very Good,1,9.171762090050029,https://www.carwale.com/honda-cars/civic/
+Honda Compact SUV,Honda,7.0,,,,,,,Budget,,,,,0,,https://www.carwale.com/honda-cars/compact-suv/
+Honda Concerto,Honda,0.5,Hybrid,Manual,,,5.0,,Budget,,,,,0,,https://www.carwale.com/honda-cars/concerto/
+Honda CR-V Hybrid,Honda,40.0,Hybrid,Automatic,,,,,Luxury,,,,,1,,https://www.carwale.com/honda-cars/cr-v-hybrid/
+Honda CR-V,Honda,28.34,Diesel,Automatic,1997.0,14.4,5.0,4.4,Premium,Large Engine,Low Mileage,14.191286930395593,Very Good,1,7.210816224336505,https://www.carwale.com/honda-cars/cr-v/
+Honda CR-X,Honda,31.0,Petrol,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/honda-cars/crx/
+Honda Elevate based three-row SUV,Honda,17.0,Petrol,Automatic,1490.0,15.31,,4.5,Mid-Range,Medium Engine,Medium Mileage,11.409395973154362,Very Good,1,10.275167785234899,https://www.carwale.com/honda-cars/elevate-based-three-row-suv/
+Honda Elevate EV,Honda,,Electric,,,,,,,,,,,0,,https://www.carwale.com/honda-cars/elevate-ev/
+Honda Elevate,Honda,11.8,Petrol,Automatic,1498.0,27.1,5.0,4.8,Mid-Range,Medium Engine,High Mileage,7.877169559412551,Excellent,1,18.090787716955944,https://www.carwale.com/honda-cars/elevate/
+Expert Reviews,Honda,,Petrol,Manual,,,,,,,,,,0,,https://www.carwale.com/honda-cars/expert-reviews/
+Honda Jazz,Honda,8.11,Diesel,Automatic,1199.0,16.6,5.0,4.4,Mid-Range,Small Engine,Medium Mileage,6.763969974979148,Very Good,1,13.844870725604672,https://www.carwale.com/honda-cars/jazz/
+Honda Mobilio,Honda,7.29,Diesel,Manual,1498.0,17.3,7.0,4.1,Budget,Medium Engine,Medium Mileage,4.866488651535381,Very Good,0,11.548731642189585,https://www.carwale.com/honda-cars/mobilio/
+Honda Car News,Honda,11.8,Hybrid,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/honda-cars/news/
+2023 Honda City,Honda,11.92,Petrol,Automatic,1498.0,17.8,,4.6,Mid-Range,Medium Engine,Medium Mileage,7.957276368491322,Excellent,1,11.882510013351135,https://www.carwale.com/honda-cars/old-generation-city-2023/
+2023 Honda Elevate,Honda,11.79,Petrol,Automatic,1498.0,15.31,,4.5,Mid-Range,Medium Engine,Medium Mileage,7.870493991989318,Very Good,1,10.220293724966623,https://www.carwale.com/honda-cars/old-generation-elevate-2023/
+Honda Prelude,Honda,50.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/honda-cars/prelude/
+Honda Step WGN,Honda,7.49,,Automatic,,,,,Budget,,,,,1,,https://www.carwale.com/honda-cars/stepwgn/
+Honda Super One,Honda,20.0,Electric,,,,,,Premium,,,,,0,,https://www.carwale.com/honda-cars/super-one/
+Videos,Honda,12.0,Hybrid,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/honda-cars/videos/
+Honda WR-V,Honda,3.0,Petrol,,1000.0,,,,Budget,Small Engine,,3.0,,0,,https://www.carwale.com/honda-cars/wr-v/
+Honda ZR-V,Honda,47.99,Hybrid,Automatic,1993.0,22.8,5.0,3.8,Luxury,Large Engine,Medium Mileage,24.079277471149023,Good,1,11.440040140491721,https://www.carwale.com/honda-cars/zr-v/
+Hyundai Accent,Hyundai,5.24,CNG,Manual,1495.0,11.26,5.0,3.8,Budget,Medium Engine,Low Mileage,3.5050167224080266,Good,0,7.5317725752508355,https://www.carwale.com/hyundai-cars/accent/
+2023 Hyundai Alcazar,Hyundai,16.1,Petrol,Automatic,1999.0,14.5,7.0,4.6,Mid-Range,Large Engine,Low Mileage,8.054027013506754,Excellent,1,7.2536268134067035,https://www.carwale.com/hyundai-cars/alcazar-2023-2024/
+Hyundai Alcazar,Hyundai,14.51,Petrol,Automatic,1482.0,10.0,5.0,4.6,Mid-Range,Medium Engine,Low Mileage,9.790823211875844,Excellent,1,6.747638326585696,https://www.carwale.com/hyundai-cars/alcazar/
+2020 Hyundai Aura,Hyundai,6.2,Petrol,Automatic,1197.0,21.0,,4.6,Budget,Small Engine,Medium Mileage,5.179615705931496,Excellent,1,17.543859649122805,https://www.carwale.com/hyundai-cars/aura-2020-2023/
+Hyundai Aura,Hyundai,6.0,CNG,Automatic,1197.0,20.0,5.0,4.6,Budget,Small Engine,Medium Mileage,5.012531328320802,Excellent,1,16.70843776106934,https://www.carwale.com/hyundai-cars/aura/
+Hyundai Bayon,Hyundai,9.79,Petrol,Automatic,,,,4.8,Mid-Range,,,,Excellent,1,,https://www.carwale.com/hyundai-cars/bayon/
+Hyundai Boulder,Hyundai,60.0,,,,,,,Luxury,,,,,0,,https://www.carwale.com/hyundai-cars/boulder/
+Hyundai Casper,Hyundai,6.0,Electric,,,,,,Budget,,,,,0,,https://www.carwale.com/hyundai-cars/casper/
+2023 Hyundai Creta,Hyundai,10.87,Petrol,Automatic,1497.0,16.75,,4.7,Mid-Range,Medium Engine,Medium Mileage,7.261189044756178,Excellent,1,11.189044756179024,https://www.carwale.com/hyundai-cars/creta-2023-2024/
+Hyundai Creta Electric,Hyundai,18.03,Electric,Automatic,2000.0,,5.0,4.8,Mid-Range,Large Engine,,9.015,Excellent,1,,https://www.carwale.com/hyundai-cars/creta-electric/
+Hyundai Creta N Line,Hyundai,19.03,Petrol,Automatic,1482.0,20.0,5.0,4.6,Mid-Range,Medium Engine,Medium Mileage,12.840755735492579,Excellent,1,13.495276653171391,https://www.carwale.com/hyundai-cars/creta-n-line/
+Hyundai Creta,Hyundai,10.91,Petrol,Automatic,1497.0,16.0,5.0,4.6,Mid-Range,Medium Engine,Medium Mileage,7.287909151636606,Excellent,1,10.68804275217101,https://www.carwale.com/hyundai-cars/creta/
+Hyundai Elantra,Hyundai,15.9,Petrol,Automatic,1999.0,14.8,5.0,4.6,Mid-Range,Large Engine,Low Mileage,7.953976988494248,Excellent,1,7.403701850925463,https://www.carwale.com/hyundai-cars/elantra/
+Hyundai Eon,Hyundai,2.96,Petrol,Manual,998.0,20.3,5.0,3.9,Budget,Small Engine,Medium Mileage,2.9659318637274548,Good,0,20.34068136272545,https://www.carwale.com/hyundai-cars/eon/
+Expert Reviews,Hyundai,,Diesel,Automatic,,,,,,,,,,1,,https://www.carwale.com/hyundai-cars/expert-reviews/
+Hyundai Exter,Hyundai,5.81,CNG,Automatic,1197.0,21.0,5.0,4.6,Budget,Small Engine,Medium Mileage,4.853801169590644,Excellent,1,17.543859649122805,https://www.carwale.com/hyundai-cars/exter/
+Hyundai Genesis,Hyundai,35.0,,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/hyundai-cars/genesis/
+Hyundai Getz Prime [2007-2010],Hyundai,3.6,Petrol,Manual,1493.0,20.0,5.0,3.9,Budget,Medium Engine,Medium Mileage,2.4112525117213663,Good,0,13.395847287340924,https://www.carwale.com/hyundai-cars/getzprime20072010/
+2019 Hyundai Grand i10 Nios,Hyundai,5.54,Petrol,Automatic,1197.0,21.0,,4.5,Budget,Small Engine,Medium Mileage,4.628237259816207,Very Good,1,17.543859649122805,https://www.carwale.com/hyundai-cars/grand-i10-nios-2019-2023/
+Hyundai Grand i10 Nios,Hyundai,5.6,Petrol,Automatic,1197.0,20.0,5.0,4.5,Budget,Small Engine,Medium Mileage,4.678362573099415,Very Good,1,16.70843776106934,https://www.carwale.com/hyundai-cars/grand-i10-nios/
+Hyundai Grand i10,Hyundai,5.0,Petrol,Automatic,1197.0,17.49,5.0,4.3,Budget,Small Engine,Medium Mileage,4.177109440267335,Very Good,1,14.611528822055137,https://www.carwale.com/hyundai-cars/grand-i10/
+Hyundai i10 [2010-2017],Hyundai,3.82,Petrol,Automatic,1197.0,16.95,5.0,3.7,Budget,Small Engine,Medium Mileage,3.191311612364244,Good,1,14.160401002506266,https://www.carwale.com/hyundai-cars/i10-2010-2017/
+Hyundai i20 [2012-2014],Hyundai,4.88,Petrol,Automatic,1396.0,15.04,5.0,3.8,Budget,Medium Engine,Medium Mileage,3.4957020057306587,Good,1,10.773638968481375,https://www.carwale.com/hyundai-cars/i20-2012-2014/
+2020 Hyundai i20,Hyundai,7.19,Petrol,Automatic,1197.0,20.3,,4.0,Budget,Small Engine,Medium Mileage,6.006683375104428,Good,1,16.959064327485383,https://www.carwale.com/hyundai-cars/i20-2020-2023/
+Hyundai i20 Active,Hyundai,7.13,Petrol,Automatic,1396.0,17.19,5.0,4.5,Budget,Medium Engine,Medium Mileage,5.107449856733524,Very Good,1,12.313753581661892,https://www.carwale.com/hyundai-cars/i20-active/
+2021 Hyundai i20 N Line,Hyundai,10.19,Petrol,Automatic,998.0,20.2,,4.2,Mid-Range,Small Engine,Medium Mileage,10.210420841683367,Very Good,1,20.240480961923847,https://www.carwale.com/hyundai-cars/i20-n-line-2021-2023/
+Hyundai i20 N Line,Hyundai,9.27,Petrol,Automatic,998.0,14.6,5.0,4.7,Mid-Range,Small Engine,Low Mileage,9.288577154308618,Excellent,1,14.629258517034067,https://www.carwale.com/hyundai-cars/i20-n-line/
+Hyundai i20,Hyundai,6.0,Petrol,Automatic,1197.0,19.0,5.0,4.6,Budget,Small Engine,Medium Mileage,5.012531328320802,Excellent,1,15.873015873015872,https://www.carwale.com/hyundai-cars/i20/
+Hyundai Ioniq 5,Hyundai,55.7,Electric,Automatic,1984.0,15.0,5.0,4.0,Luxury,Large Engine,Medium Mileage,28.07459677419355,Good,1,7.560483870967742,https://www.carwale.com/hyundai-cars/ioniq-5/
+Hyundai Ioniq 6,Hyundai,50.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/hyundai-cars/ioniq-6/
+Hyundai Ioniq 9,Hyundai,120.0,Electric,Automatic,2998.0,,,4.5,Luxury,Very Large Engine,,40.0266844563042,Very Good,1,,https://www.carwale.com/hyundai-cars/ioniq-9/
+Hyundai mid-size SUV,Hyundai,10.0,Petrol,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/hyundai-cars/mid-size-suv/
+Hyundai New i20,Hyundai,5.99,Petrol,Automatic,1197.0,,,4.6,Budget,Small Engine,,5.004177109440268,Excellent,1,,https://www.carwale.com/hyundai-cars/new-i20/
+Hyundai New Kona,Hyundai,9.0,Electric,,2000.0,,,,Mid-Range,Large Engine,,4.5,,0,,https://www.carwale.com/hyundai-cars/new-kona/
+Hyundai New Santa Fe,Hyundai,45.0,Hybrid,,,,,4.9,Luxury,,,,Excellent,0,,https://www.carwale.com/hyundai-cars/new-santa-fe/
+Hyundai Car News,Hyundai,0.11,Hybrid,,,,,,Budget,,,,,0,,https://www.carwale.com/hyundai-cars/news/
+Hyundai Next-gen Aura,Hyundai,6.0,Petrol,Automatic,1197.0,,,4.8,Budget,Small Engine,,5.012531328320802,Excellent,1,,https://www.carwale.com/hyundai-cars/next-gen-aura/
+Hyundai Next-gen Creta,Hyundai,11.0,Petrol,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/hyundai-cars/next-gen-creta/
+Hyundai Next-gen Grand i10 Nios,Hyundai,5.6,Petrol,Automatic,1197.0,,,4.5,Budget,Small Engine,,4.678362573099415,Very Good,1,,https://www.carwale.com/hyundai-cars/next-gen-grand-i10-nios/
+2023 Hyundai Exter,Hyundai,5.74,Petrol,Automatic,1197.0,19.4,,4.7,Budget,Small Engine,Medium Mileage,4.795321637426901,Excellent,1,16.20718462823726,https://www.carwale.com/hyundai-cars/old-generation-exter-2023/
+2023 Hyundai Ioniq 5,Hyundai,46.3,Electric,Automatic,,,,4.6,Luxury,,,,Excellent,1,,https://www.carwale.com/hyundai-cars/old-generation-ioniq-5-2023/
+2023 Hyundai Verna,Hyundai,10.8,Petrol,Automatic,1497.0,18.6,,4.7,Mid-Range,Medium Engine,Medium Mileage,7.214428857715431,Excellent,1,12.424849699398798,https://www.carwale.com/hyundai-cars/old-generation-verna-2023/
+Hyundai Palisade,Hyundai,40.0,Petrol,Automatic,,,,4.7,Luxury,,,,Excellent,1,,https://www.carwale.com/hyundai-cars/palisade/
+2014 Hyundai Santa Fe,Hyundai,27.93,Hybrid,Automatic,,12.0,,4.6,Premium,,Low Mileage,,Excellent,1,,https://www.carwale.com/hyundai-cars/santa-fe-2014-2017/
+Hyundai Santro,Hyundai,3.91,Petrol,Automatic,1086.0,20.15,5.0,4.3,Budget,Small Engine,Medium Mileage,3.6003683241252302,Very Good,1,18.554327808471452,https://www.carwale.com/hyundai-cars/santro/
+Hyundai Sonata,Hyundai,19.46,Petrol,Automatic,2359.0,7.0,5.0,3.9,Mid-Range,Large Engine,Low Mileage,8.249258160237389,Good,1,2.967359050445104,https://www.carwale.com/hyundai-cars/sonata/
+Hyundai Stargazer,Hyundai,9.6,Petrol,Automatic,,,,4.8,Mid-Range,,,,Excellent,1,,https://www.carwale.com/hyundai-cars/stargazer/
+Hyundai Staria,Hyundai,55.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/hyundai-cars/staria/
+Hyundai sub-compact EV SUV,Hyundai,12.0,Electric,Automatic,998.0,,,4.7,Mid-Range,Small Engine,,12.024048096192384,Excellent,1,,https://www.carwale.com/hyundai-cars/sub-compact-ev-suv/
+Hyundai Terracan [2003-2006],Hyundai,18.49,,Manual,,,,,Mid-Range,,,,,0,,https://www.carwale.com/hyundai-cars/terracan20032006/
+Hyundai Tucson Facelift,Hyundai,29.0,Diesel,Automatic,,,,4.8,Premium,,,,Excellent,1,,https://www.carwale.com/hyundai-cars/tucson-facelift/
+2022 Hyundai Tucson,Hyundai,27.32,Diesel,Automatic,1997.0,17.5,,4.0,Premium,Large Engine,Medium Mileage,13.680520781171758,Good,1,8.763144717075614,https://www.carwale.com/hyundai-cars/tucson/
+2023 Hyundai Venue,Hyundai,7.26,Petrol,Automatic,1197.0,17.5,,4.6,Budget,Small Engine,Medium Mileage,6.06516290726817,Excellent,1,14.619883040935672,https://www.carwale.com/hyundai-cars/venue-2023/
+2023 Hyundai Venue N Line,Hyundai,11.11,Petrol,Automatic,998.0,18.1,,4.8,Mid-Range,Small Engine,Medium Mileage,11.132264529058116,Excellent,1,18.136272545090183,https://www.carwale.com/hyundai-cars/venue-n-line-2023/
+Hyundai Venue N Line,Hyundai,10.66,Petrol,Automatic,998.0,9.2,5.0,4.8,Mid-Range,Small Engine,Low Mileage,10.681362725450903,Excellent,1,9.218436873747494,https://www.carwale.com/hyundai-cars/venue-n-line/
+Hyundai Venue,Hyundai,8.4,Petrol,Automatic,1197.0,18.74,5.0,4.7,Mid-Range,Small Engine,Medium Mileage,7.017543859649123,Excellent,1,15.655806182121971,https://www.carwale.com/hyundai-cars/venue/
+Hyundai Verna,Hyundai,10.99,Petrol,Automatic,1497.0,7.0,5.0,4.8,Mid-Range,Medium Engine,Low Mileage,7.341349365397462,Excellent,1,4.676018704074816,https://www.carwale.com/hyundai-cars/verna/
+Videos,Hyundai,10.0,Electric,Automatic,,,6.0,,Mid-Range,,,,,1,,https://www.carwale.com/hyundai-cars/videos/
+Hyundai Xcent,Hyundai,5.81,Diesel,Automatic,1197.0,16.1,5.0,4.2,Budget,Small Engine,Medium Mileage,4.853801169590644,Very Good,1,13.45029239766082,https://www.carwale.com/hyundai-cars/xcent/
+2023 Kia Carens,Kia,10.45,Diesel,Automatic,1497.0,16.0,7.0,4.5,Mid-Range,Medium Engine,Medium Mileage,6.98062792251169,Very Good,1,10.68804275217101,https://www.carwale.com/kia-cars/carens-2023-2024/
+Kia Carens Clavis EV,Kia,18.04,Electric,Automatic,1497.0,20.0,7.0,4.8,Mid-Range,Medium Engine,Medium Mileage,12.050768203072812,Excellent,1,13.360053440213761,https://www.carwale.com/kia-cars/carens-clavis-ev/
+Kia Carens Clavis,Kia,,Petrol,Automatic,1497.0,16.66,7.0,4.7,,Medium Engine,Medium Mileage,,Excellent,1,11.128924515698062,https://www.carwale.com/kia-cars/carens-clavis/
+Kia Carens,Kia,11.12,Petrol,Automatic,1497.0,15.0,7.0,4.5,Mid-Range,Medium Engine,Medium Mileage,7.42818971275885,Very Good,1,10.02004008016032,https://www.carwale.com/kia-cars/carens/
+2020 Kia Carnival,Kia,25.15,Diesel,Automatic,2199.0,13.9,7.0,4.4,Premium,Large Engine,Low Mileage,11.437016825829922,Very Good,1,6.321055025011368,https://www.carwale.com/kia-cars/carnival-2020-2023/
+Kia Carnival,Kia,59.65,Diesel,Automatic,2151.0,14.85,7.0,3.1,Luxury,Large Engine,Low Mileage,27.731287773128777,Good,1,6.903765690376568,https://www.carwale.com/kia-cars/carnival/
+Kia EV3,Kia,20.0,Electric,,,,,,Premium,,,,,0,,https://www.carwale.com/kia-cars/ev3/
+Kia EV5,Kia,30.0,Electric,,,,,,Premium,,,,,0,,https://www.carwale.com/kia-cars/ev5/
+2022 Kia EV6,Kia,60.97,Electric,Automatic,,,,4.6,Luxury,,,,Excellent,1,,https://www.carwale.com/kia-cars/ev6-2022-2025/
+Kia EV6,Kia,65.98,Electric,Automatic,1995.0,13.0,5.0,5.0,Luxury,Large Engine,Low Mileage,33.07268170426066,Excellent,1,6.516290726817043,https://www.carwale.com/kia-cars/ev6/
+Kia EV9,Kia,130.0,Electric,Automatic,2998.0,14.0,6.0,4.5,Luxury,Very Large Engine,Low Mileage,43.36224149432955,Very Good,1,4.66977985323549,https://www.carwale.com/kia-cars/ev9/
+Expert Reviews,Kia,,Diesel,Automatic,,,,,,,,,,1,,https://www.carwale.com/kia-cars/expert-reviews/
+Kia New Sonet,Kia,8.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/kia-cars/new-sonet/
+Kia Car News,Kia,27.99,CNG,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/kia-cars/news/
+Kia Old Generation Seltos 2024,Kia,10.79,Petrol,Automatic,1497.0,17.0,5.0,4.7,Mid-Range,Medium Engine,Medium Mileage,7.207748830995324,Excellent,1,11.356045424181698,https://www.carwale.com/kia-cars/old-generation-seltos-2024/
+2025 Kia Syros,Kia,8.67,Diesel,Automatic,998.0,18.2,,4.6,Mid-Range,Small Engine,Medium Mileage,8.687374749498998,Excellent,1,18.23647294589178,https://www.carwale.com/kia-cars/old-generation-syros-2025/
+Kia Rio,Kia,3.0,,,,,,,Budget,,,,,0,,https://www.carwale.com/kia-cars/rio/
+Kia Seltos,Kia,11.0,Petrol,Automatic,1497.0,10.7,5.0,4.5,Mid-Range,Medium Engine,Low Mileage,7.348029392117568,Very Good,1,7.147628590514362,https://www.carwale.com/kia-cars/seltos/
+2024 Kia Sonet,Kia,7.99,Petrol,Automatic,1197.0,17.5,,4.5,Budget,Small Engine,Medium Mileage,6.675020885547202,Very Good,1,14.619883040935672,https://www.carwale.com/kia-cars/sonet-2024-2024/
+Kia Sonet,Kia,7.41,Petrol,Automatic,1197.0,19.2,5.0,4.0,Budget,Small Engine,Medium Mileage,6.190476190476191,Good,1,16.040100250626566,https://www.carwale.com/kia-cars/sonet/
+Kia Sorento,Kia,27.99,Hybrid,Automatic,2151.0,17.66,7.0,5.0,Premium,Large Engine,Medium Mileage,13.01255230125523,Excellent,1,8.210134821013481,https://www.carwale.com/kia-cars/sorento/
+Kia Syros EV,Kia,13.49,Electric,Automatic,1493.0,,5.0,3.6,Mid-Range,Medium Engine,,9.035498995311455,Good,1,,https://www.carwale.com/kia-cars/syros-ev/
+Kia Syros Flex fuel,Kia,16.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/kia-cars/syros-flex-fuel/
+Kia Syros,Kia,8.42,Petrol,Automatic,998.0,18.2,5.0,4.7,Mid-Range,Small Engine,Medium Mileage,8.43687374749499,Excellent,1,18.23647294589178,https://www.carwale.com/kia-cars/syros/
+Kia Tasman,Kia,40.0,Petrol,Automatic,,,,,Luxury,,,,,1,,https://www.carwale.com/kia-cars/tasman/
+Videos,Kia,5.0,Diesel,Automatic,,,,,Budget,,,,,1,,https://www.carwale.com/kia-cars/videos/
+Mahindra Alturas G4,Mahindra,27.7,Diesel,Automatic,2157.0,11.5,7.0,4.7,Premium,Large Engine,Low Mileage,12.841910060268892,Excellent,1,5.331478905887807,https://www.carwale.com/mahindra-cars/alturas-g4/
+Mahindra Armada,Mahindra,4.68,Petrol,Manual,2112.0,,10.0,4.5,Budget,Large Engine,,2.215909090909091,Very Good,0,,https://www.carwale.com/mahindra-cars/armada/
+Mahindra BE 6 Facelift,Mahindra,5.0,Electric,,,,,4.7,Budget,,,,Excellent,0,,https://www.carwale.com/mahindra-cars/be-6-facelift/
+Mahindra BE 6 FE 2026,Mahindra,6.0,Electric,,,,,5.0,Budget,,,,Excellent,0,,https://www.carwale.com/mahindra-cars/be-6-fe-2026/
+Mahindra BE 6 Sporteq,Mahindra,19.45,Electric,Automatic,,,5.0,5.0,Mid-Range,,,,Excellent,1,,https://www.carwale.com/mahindra-cars/be-6-sporteq/
+Mahindra BE.07,Mahindra,25.0,Electric,,,,,,Premium,,,,,0,,https://www.carwale.com/mahindra-cars/be07/
+Mahindra BE.09,Mahindra,22.0,Electric,,,,,,Premium,,,,,0,,https://www.carwale.com/mahindra-cars/be09/
+2022 Mahindra Bolero,Mahindra,7.99,Petrol,Automatic,1493.0,16.7,,4.6,Budget,Medium Engine,Medium Mileage,5.351640991292699,Excellent,1,11.18553248492967,https://www.carwale.com/mahindra-cars/bolero-2022/
+Mahindra Bolero 2027,Mahindra,10.0,Diesel,Automatic,,,7.0,4.7,Mid-Range,,,,Excellent,1,,https://www.carwale.com/mahindra-cars/bolero-2027/
+2022 Mahindra Bolero Neo,Mahindra,8.49,Diesel,Manual,1493.0,17.2,,4.6,Mid-Range,Medium Engine,Medium Mileage,5.686537173476222,Excellent,0,11.520428667113194,https://www.carwale.com/mahindra-cars/bolero-neo-2022/
+Mahindra Bolero Neo Plus,Mahindra,11.39,Diesel,Automatic,2184.0,17.0,9.0,4.7,Mid-Range,Large Engine,Medium Mileage,5.215201465201465,Excellent,1,7.783882783882784,https://www.carwale.com/mahindra-cars/bolero-neo-plus/
+Mahindra Bolero Neo,Mahindra,8.99,Diesel,Automatic,1493.0,16.0,7.0,4.2,Mid-Range,Medium Engine,Medium Mileage,6.021433355659745,Very Good,1,10.716677829872738,https://www.carwale.com/mahindra-cars/bolero-neo/
+Mahindra Bolero,Mahindra,,Diesel,Automatic,1493.0,16.0,7.0,4.6,,Medium Engine,Medium Mileage,,Excellent,1,10.716677829872738,https://www.carwale.com/mahindra-cars/bolero/
+Mahindra e2o [2014-2016],Mahindra,6.17,Electric,Automatic,,80.0,,2.7,Budget,,High Mileage,,Low,1,,https://www.carwale.com/mahindra-cars/e2o-2014-2016/
+Mahindra e2o PLUS,Mahindra,7.48,Electric,Automatic,,,,4.1,Budget,,,,Very Good,1,,https://www.carwale.com/mahindra-cars/e2o-plus/
+Mahindra eKUV100,Mahindra,2.0,Electric,,,,,,Budget,,,,,0,,https://www.carwale.com/mahindra-cars/ekuv100/
+Expert Reviews,Mahindra,,Diesel,Automatic,,,,,,,,,,1,,https://www.carwale.com/mahindra-cars/expert-reviews/
+Mahindra Jeep,Mahindra,1.4,Diesel,Automatic,2200.0,8.0,5.0,3.9,Budget,Large Engine,Low Mileage,0.6363636363636362,Good,1,3.6363636363636362,https://www.carwale.com/mahindra-cars/jeep/
+Mahindra KUV100 NXT,Mahindra,4.96,Petrol,Manual,1198.0,18.15,5.0,4.0,Budget,Small Engine,Medium Mileage,4.140233722871452,Good,0,15.150250417362269,https://www.carwale.com/mahindra-cars/kuv100-nxt/
+2018 Mahindra Marazzo,Mahindra,10.0,Petrol,Manual,1497.0,17.3,7.0,4.7,Mid-Range,Medium Engine,Medium Mileage,6.680026720106881,Excellent,0,11.556446225784905,https://www.carwale.com/mahindra-cars/marazzo-2018-2020/
+Mahindra Marazzo,Mahindra,14.06,Diesel,Automatic,1497.0,16.5,7.0,4.3,Mid-Range,Medium Engine,Medium Mileage,9.392117568470274,Very Good,1,11.022044088176353,https://www.carwale.com/mahindra-cars/marazzo/
+Mahindra Marshal,Mahindra,5.99,Petrol,Manual,1000.0,,,,Budget,Small Engine,,5.99,,0,,https://www.carwale.com/mahindra-cars/marshal/
+Mahindra Car News,Mahindra,10.32,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mahindra-cars/news/
+2016 Mahindra NuvoSport,Mahindra,7.98,Diesel,Automatic,1493.0,17.4,,4.6,Budget,Medium Engine,Medium Mileage,5.344943067649029,Excellent,1,11.654387139986603,https://www.carwale.com/mahindra-cars/nuvosport/
+Mahindra Old Generation XUV700,Mahindra,13.45,Diesel,Automatic,1997.0,14.9,5.0,4.6,Mid-Range,Large Engine,Low Mileage,6.735102653980971,Excellent,1,7.461191787681522,https://www.carwale.com/mahindra-cars/old-generation-xuv700/
+2012 Mahindra Quanto,Mahindra,7.03,Petrol,Manual,1493.0,17.1,,3.4,Budget,Medium Engine,Medium Mileage,4.708640321500335,Good,0,11.453449430676493,https://www.carwale.com/mahindra-cars/quanto-2012-2016/
+Mahindra REVAi,Mahindra,3.79,Electric,,,65.0,,3.3,Budget,,High Mileage,,Good,0,,https://www.carwale.com/mahindra-cars/revai/
+Mahindra Scorpio 2021,Mahindra,10.24,Diesel,Manual,2523.0,14.93,7.0,4.6,Mid-Range,Very Large Engine,Low Mileage,4.058660325009909,Excellent,0,5.917558462148236,https://www.carwale.com/mahindra-cars/scorpio-2021/
+Mahindra Scorpio Facelift,Mahindra,13.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mahindra-cars/scorpio-facelift/
+Mahindra Scorpio Lifestyler,Mahindra,17.25,Diesel,Automatic,2184.0,,,4.5,Mid-Range,Large Engine,,7.898351648351648,Very Good,1,,https://www.carwale.com/mahindra-cars/scorpio-lifestyler/
+Mahindra Scorpio N Facelift,Mahindra,13.69,Diesel,Automatic,1997.0,,5.0,4.7,Mid-Range,Large Engine,,6.85528292438658,Excellent,1,,https://www.carwale.com/mahindra-cars/scorpio-n-facelift/
+Mahindra Scorpio N,Mahindra,13.69,Diesel,Automatic,1997.0,14.6,7.0,4.7,Mid-Range,Large Engine,Low Mileage,6.85528292438658,Excellent,1,7.3109664496745115,https://www.carwale.com/mahindra-cars/scorpio-n/
+Mahindra Scorpio,Mahindra,13.37,Diesel,Automatic,2184.0,15.0,7.0,4.8,Mid-Range,Large Engine,Medium Mileage,6.121794871794871,Excellent,1,6.868131868131868,https://www.carwale.com/mahindra-cars/scorpio/
+2025 Mahindra Thar,Mahindra,10.32,Diesel,Automatic,1497.0,14.25,,4.6,Mid-Range,Medium Engine,Low Mileage,6.8937875751503,Excellent,1,9.519038076152306,https://www.carwale.com/mahindra-cars/thar-2025/
+Mahindra Thar.e,Mahindra,20.0,Electric,,,,,4.3,Premium,,,,Very Good,0,,https://www.carwale.com/mahindra-cars/thar-electric/
+Mahindra Thar OG,Mahindra,10.32,Diesel,Automatic,1497.0,10.0,4.0,4.8,Mid-Range,Medium Engine,Low Mileage,6.8937875751503,Excellent,1,6.680026720106881,https://www.carwale.com/mahindra-cars/thar-og/
+Mahindra Thar Roxx,Mahindra,12.52,Diesel,Automatic,1997.0,15.2,5.0,4.7,Mid-Range,Large Engine,Medium Mileage,6.2694041061592385,Excellent,1,7.611417125688532,https://www.carwale.com/mahindra-cars/thar-roxx/
+Mahindra TUV300,Mahindra,8.59,Petrol,Manual,1493.0,18.49,7.0,4.5,Mid-Range,Medium Engine,Medium Mileage,5.753516409912927,Very Good,0,12.384460817146683,https://www.carwale.com/mahindra-cars/tuv300/
+Mahindra Verito Vibe CS,Mahindra,6.55,Diesel,Manual,1461.0,20.8,5.0,4.1,Budget,Medium Engine,Medium Mileage,4.483230663928816,Very Good,0,14.236824093086927,https://www.carwale.com/mahindra-cars/veritovibecs/
+Videos,Mahindra,19.45,Diesel,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/mahindra-cars/videos/
+Mahindra Vision S Compact SUV,Mahindra,10.5,Diesel,Manual,1500.0,,,4.6,Mid-Range,Medium Engine,,7.0,Excellent,0,,https://www.carwale.com/mahindra-cars/vision-s-compact-suv/
+Mahindra Vision S Sub Compact SUV,Mahindra,9.3,Diesel,,,,,4.7,Mid-Range,,,,Excellent,0,,https://www.carwale.com/mahindra-cars/vision-s-sub-compact-suv/
+Mahindra Vision SXT,Mahindra,13.5,Hybrid,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mahindra-cars/vision-sxt/
+Mahindra Vision T,Mahindra,12.5,Hybrid,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mahindra-cars/vision-t/
+Mahindra Vision X Compact SUV,Mahindra,11.0,Electric,,,,,4.6,Mid-Range,,,,Excellent,0,,https://www.carwale.com/mahindra-cars/vision-x-compact-suv/
+Mahindra Vision X Sub Compact SUV,Mahindra,9.5,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mahindra-cars/vision-x-sub-compact-suv/
+Mahindra Voyager,Mahindra,5.81,,Manual,2118.0,,,,Budget,Large Engine,,2.7431539187913123,,0,,https://www.carwale.com/mahindra-cars/voyager/
+Mahindra XEV 7e,Mahindra,0.9,Electric,,,,,,Budget,,,,,0,,https://www.carwale.com/mahindra-cars/xev-7e/
+Mahindra XEV 9e,Mahindra,21.9,Electric,Automatic,,,5.0,4.7,Premium,,,,Excellent,1,,https://www.carwale.com/mahindra-cars/xev-9e/
+Mahindra XEV 9S,Mahindra,20.65,Electric,Automatic,2184.0,16.0,7.0,4.6,Premium,Large Engine,Medium Mileage,9.455128205128204,Excellent,1,7.326007326007326,https://www.carwale.com/mahindra-cars/xev-9s/
+Mahindra XUV 3XO EV,Mahindra,13.89,Electric,Automatic,7000.0,,5.0,4.7,Mid-Range,Very Large Engine,,1.9842857142857144,Excellent,1,,https://www.carwale.com/mahindra-cars/xuv-3xo-ev/
+Mahindra XUV 3XO,Mahindra,7.79,Petrol,Automatic,1197.0,20.1,5.0,3.9,Budget,Small Engine,Medium Mileage,6.507936507936508,Good,1,16.791979949874687,https://www.carwale.com/mahindra-cars/xuv-3xo/
+Mahindra XUV 7XO,Mahindra,13.99,Diesel,Automatic,1997.0,16.0,7.0,4.5,Mid-Range,Large Engine,Medium Mileage,7.00550826239359,Very Good,1,8.01201802704056,https://www.carwale.com/mahindra-cars/xuv-7xo/
+Mahindra XUV300 TurboSport,Mahindra,9.31,Petrol,Manual,1197.0,18.2,5.0,4.7,Mid-Range,Small Engine,Medium Mileage,7.777777777777779,Excellent,0,15.2046783625731,https://www.carwale.com/mahindra-cars/xuv300-turbosport/
+Mahindra XUV400,Mahindra,15.49,Petrol,Automatic,998.0,20.0,5.0,4.0,Mid-Range,Small Engine,Medium Mileage,15.521042084168338,Good,1,20.04008016032064,https://www.carwale.com/mahindra-cars/xuv400/
+Mahindra XUV500,Mahindra,12.37,Diesel,Automatic,2179.0,15.1,7.0,4.4,Mid-Range,Large Engine,Medium Mileage,5.676916016521339,Very Good,1,6.9297843047269385,https://www.carwale.com/mahindra-cars/xuv500/
+Mahindra Xylo,Mahindra,8.86,Diesel,Manual,2489.0,13.9,8.0,4.5,Mid-Range,Large Engine,Low Mileage,3.5596625150662917,Very Good,0,5.584572117316192,https://www.carwale.com/mahindra-cars/xylo/
+Maruti Suzuki 1000 [1990-2000],Maruti Suzuki,3.2,,Manual,1000.0,11.0,,4.2,Budget,Small Engine,Low Mileage,3.2,Very Good,0,11.0,https://www.carwale.com/maruti-suzuki-cars/1000-1990-2000/
+Maruti Suzuki 800 [2008-2014],Maruti Suzuki,2.06,Petrol,Manual,796.0,12.0,4.0,4.3,Budget,Small Engine,Low Mileage,2.587939698492462,Very Good,0,15.07537688442211,https://www.carwale.com/maruti-suzuki-cars/800-2008-2014/
+Maruti Suzuki A-Star,Maruti Suzuki,3.88,Petrol,Automatic,998.0,16.98,5.0,3.9,Budget,Small Engine,Medium Mileage,3.8877755511022043,Good,1,17.014028056112227,https://www.carwale.com/maruti-suzuki-cars/a-star/
+Maruti Suzuki Alto 800,Maruti Suzuki,3.25,CNG,Automatic,796.0,22.03,4.0,4.5,Budget,Small Engine,Medium Mileage,4.082914572864322,Very Good,1,27.675879396984925,https://www.carwale.com/maruti-suzuki-cars/alto-800/
+Maruti Suzuki Alto K10 [2014-2020],Maruti Suzuki,3.56,Petrol,Automatic,998.0,24.01,4.0,4.4,Budget,Small Engine,Medium Mileage,3.567134268537074,Very Good,1,24.05811623246493,https://www.carwale.com/maruti-suzuki-cars/alto-k10-2014-2020/
+Maruti Suzuki Alto K10,Maruti Suzuki,3.7,Petrol,Automatic,998.0,14.5,4.0,4.6,Budget,Small Engine,Low Mileage,3.7074148296593186,Excellent,1,14.529058116232466,https://www.carwale.com/maruti-suzuki-cars/alto-k10/
+Maruti Suzuki Baleno [1999-2007],Maruti Suzuki,6.01,Petrol,Automatic,1590.0,11.2,5.0,4.5,Budget,Medium Engine,Low Mileage,3.779874213836478,Very Good,1,7.044025157232704,https://www.carwale.com/maruti-suzuki-cars/baleno-1999-2007/
+Maruti Suzuki Baleno,Maruti Suzuki,6.1,CNG,Automatic,1197.0,24.77,5.0,2.9,Budget,Small Engine,Medium Mileage,5.096073517126149,Low,1,20.693400167084377,https://www.carwale.com/maruti-suzuki-cars/baleno/
+Maruti Suzuki Brezza,Maruti Suzuki,7.4,Petrol,Automatic,998.0,19.96,5.0,4.9,Budget,Small Engine,Medium Mileage,7.414829659318637,Excellent,1,20.0,https://www.carwale.com/maruti-suzuki-cars/brezza/
+2017 Maruti Celerio,Maruti Suzuki,4.36,Petrol,Automatic,998.0,22.61,,4.4,Budget,Small Engine,Medium Mileage,4.3687374749499,Very Good,1,22.655310621242485,https://www.carwale.com/maruti-suzuki-cars/celerio-2017-2021/
+Maruti Suzuki Celerio X,Maruti Suzuki,4.85,Petrol,Automatic,998.0,22.61,5.0,4.5,Budget,Small Engine,Medium Mileage,4.859719438877756,Very Good,1,22.655310621242485,https://www.carwale.com/maruti-suzuki-cars/celerio-x/
+Maruti Suzuki Celerio,Maruti Suzuki,4.7,CNG,Automatic,998.0,18.42,5.0,4.1,Budget,Small Engine,Medium Mileage,4.709418837675351,Very Good,1,18.45691382765531,https://www.carwale.com/maruti-suzuki-cars/celerio/
+Maruti Suzuki Ciaz,Maruti Suzuki,,Diesel,Automatic,1462.0,28.09,,4.4,,Medium Engine,High Mileage,,Very Good,1,19.213406292749657,https://www.carwale.com/maruti-suzuki-cars/ciaz/
+2020 Maruti Dzire,Maruti Suzuki,6.52,Petrol,Automatic,1197.0,22.8,,4.6,Budget,Small Engine,Medium Mileage,5.446950710108605,Excellent,1,19.04761904761905,https://www.carwale.com/maruti-suzuki-cars/dzire-2020-2024/
+Maruti Suzuki Dzire,Maruti Suzuki,6.31,CNG,Automatic,1197.0,25.71,5.0,4.8,Budget,Small Engine,High Mileage,5.271512113617376,Excellent,1,21.478696741854638,https://www.carwale.com/maruti-suzuki-cars/dzire/
+Maruti Suzuki e Vitara,Maruti Suzuki,16.19,Electric,Automatic,2000.0,,5.0,4.3,Mid-Range,Large Engine,,8.095,Very Good,1,,https://www.carwale.com/maruti-suzuki-cars/e-vitara/
+2010 Maruti Eeco,Maruti Suzuki,3.54,CNG,Manual,1196.0,16.16,5.0,4.4,Budget,Small Engine,Medium Mileage,2.959866220735786,Very Good,0,13.511705685618729,https://www.carwale.com/maruti-suzuki-cars/eeco-2010-2022/
+Maruti Suzuki Eeco,Maruti Suzuki,5.28,CNG,Automatic,1197.0,19.7,5.0,4.6,Budget,Small Engine,Medium Mileage,4.4110275689223055,Excellent,1,16.4578111946533,https://www.carwale.com/maruti-suzuki-cars/eeco/
+2018 Maruti Ertiga,Maruti Suzuki,8.13,Petrol,Automatic,1462.0,19.01,,4.5,Mid-Range,Medium Engine,Medium Mileage,5.560875512995897,Very Good,1,13.002735978112176,https://www.carwale.com/maruti-suzuki-cars/ertiga-2018-2022/
+Maruti Suzuki Ertiga,Maruti Suzuki,8.8,CNG,Automatic,1462.0,18.01,7.0,4.6,Mid-Range,Medium Engine,Medium Mileage,6.019151846785227,Excellent,1,12.3187414500684,https://www.carwale.com/maruti-suzuki-cars/ertiga/
+Maruti Suzuki Esteem,Maruti Suzuki,4.44,Petrol,Manual,1298.0,11.3,5.0,4.1,Budget,Medium Engine,Low Mileage,3.4206471494607094,Very Good,0,8.705701078582436,https://www.carwale.com/maruti-suzuki-cars/esteem/
+Maruti Suzuki Estilo,Maruti Suzuki,3.55,Petrol,Manual,998.0,19.0,5.0,3.7,Budget,Small Engine,Medium Mileage,3.5571142284569137,Good,0,19.038076152304612,https://www.carwale.com/maruti-suzuki-cars/estilo/
+Expert Reviews,Maruti Suzuki,,CNG,Automatic,,,,,,,,,,1,,https://www.carwale.com/maruti-suzuki-cars/expert-reviews/
+Maruti Suzuki Fronx Facelift,Maruti Suzuki,7.0,Hybrid,,,,,4.3,Budget,,,,Very Good,0,,https://www.carwale.com/maruti-suzuki-cars/fronx-facelift/
+Maruti Suzuki Fronx Flex Fuel,Maruti Suzuki,5.0,Petrol,Manual,1000.0,,,,Budget,Small Engine,,5.0,,0,,https://www.carwale.com/maruti-suzuki-cars/fronx-flex-fuel/
+Maruti Suzuki Fronx,Maruti Suzuki,,Petrol,Automatic,1197.0,21.5,5.0,4.6,,Small Engine,Medium Mileage,,Excellent,1,17.96157059314954,https://www.carwale.com/maruti-suzuki-cars/fronx/
+Maruti Suzuki Futuro-E,Maruti Suzuki,10.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/maruti-suzuki-cars/futuro-e/
+Maruti Suzuki Grand Vitara [2009-2015],Maruti Suzuki,23.71,Petrol,Automatic,2393.0,9.0,5.0,4.0,Premium,Large Engine,Low Mileage,9.908065190137902,Good,1,3.760969494358546,https://www.carwale.com/maruti-suzuki-cars/grand-vitara-2009-2015/
+Maruti Suzuki Grand Vitara,Maruti Suzuki,10.77,Petrol,Automatic,1462.0,27.97,5.0,4.5,Mid-Range,Medium Engine,High Mileage,7.366621067031463,Very Good,1,19.131326949384405,https://www.carwale.com/maruti-suzuki-cars/grand-vitara/
+Maruti Suzuki Gypsy,Maruti Suzuki,6.5,Petrol,Manual,1298.0,11.96,8.0,4.5,Budget,Medium Engine,Low Mileage,5.007704160246533,Very Good,0,9.214175654853621,https://www.carwale.com/maruti-suzuki-cars/gypsy/
+Maruti Suzuki Ignis,Maruti Suzuki,5.35,Petrol,Automatic,1197.0,20.85,,4.6,Budget,Small Engine,Medium Mileage,4.469507101086049,Excellent,1,17.41854636591479,https://www.carwale.com/maruti-suzuki-cars/ignis/
+Maruti Suzuki Invicto,Maruti Suzuki,24.97,Hybrid,Automatic,1987.0,23.0,7.0,4.5,Premium,Large Engine,Medium Mileage,12.56668344237544,Very Good,1,11.575239053850025,https://www.carwale.com/maruti-suzuki-cars/invicto/
+Maruti Suzuki Jimny,Maruti Suzuki,12.32,Petrol,Automatic,1462.0,16.94,4.0,3.7,Mid-Range,Medium Engine,Medium Mileage,8.426812585499317,Good,1,11.58686730506156,https://www.carwale.com/maruti-suzuki-cars/jimny/
+Maruti Suzuki Kizashi,Maruti Suzuki,16.98,Petrol,Automatic,2393.0,8.0,5.0,4.3,Mid-Range,Large Engine,Low Mileage,7.095695779356457,Very Good,1,3.343083994985374,https://www.carwale.com/maruti-suzuki-cars/kizashi/
+Maruti Suzuki New Ertiga,Maruti Suzuki,10.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/maruti-suzuki-cars/new-ertiga/
+Maruti Suzuki Car News,Maruti Suzuki,0.025,CNG,Automatic,1500.0,,,,Budget,Medium Engine,,0.016666666666666666,,1,,https://www.carwale.com/maruti-suzuki-cars/news/
+2022 Maruti Baleno,Maruti Suzuki,5.99,CNG,Automatic,1197.0,22.33,,4.5,Budget,Small Engine,Medium Mileage,5.004177109440268,Very Good,1,18.65497076023392,https://www.carwale.com/maruti-suzuki-cars/old-generation-baleno-2022/
+2022 Maruti Brezza,Maruti Suzuki,8.26,Petrol,Automatic,1462.0,19.32,,4.5,Mid-Range,Medium Engine,Medium Mileage,5.649794801641587,Very Good,1,13.214774281805745,https://www.carwale.com/maruti-suzuki-cars/old-generation-brezza-2022/
+Maruti Suzuki Omni,Maruti Suzuki,2.08,Petrol,Manual,796.0,10.9,2.0,4.4,Budget,Small Engine,Low Mileage,2.6130653266331656,Very Good,0,13.693467336683419,https://www.carwale.com/maruti-suzuki-cars/omni/
+Maruti Suzuki Ritz,Maruti Suzuki,4.51,Petrol,Automatic,1248.0,17.1,5.0,4.0,Budget,Medium Engine,Medium Mileage,3.613782051282051,Good,1,13.701923076923078,https://www.carwale.com/maruti-suzuki-cars/ritz/
+Maruti Suzuki S Cross,Maruti Suzuki,2.0,,,,,,,Budget,,,,,0,,https://www.carwale.com/maruti-suzuki-cars/s-cross/
+2019 Maruti S-Presso,Maruti Suzuki,3.86,Petrol,Automatic,998.0,21.53,4.0,4.4,Budget,Small Engine,Medium Mileage,3.867735470941884,Very Good,1,21.57314629258517,https://www.carwale.com/maruti-suzuki-cars/s-presso-2019-2022/
+Maruti Suzuki S-Presso,Maruti Suzuki,3.5,CNG,Automatic,998.0,25.3,4.0,4.5,Budget,Small Engine,High Mileage,3.5070140280561124,Very Good,1,25.350701402805612,https://www.carwale.com/maruti-suzuki-cars/s-presso/
+Maruti Suzuki Seven seat EV MPV YMC,Maruti Suzuki,14.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/maruti-suzuki-cars/seven-seat-ev-mpv-ymc/
+Maruti Suzuki Sub-compact SUV,Maruti Suzuki,5.5,,,,,,4.6,Budget,,,,Excellent,0,,https://www.carwale.com/maruti-suzuki-cars/sub-compact-suv/
+2021 Maruti Swift,Maruti Suzuki,5.99,CNG,Automatic,1197.0,22.38,,4.5,Budget,Small Engine,Medium Mileage,5.004177109440268,Very Good,1,18.69674185463659,https://www.carwale.com/maruti-suzuki-cars/swift-2021-2024/
+Maruti Suzuki Swift Dzire [2015-2017],Maruti Suzuki,5.44,Diesel,Automatic,1248.0,18.5,5.0,4.5,Budget,Medium Engine,Medium Mileage,4.3589743589743595,Very Good,1,14.823717948717949,https://www.carwale.com/maruti-suzuki-cars/swift-dzire-2015-2017/
+Maruti Suzuki Swift,Maruti Suzuki,5.84,CNG,Automatic,1197.0,24.8,5.0,4.6,Budget,Small Engine,Medium Mileage,4.878863826232247,Excellent,1,20.718462823725982,https://www.carwale.com/maruti-suzuki-cars/swift/
+Maruti Suzuki SX4,Maruti Suzuki,7.47,Diesel,Manual,1586.0,16.51,5.0,4.0,Budget,Medium Engine,Medium Mileage,4.709962168978562,Good,0,10.40983606557377,https://www.carwale.com/maruti-suzuki-cars/sx4/
+Maruti Suzuki Versa,Maruti Suzuki,3.63,Petrol,Manual,1298.0,12.0,5.0,4.2,Budget,Medium Engine,Low Mileage,2.796610169491525,Very Good,0,9.244992295839754,https://www.carwale.com/maruti-suzuki-cars/versa/
+Maruti Suzuki Victoris,Maruti Suzuki,10.5,Petrol,Automatic,1462.0,14.78,5.0,4.6,Mid-Range,Medium Engine,Low Mileage,7.181942544459644,Excellent,1,10.109439124487004,https://www.carwale.com/maruti-suzuki-cars/victoris/
+Videos,Maruti Suzuki,14.57,CNG,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/maruti-suzuki-cars/videos/
+Maruti Suzuki Wagon R,Maruti Suzuki,4.99,Petrol,Automatic,998.0,19.31,5.0,4.5,Budget,Small Engine,Medium Mileage,5.0,Very Good,1,19.34869739478958,https://www.carwale.com/maruti-suzuki-cars/wagon-r/
+2019 Maruti Wagon R,Maruti Suzuki,4.39,Petrol,Automatic,998.0,22.14,,4.5,Budget,Small Engine,Medium Mileage,4.398797595190381,Very Good,1,22.18436873747495,https://www.carwale.com/maruti-suzuki-cars/wagonr-2019-2022/
+2019 Maruti XL6,Maruti Suzuki,10.14,Petrol,Automatic,1462.0,19.01,,4.4,Mid-Range,Medium Engine,Medium Mileage,6.935704514363886,Very Good,1,13.002735978112176,https://www.carwale.com/maruti-suzuki-cars/xl6-2019-2022/
+Maruti Suzuki XL6 Facelift,Maruti Suzuki,11.52,Petrol,Automatic,1462.0,,,4.5,Mid-Range,Medium Engine,,7.879616963064295,Very Good,1,,https://www.carwale.com/maruti-suzuki-cars/xl6-facelift/
+Maruti Suzuki XL6,Maruti Suzuki,11.62,CNG,Automatic,1462.0,20.97,6.0,4.5,Mid-Range,Medium Engine,Medium Mileage,7.948016415868674,Very Good,1,14.343365253077973,https://www.carwale.com/maruti-suzuki-cars/xl6/
+Maruti Suzuki Zen,Maruti Suzuki,3.32,Petrol,Manual,993.0,12.6,5.0,4.0,Budget,Small Engine,Low Mileage,3.3434038267875126,Good,0,12.68882175226586,https://www.carwale.com/maruti-suzuki-cars/zen/
+Mercedes-Benz 190,Mercedes Benz,41.0,Petrol,Automatic,,,5.0,,Luxury,,,,,1,,https://www.carwale.com/mercedes-benz-cars/190/
+Mercedes-Benz 200,Mercedes Benz,61.85,Diesel,Manual,,,,,Luxury,,,,,0,,https://www.carwale.com/mercedes-benz-cars/200/
+Mercedes-Benz A-Class [2015-2019],Mercedes Benz,27.86,Petrol,Automatic,2143.0,15.5,4.0,4.7,Premium,Large Engine,Medium Mileage,13.000466635557629,Excellent,1,7.2328511432571165,https://www.carwale.com/mercedes-benz-cars/a-class-2015-2019/
+Mercedes-Benz A-Class Limousine,Mercedes Benz,44.46,Petrol,Automatic,1332.0,17.5,,4.7,Luxury,Medium Engine,Medium Mileage,33.37837837837838,Excellent,1,13.138138138138139,https://www.carwale.com/mercedes-benz-cars/a-class-limousine/
+Mercedes-Benz AMG A35,Mercedes Benz,58.0,Petrol,Automatic,1991.0,13.3,5.0,4.5,Luxury,Large Engine,Low Mileage,29.131089904570565,Very Good,1,6.680060271220493,https://www.carwale.com/mercedes-benz-cars/amg-a35/
+2021 Mercedes-Benz AMG A45 S,Mercedes Benz,92.5,Petrol,Automatic,1991.0,12.0,,,Luxury,Large Engine,Low Mileage,46.45906579608237,,1,6.0271220492214965,https://www.carwale.com/mercedes-benz-cars/amg-a45-s-2021-2023/
+Mercedes-Benz AMG A45 S,Mercedes Benz,87.0,Petrol,Automatic,1991.0,13.0,5.0,4.6,Luxury,Large Engine,Low Mileage,43.69663485685585,Excellent,1,6.529382219989954,https://www.carwale.com/mercedes-benz-cars/amg-a45-s/
+Mercedes-Benz AMG C 43,Mercedes Benz,94.05,Petrol,Automatic,1991.0,13.0,5.0,4.8,Luxury,Large Engine,Low Mileage,47.237569060773474,Excellent,1,6.529382219989954,https://www.carwale.com/mercedes-benz-cars/amg-c-43/
+Mercedes-Benz AMG C 63 S E Performance,Mercedes Benz,191.0,Petrol,Automatic,1991.0,8.0,5.0,5.0,Luxury,Large Engine,Low Mileage,95.93169261677549,Excellent,1,4.018081366147665,https://www.carwale.com/mercedes-benz-cars/amg-c-63-s-e-performance/
+Mercedes-Benz AMG CLE,Mercedes Benz,133.0,Petrol,Automatic,2999.0,10.0,4.0,4.9,Luxury,Very Large Engine,Low Mileage,44.34811603867956,Excellent,1,3.334444814938313,https://www.carwale.com/mercedes-benz-cars/amg-cle/
+Mercedes-Benz AMG E53 Cabriolet,Mercedes Benz,123.0,Petrol,Automatic,2999.0,6.5,4.0,4.8,Luxury,Very Large Engine,Low Mileage,41.01367122374125,Excellent,1,2.1673891297099033,https://www.carwale.com/mercedes-benz-cars/amg-e53-cabriolet/
+Mercedes-Benz AMG E53 PHEV,Mercedes Benz,145.0,Hybrid,Automatic,2999.0,,5.0,4.9,Luxury,Very Large Engine,,48.349449816605535,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/amg-e53-phev/
+Mercedes-Benz AMG E53,Mercedes Benz,1.06,Petrol,Automatic,2999.0,11.7,5.0,5.0,Budget,Very Large Engine,Low Mileage,0.3534511503834612,Excellent,1,3.9013004334778256,https://www.carwale.com/mercedes-benz-cars/amg-e53/
+Mercedes-Benz AMG EQS,Mercedes Benz,245.00000000000003,Electric,Automatic,3996.0,62.0,5.0,5.0,Luxury,Very Large Engine,High Mileage,61.311311311311314,Excellent,1,15.515515515515517,https://www.carwale.com/mercedes-benz-cars/amg-eqs/
+Mercedes-Benz AMG G-Class,Mercedes Benz,3.74,Petrol,Automatic,3982.0,8.0,5.0,5.0,Budget,Very Large Engine,Low Mileage,0.9392265193370167,Excellent,1,2.0090406830738323,https://www.carwale.com/mercedes-benz-cars/amg-g-class/
+Mercedes-Benz AMG GLA35,Mercedes Benz,60.07,Petrol,Automatic,1991.0,20.0,5.0,4.8,Luxury,Large Engine,Medium Mileage,30.17076845806128,Excellent,1,10.045203415369162,https://www.carwale.com/mercedes-benz-cars/amg-gla35/
+2020 Mercedes-Benz AMG GLC43 Coupe,Mercedes Benz,87.0,Petrol,Automatic,2996.0,9.5,,4.8,Luxury,Very Large Engine,Low Mileage,29.038718291054742,Excellent,1,3.170894526034713,https://www.carwale.com/mercedes-benz-cars/amg-glc43-coupe-2020-2024/
+Mercedes-Benz AMG GLC43 Coupe,Mercedes Benz,99.86,Petrol,Automatic,1991.0,,5.0,4.3,Luxury,Large Engine,,50.15570065293822,Very Good,1,,https://www.carwale.com/mercedes-benz-cars/amg-glc43-coupe/
+2020 Mercedes-Benz AMG GLE Coupe,Mercedes Benz,1.61,Petrol,Automatic,2999.0,9.5,,,Budget,Very Large Engine,Low Mileage,0.5368456152050685,,1,3.167722574191397,https://www.carwale.com/mercedes-benz-cars/amg-gle-coupe-2020-2024/
+Mercedes-Benz AMG GLE Coupe,Mercedes Benz,152.0,Petrol,Automatic,2999.0,8.0,5.0,4.8,Luxury,Very Large Engine,Low Mileage,50.68356118706235,Excellent,1,2.66755585195065,https://www.carwale.com/mercedes-benz-cars/amg-gle-coupe/
+Mercedes-Benz AMG GT 63 S 4Matic Plus,Mercedes Benz,254.99999999999997,Petrol,Automatic,3982.0,8.8,5.0,4.9,Luxury,Very Large Engine,Low Mileage,64.0381717729784,Excellent,1,2.2099447513812156,https://www.carwale.com/mercedes-benz-cars/amg-gt-63-s-4matic-plus/
+Mercedes-Benz AMG GT 63 S E Performance,Mercedes Benz,327.0,Petrol,Automatic,3982.0,34.0,4.0,4.4,Luxury,Very Large Engine,High Mileage,82.11953792064288,Very Good,1,8.538422903063788,https://www.carwale.com/mercedes-benz-cars/amg-gt-63-s-e-performance/
+Mercedes-Benz AMG GT 63,Mercedes Benz,300.0,Petrol,Automatic,3982.0,,2.0,4.9,Luxury,Very Large Engine,,75.33902561526871,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/amg-gt-63/
+Mercedes-Benz AMG GT,Mercedes Benz,2.16,Petrol,Automatic,3982.0,8.06,2.0,4.8,Budget,Very Large Engine,Low Mileage,0.5424409844299347,Excellent,1,2.0241084881968865,https://www.carwale.com/mercedes-benz-cars/amg-gt/
+Mercedes-Benz AMG S 63 E Performance,Mercedes Benz,334.0,Petrol,Automatic,3982.0,34.0,5.0,4.8,Luxury,Very Large Engine,High Mileage,83.8774485183325,Excellent,1,8.538422903063788,https://www.carwale.com/mercedes-benz-cars/amg-s-63-e-performance/
+Mercedes-Benz AMG SL55 Roadster,Mercedes Benz,234.0,Petrol,Automatic,3982.0,12.0,4.0,4.9,Luxury,Very Large Engine,Low Mileage,58.76443997990959,Excellent,1,3.0135610246107483,https://www.carwale.com/mercedes-benz-cars/amg-sl55-roadster/
+Mercedes-Benz B-Class,Mercedes Benz,30.1,Petrol,Automatic,2143.0,14.8,5.0,4.6,Premium,Large Engine,Low Mileage,14.045730284647691,Excellent,1,6.906206252916473,https://www.carwale.com/mercedes-benz-cars/b-class/
+2022 Mercedes-Benz C-Class,Mercedes Benz,60.0,Petrol,Automatic,1496.0,17.42,,4.5,Luxury,Medium Engine,Medium Mileage,40.106951871657756,Very Good,1,11.64438502673797,https://www.carwale.com/mercedes-benz-cars/c-class-2022-2024/
+Mercedes-Benz C-Class Cabriolet,Mercedes Benz,64.29,Petrol,Automatic,1991.0,10.6,4.0,4.8,Luxury,Large Engine,Low Mileage,32.29030637870417,Excellent,1,5.3239578101456555,https://www.carwale.com/mercedes-benz-cars/c-class-cabriolet/
+Mercedes-Benz C-Class EV,Mercedes Benz,80.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/mercedes-benz-cars/c-class-ev/
+Mercedes-Benz C-Class,Mercedes Benz,61.2,Hybrid,Automatic,1993.0,14.65,5.0,4.6,Luxury,Large Engine,Low Mileage,30.707476166583042,Excellent,1,7.350727546412443,https://www.carwale.com/mercedes-benz-cars/c-class/
+Mercedes-Benz C-Coupe,Mercedes Benz,75.0,Petrol,Automatic,3982.0,9.26,4.0,4.5,Luxury,Very Large Engine,Low Mileage,18.834756403817178,Very Good,1,2.3254645906579605,https://www.carwale.com/mercedes-benz-cars/c-coupe/
+Mercedes-Benz CLA 2026,Mercedes Benz,7.99,Electric,,,,,,Budget,,,,,0,,https://www.carwale.com/mercedes-benz-cars/cla-2026/
+Mercedes-Benz CLA EV,Mercedes Benz,55.0,Electric,Automatic,1950.0,,5.0,4.8,Luxury,Large Engine,,28.205128205128204,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/cla-ev/
+Mercedes-Benz CLE Cabriolet,Mercedes Benz,114.99999999999999,Petrol,Automatic,1999.0,10.0,4.0,4.8,Luxury,Large Engine,Low Mileage,57.528764382191085,Excellent,1,5.002501250625312,https://www.carwale.com/mercedes-benz-cars/cle-cabriolet/
+Mercedes-Benz CLK,Mercedes Benz,31.43,Petrol,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/mercedes-benz-cars/clk/
+Mercedes-Benz CLS,Mercedes Benz,84.7,Diesel,Automatic,1950.0,16.13,5.0,4.3,Luxury,Large Engine,Medium Mileage,43.43589743589744,Very Good,1,8.27179487179487,https://www.carwale.com/mercedes-benz-cars/cls/
+Mercedes-Benz E-Class All Terrain,Mercedes Benz,75.0,Diesel,Automatic,1950.0,12.06,5.0,4.8,Luxury,Large Engine,Low Mileage,38.46153846153847,Excellent,1,6.184615384615385,https://www.carwale.com/mercedes-benz-cars/e-class-all-terrain/
+Mercedes-Benz E-Class Cabriolet,Mercedes Benz,77.26,Petrol,Automatic,2996.0,,4.0,5.0,Luxury,Very Large Engine,,25.787716955941256,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/e-class-cabriolet/
+Mercedes-Benz E-Class,Mercedes Benz,81.5,Hybrid,Automatic,1999.0,16.0,5.0,4.8,Luxury,Large Engine,Medium Mileage,40.7703851925963,Excellent,1,8.004002001000499,https://www.carwale.com/mercedes-benz-cars/e-class/
+Mercedes-Benz EQA,Mercedes Benz,67.2,Electric,Automatic,,,5.0,,Luxury,,,,,1,,https://www.carwale.com/mercedes-benz-cars/eqa/
+Mercedes-Benz EQB,Mercedes Benz,72.2,Electric,Automatic,,,,4.4,Luxury,,,,Very Good,1,,https://www.carwale.com/mercedes-benz-cars/eqb/
+Mercedes-Benz EQC,Mercedes Benz,99.51,Electric,Automatic,,,5.0,4.5,Luxury,,,,Very Good,1,,https://www.carwale.com/mercedes-benz-cars/eqc/
+Mercedes-Benz EQE SUV,Mercedes Benz,141.0,Electric,Automatic,2999.0,,5.0,5.0,Luxury,Very Large Engine,,47.01567189063021,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/eqe-suv/
+Mercedes-Benz EQS SUV,Mercedes Benz,1.34,Electric,Automatic,2999.0,14.0,5.0,4.8,Budget,Very Large Engine,Low Mileage,0.4468156052017339,Excellent,1,4.668222740913638,https://www.carwale.com/mercedes-benz-cars/eqs-suv/
+Mercedes-Benz EQS,Mercedes Benz,130.0,Electric,Automatic,2999.0,,5.0,4.7,Luxury,Very Large Engine,,43.347782594198065,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/eqs/
+Expert Reviews,Mercedes Benz,,Electric,,,,,,,,,,,0,,https://www.carwale.com/mercedes-benz-cars/expert-reviews/
+2018 Mercedes-Benz G-Class,Mercedes Benz,1.5,Diesel,Automatic,2925.0,9.3,,4.8,Budget,Very Large Engine,Low Mileage,0.5128205128205128,Excellent,1,3.1794871794871797,https://www.carwale.com/mercedes-benz-cars/g-class-2018-2023/
+Mercedes-Benz G-Class Electric,Mercedes Benz,310.0,Electric,Automatic,3982.0,34.0,5.0,4.9,Luxury,Very Large Engine,High Mileage,77.850326469111,Excellent,1,8.538422903063788,https://www.carwale.com/mercedes-benz-cars/g-class-electric/
+Mercedes-Benz G-Class,Mercedes Benz,290.0,Diesel,Automatic,2989.0,7.0,5.0,4.7,Luxury,Very Large Engine,Low Mileage,97.02241552358647,Excellent,1,2.34192037470726,https://www.carwale.com/mercedes-benz-cars/g-class/
+Mercedes-Benz GL,Mercedes Benz,77.68,Petrol,Automatic,5461.0,10.0,7.0,4.0,Luxury,Very Large Engine,Low Mileage,14.22450100714155,Good,1,1.8311664530305805,https://www.carwale.com/mercedes-benz-cars/gl/
+2021 Mercedes-Benz GLA,Mercedes Benz,48.5,Diesel,Automatic,1332.0,17.4,7.0,4.6,Luxury,Medium Engine,Medium Mileage,36.41141141141141,Excellent,1,13.063063063063062,https://www.carwale.com/mercedes-benz-cars/gla-2021-2024/
+Mercedes-Benz GLA,Mercedes Benz,51.8,Petrol,Automatic,1332.0,15.0,5.0,4.7,Luxury,Medium Engine,Medium Mileage,38.88888888888889,Excellent,1,11.26126126126126,https://www.carwale.com/mercedes-benz-cars/gla/
+Mercedes-Benz GLB [2022-2025],Mercedes Benz,63.8,Diesel,Automatic,1950.0,18.0,7.0,4.8,Luxury,Large Engine,Medium Mileage,32.717948717948715,Excellent,1,9.230769230769232,https://www.carwale.com/mercedes-benz-cars/glb-2022-2025/
+2023 Mercedes-Benz GLC,Mercedes Benz,74.45,Petrol,Automatic,1999.0,14.72,,4.7,Luxury,Large Engine,Low Mileage,37.24362181090545,Excellent,1,7.36368184092046,https://www.carwale.com/mercedes-benz-cars/glc-2023-2024/
+Mercedes-Benz GLC Coupe,Mercedes Benz,72.46,Petrol,Automatic,1991.0,12.7,5.0,4.9,Luxury,Large Engine,Low Mileage,36.393771973882465,Excellent,1,6.378704168759417,https://www.carwale.com/mercedes-benz-cars/glc-coupe/
+Mercedes-Benz GLC EV,Mercedes Benz,80.0,Electric,Automatic,1999.0,,,4.7,Luxury,Large Engine,,40.0200100050025,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/glc-ev/
+Mercedes-Benz GLC,Mercedes Benz,77.0,Petrol,Automatic,1993.0,10.5,5.0,4.7,Luxury,Large Engine,Low Mileage,38.6352232814852,Excellent,1,5.268439538384346,https://www.carwale.com/mercedes-benz-cars/glc/
+2020 Mercedes-Benz GLE,Mercedes Benz,91.2,Diesel,Automatic,1950.0,14.0,7.0,4.6,Luxury,Large Engine,Low Mileage,46.769230769230774,Excellent,1,7.17948717948718,https://www.carwale.com/mercedes-benz-cars/gle-2020-2023/
+Mercedes-Benz GLE Coupe [2016-2020],Mercedes Benz,91.49,Petrol,Automatic,2999.0,10.75,5.0,4.6,Luxury,Very Large Engine,Low Mileage,30.506835611870624,Excellent,1,3.5845281760586865,https://www.carwale.com/mercedes-benz-cars/gle-coupe-2016-2020/
+Mercedes-Benz GLE,Mercedes Benz,100.0,Hybrid,Automatic,2999.0,11.0,5.0,4.6,Luxury,Very Large Engine,Low Mileage,33.344448149383126,Excellent,1,3.6678892964321443,https://www.carwale.com/mercedes-benz-cars/gle/
+2020 Mercedes-Benz GLS,Mercedes Benz,1.21,Diesel,Automatic,2999.0,10.1,,4.5,Budget,Very Large Engine,Low Mileage,0.40346782260753583,Very Good,1,3.3677892630876958,https://www.carwale.com/mercedes-benz-cars/gls-2020-2024/
+Mercedes-Benz GLS,Mercedes Benz,1.38,Diesel,Automatic,2999.0,11.0,7.0,4.6,Budget,Very Large Engine,Low Mileage,0.4601533844614871,Excellent,1,3.6678892964321443,https://www.carwale.com/mercedes-benz-cars/gls/
+Mercedes-Benz Maybach EQS SUV,Mercedes Benz,2.4,Electric,Automatic,4395.0,62.0,5.0,5.0,Budget,Very Large Engine,High Mileage,0.5460750853242321,Excellent,1,14.106939704209328,https://www.carwale.com/mercedes-benz-cars/maybach-eqs-suv/
+2021 Mercedes-Benz Maybach GLS,Mercedes Benz,2.92,Petrol,Automatic,3982.0,8.5,,4.8,Budget,Very Large Engine,Low Mileage,0.7332998493219488,Excellent,1,2.134605725765947,https://www.carwale.com/mercedes-benz-cars/maybach-gls-2021-2024/
+Mercedes-Benz Maybach GLS,Mercedes Benz,2.75,Hybrid,Automatic,3982.0,10.0,5.0,4.7,Budget,Very Large Engine,Low Mileage,0.6906077348066298,Excellent,1,2.5113008538422905,https://www.carwale.com/mercedes-benz-cars/maybach-gls/
+Mercedes-Benz Maybach S-Class,Mercedes Benz,335.0,Hybrid,Automatic,2998.0,34.48,5.0,4.8,Luxury,Very Large Engine,High Mileage,111.74116077384923,Excellent,1,11.501000667111407,https://www.carwale.com/mercedes-benz-cars/maybach-s-class/
+Mercedes-Benz Maybach SL 680,Mercedes Benz,430.0,Petrol,Automatic,3982.0,,2.0,4.6,Luxury,Very Large Engine,,107.98593671521849,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/maybach-sl-680/
+Mercedes-Benz MB-Class,Mercedes Benz,25.0,Diesel,Automatic,,,6.0,,Premium,,,,,1,,https://www.carwale.com/mercedes-benz-cars/mbclass/
+Mercedes-Benz M-Class,Mercedes Benz,56.74,Diesel,Automatic,5461.0,9.0,5.0,4.6,Luxury,Very Large Engine,Low Mileage,10.390038454495514,Excellent,1,1.6480498077275225,https://www.carwale.com/mercedes-benz-cars/mclass/
+Mercedes-Benz New GLE,Mercedes Benz,97.0,,,,,,,Luxury,,,,,0,,https://www.carwale.com/mercedes-benz-cars/new-gle/
+Mercedes-Benz New GLS,Mercedes Benz,128.0,,,,,,,Luxury,,,,,0,,https://www.carwale.com/mercedes-benz-cars/new-gls/
+Mercedes-Benz Car News,Mercedes Benz,335.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/mercedes-benz-cars/news/
+2022 Mercedes-Benz Maybach S-Class,Mercedes Benz,2.69,Petrol,Automatic,3982.0,9.8,,4.7,Budget,Very Large Engine,Low Mileage,0.675539929683576,Excellent,1,2.461074836765445,https://www.carwale.com/mercedes-benz-cars/old-generation-maybach-s-class-2022/
+2021 Mercedes-Benz S-Class,Mercedes Benz,1.71,Diesel,Automatic,2925.0,12.82,,4.5,Budget,Very Large Engine,Low Mileage,0.5846153846153846,Very Good,1,4.382905982905982,https://www.carwale.com/mercedes-benz-cars/old-generation-s-class-2021/
+Mercedes-Benz R-Class,Mercedes Benz,60.23,Diesel,Automatic,3496.0,6.0,7.0,3.0,Luxury,Very Large Engine,Low Mileage,17.22826086956522,Low,1,1.7162471395881005,https://www.carwale.com/mercedes-benz-cars/rclass/
+Mercedes-Benz S-Class Cabriolet,Mercedes Benz,233.0,Petrol,Automatic,4663.0,,4.0,,Luxury,Very Large Engine,,49.9678318678962,,1,,https://www.carwale.com/mercedes-benz-cars/s-class-cabriolet/
+Mercedes-Benz S-Class,Mercedes Benz,220.00000000000003,Petrol,Automatic,2999.0,32.3,5.0,5.0,Luxury,Very Large Engine,High Mileage,73.3577859286429,Excellent,1,10.77025675225075,https://www.carwale.com/mercedes-benz-cars/s-class/
+Mercedes-Benz S-Coupe,Mercedes Benz,1.98,Petrol,Automatic,5461.0,7.75,4.0,5.0,Budget,Very Large Engine,Low Mileage,0.36257095770005493,Excellent,1,1.4191540010986998,https://www.carwale.com/mercedes-benz-cars/s-coupe/
+Mercedes-Benz SDL,Mercedes Benz,2.44,,,,,,,Budget,,,,,0,,https://www.carwale.com/mercedes-benz-cars/sdl/
+Mercedes-Benz SL,Mercedes Benz,99.94,Petrol,Automatic,3498.0,,5.0,,Luxury,Very Large Engine,,28.570611778158945,,1,,https://www.carwale.com/mercedes-benz-cars/sl/
+Mercedes-Benz SLC,Mercedes Benz,82.86,Petrol,Automatic,2996.0,,2.0,4.7,Luxury,Very Large Engine,,27.656875834445927,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/slc/
+Mercedes-Benz SLK,Mercedes Benz,79.6,Petrol,Automatic,5461.0,11.11,2.0,4.3,Luxury,Very Large Engine,Low Mileage,14.576084966123421,Very Good,1,2.0344259293169746,https://www.carwale.com/mercedes-benz-cars/slk/
+Mercedes-Benz V-Class [2025],Mercedes Benz,30.0,Petrol,Automatic,1999.0,,7.0,,Premium,Large Engine,,15.007503751875939,,1,,https://www.carwale.com/mercedes-benz-cars/v-class-2025/
+Mercedes-Benz V-Class,Mercedes Benz,140.0,Hybrid,Automatic,1951.0,19.0,6.0,4.4,Luxury,Large Engine,Medium Mileage,71.7580727831881,Very Good,1,9.738595592004101,https://www.carwale.com/mercedes-benz-cars/v-class/
+Mercedes-Benz Viano,Mercedes Benz,40.0,Petrol,Automatic,,,7.0,,Luxury,,,,,1,,https://www.carwale.com/mercedes-benz-cars/viano/
+Videos,Mercedes Benz,132.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/mercedes-benz-cars/videos/
+Mercedes-Benz W123,Mercedes Benz,25.68,Petrol,Automatic,1598.0,,,5.0,Premium,Medium Engine,,16.07008760951189,Excellent,1,,https://www.carwale.com/mercedes-benz-cars/w123/
+MG 4,Mg,0.9,,,,,,,Budget,,,,,0,,https://www.carwale.com/mg-cars/4/
+MG 5 Estate,Mg,1.0,,,,,,,Budget,,,,,0,,https://www.carwale.com/mg-cars/5-estate/
+MG 6,Mg,5.0,Electric,,,,,,Budget,,,,,0,,https://www.carwale.com/mg-cars/6/
+MG Astor Facelift,Mg,11.0,Hybrid,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/mg-cars/astor-facelift/
+MG Astor,Mg,9.79,Petrol,Automatic,1498.0,8.0,5.0,4.3,Mid-Range,Medium Engine,Low Mileage,6.535380507343124,Very Good,1,5.34045393858478,https://www.carwale.com/mg-cars/astor/
+MG Comet EV,Mg,,Electric,Automatic,1197.0,25.0,4.0,4.4,,Small Engine,High Mileage,,Very Good,1,20.885547201336674,https://www.carwale.com/mg-cars/comet-ev/
+MG Cyberster,Mg,82.5,Electric,Automatic,1984.0,16.0,2.0,4.7,Luxury,Large Engine,Medium Mileage,41.58266129032258,Excellent,1,8.064516129032258,https://www.carwale.com/mg-cars/cyberster/
+MG eHS,Mg,10.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mg-cars/ehs/
+MG eRX5,Mg,10.0,Electric,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mg-cars/erx5/
+MG Euniq 7,Mg,9.5,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mg-cars/euniq-7/
+Expert Reviews,Mg,,,,,,,,,,,,,0,,https://www.carwale.com/mg-cars/expert-reviews/
+MG Gloster,Mg,32.6,Diesel,Automatic,1996.0,13.27,7.0,4.2,Premium,Large Engine,Low Mileage,16.332665330661325,Very Good,1,6.648296593186372,https://www.carwale.com/mg-cars/gloster/
+MG Hector Plus,Mg,17.29,Petrol,Automatic,1451.0,16.0,7.0,4.6,Mid-Range,Medium Engine,Medium Mileage,11.91592005513439,Excellent,1,11.026878015161957,https://www.carwale.com/mg-cars/hector-plus/
+MG Hector Tomahawk EV,Mg,19.49,Electric,Automatic,1451.0,,7.0,4.5,Mid-Range,Medium Engine,,13.432115782219158,Very Good,1,,https://www.carwale.com/mg-cars/hector-tomahawk-ev/
+MG Hector Tomahawk PHEV,Mg,25.69,Hybrid,Automatic,1451.0,19.0,7.0,5.0,Premium,Medium Engine,Medium Mileage,17.705031013094416,Excellent,1,13.094417643004823,https://www.carwale.com/mg-cars/hector-tomahawk/
+MG Hector,Mg,11.99,Petrol,Automatic,1451.0,8.8,5.0,4.6,Mid-Range,Medium Engine,Low Mileage,8.263266712611992,Excellent,1,6.064782908339077,https://www.carwale.com/mg-cars/hector/
+MG IM6,Mg,60.0,Electric,Automatic,1995.0,,,5.0,Luxury,Large Engine,,30.075187969924812,Excellent,1,,https://www.carwale.com/mg-cars/im6/
+MG M9,Mg,79.95,Electric,Automatic,2487.0,19.0,7.0,4.6,Luxury,Large Engine,Medium Mileage,32.14716525934862,Excellent,1,7.639726578206675,https://www.carwale.com/mg-cars/m9/
+MG Majestor,Mg,42.49,Diesel,Automatic,1996.0,,7.0,4.5,Luxury,Large Engine,,21.2875751503006,Very Good,1,,https://www.carwale.com/mg-cars/majestor/
+MG Marvel R,Mg,5.9,,,,,,,Budget,,,,,0,,https://www.carwale.com/mg-cars/marvel-r/
+MG Car News,Mg,6.0,Hybrid,,,,,,Budget,,,,,0,,https://www.carwale.com/mg-cars/news/
+2023 MG Hector,Mg,14.0,Petrol,Automatic,1451.0,14.75,5.0,4.6,Mid-Range,Medium Engine,Low Mileage,9.648518263266713,Excellent,1,10.16540317022743,https://www.carwale.com/mg-cars/old-generation-hector-2023/
+2023 MG Hector Plus,Mg,16.05,Diesel,Automatic,1956.0,16.6,7.0,4.5,Mid-Range,Large Engine,Medium Mileage,8.20552147239264,Very Good,1,8.486707566462169,https://www.carwale.com/mg-cars/old-generation-hector-plus-2023/
+Videos,Mg,9.99,Electric,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/mg-cars/videos/
+MG Windsor EV,Mg,14.7,Electric,Automatic,,,5.0,4.4,Mid-Range,,,,Very Good,1,,https://www.carwale.com/mg-cars/windsor-ev/
+2020 MG ZS EV,Mg,20.88,Electric,Automatic,,,,4.3,Premium,,,,Very Good,1,,https://www.carwale.com/mg-cars/zs-ev-2020-2022/
+MG ZS EV,Mg,17.99,Electric,Automatic,1498.0,,5.0,4.2,Mid-Range,Medium Engine,,12.009345794392521,Very Good,1,,https://www.carwale.com/mg-cars/zs-ev/
+Renault Boreal (Bigster),Renault,13.0,Petrol,Automatic,1500.0,,,4.8,Mid-Range,Medium Engine,,8.666666666666666,Excellent,1,,https://www.carwale.com/renault-cars/boreal-bigster/
+Renault Bridger,Renault,6.0,Hybrid,Automatic,,,,,Budget,,,,,1,,https://www.carwale.com/renault-cars/bridger/
+Renault Captur,Renault,9.5,Diesel,Automatic,1498.0,13.87,5.0,4.2,Mid-Range,Medium Engine,Low Mileage,6.341789052069426,Very Good,1,9.259012016021362,https://www.carwale.com/renault-cars/captur/
+Renault Duster,Renault,,Petrol,Automatic,999.0,19.41,5.0,4.6,,Small Engine,Medium Mileage,,Excellent,1,19.42942942942943,https://www.carwale.com/renault-cars/duster/
+Expert Reviews,Renault,,Petrol,Automatic,1000.0,,,,,Small Engine,,,,1,,https://www.carwale.com/renault-cars/expert-reviews/
+Renault Fluence [2014-2017],Renault,15.0,Diesel,Manual,1461.0,17.0,5.0,2.9,Mid-Range,Medium Engine,Medium Mileage,10.266940451745379,Low,0,11.63586584531143,https://www.carwale.com/renault-cars/fluence-2014-2017/
+2023 Renault Kiger,Renault,6.0,CNG,Automatic,999.0,20.16,,4.5,Budget,Small Engine,Medium Mileage,6.006006006006006,Very Good,1,20.18018018018018,https://www.carwale.com/renault-cars/kiger-2023-2025/
+Renault Kiger,Renault,5.81,Petrol,Automatic,999.0,10.5,5.0,4.5,Budget,Small Engine,Low Mileage,5.8158158158158155,Very Good,1,10.510510510510512,https://www.carwale.com/renault-cars/kiger/
+Renault Koleos [2014-2017],Renault,23.92,Diesel,Automatic,1995.0,13.0,5.0,3.8,Premium,Large Engine,Low Mileage,11.98997493734336,Good,1,6.516290726817043,https://www.carwale.com/renault-cars/koleos-2014-2017/
+Renault Kwid EV,Renault,8.0,Electric,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/renault-cars/kwid-ev/
+Renault Kwid,Renault,4.53,CNG,Automatic,999.0,21.7,5.0,4.3,Budget,Small Engine,Medium Mileage,4.534534534534535,Very Good,1,21.72172172172172,https://www.carwale.com/renault-cars/kwid/
+Renault Lodgy,Renault,8.84,Diesel,Manual,1461.0,20.45,7.0,3.8,Mid-Range,Medium Engine,Medium Mileage,6.050650239561944,Good,0,13.997262149212867,https://www.carwale.com/renault-cars/lodgy/
+Renault Megane,Renault,24.25,Petrol,,,,,,Premium,,,,,0,,https://www.carwale.com/renault-cars/megane/
+Renault Car News,Renault,7.84,Petrol,,,,,,Budget,,,,,0,,https://www.carwale.com/renault-cars/news/
+Renault Old Generation Duster [2020-2022],Renault,8.59,Petrol,Automatic,1498.0,14.19,,4.2,Mid-Range,Medium Engine,Low Mileage,5.734312416555407,Very Good,1,9.472630173564752,https://www.carwale.com/renault-cars/old-generation-duster-2020-2022/
+2023 Renault Kwid,Renault,4.3,CNG,Automatic,999.0,21.5,,4.4,Budget,Small Engine,Medium Mileage,4.304304304304304,Very Good,1,21.52152152152152,https://www.carwale.com/renault-cars/old-generation-kwid-2023/
+Renault Pulse [2015-2017],Renault,5.1,Diesel,Automatic,1461.0,18.1,5.0,4.1,Budget,Medium Engine,Medium Mileage,3.490759753593429,Very Good,1,12.38877481177276,https://www.carwale.com/renault-cars/pulse-2015-2017/
+Renault Scala [2012-2017],Renault,7.6,Petrol,Automatic,1498.0,15.8,5.0,3.7,Budget,Medium Engine,Medium Mileage,5.073431241655541,Good,1,10.54739652870494,https://www.carwale.com/renault-cars/scala-2012-2017/
+Renault Scenic,Renault,8.0,Electric,,1000.0,,,,Mid-Range,Small Engine,,8.0,,0,,https://www.carwale.com/renault-cars/scenic/
+2023 Renault Triber,Renault,6.0,CNG,Automatic,999.0,19.0,7.0,4.5,Budget,Small Engine,Medium Mileage,6.006006006006006,Very Good,1,19.01901901901902,https://www.carwale.com/renault-cars/triber-2023-2025/
+Renault Triber,Renault,5.81,Petrol,Automatic,999.0,21.0,7.0,4.6,Budget,Small Engine,Medium Mileage,5.8158158158158155,Excellent,1,21.021021021021024,https://www.carwale.com/renault-cars/triber/
+Videos,Renault,10.0,Petrol,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/renault-cars/videos/
+Skoda Elroq,Skoda,25.0,Electric,,,,,,Premium,,,,,0,,https://www.carwale.com/skoda-cars/elroq/
+Skoda Enyaq,Skoda,50.0,Electric,Automatic,1984.0,,,4.0,Luxury,Large Engine,,25.201612903225804,Good,1,,https://www.carwale.com/skoda-cars/enyaq/
+Skoda Epiq,Skoda,21.0,Electric,Automatic,,,,4.0,Premium,,,,Good,1,,https://www.carwale.com/skoda-cars/epiq/
+Expert Reviews,Skoda,,,Automatic,,,,,,,,,,1,,https://www.carwale.com/skoda-cars/expert-reviews/
+Skoda Fabia Scout,Skoda,6.91,Petrol,Manual,1199.0,16.4,5.0,,Budget,Small Engine,Medium Mileage,5.763135946622185,,0,13.67806505421184,https://www.carwale.com/skoda-cars/fabia-scout/
+Skoda Kamiq,Skoda,10.0,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/skoda-cars/kamiq/
+Skoda Karoq,Skoda,24.99,Electric,Automatic,1498.0,14.49,5.0,4.0,Premium,Medium Engine,Low Mileage,16.682242990654203,Good,1,9.672897196261681,https://www.carwale.com/skoda-cars/karoq/
+2022 Skoda Kodiaq,Skoda,37.49,Petrol,Automatic,1984.0,17.0,,4.4,Premium,Large Engine,Medium Mileage,18.89616935483871,Very Good,1,8.568548387096774,https://www.carwale.com/skoda-cars/kodiaq-2022-2025/
+Skoda Kodiaq RS,Skoda,4.3,Petrol,Automatic,1984.0,13.0,7.0,4.3,Budget,Large Engine,Low Mileage,2.167338709677419,Very Good,1,6.55241935483871,https://www.carwale.com/skoda-cars/kodiaq-rs/
+Skoda Kodiaq,Skoda,36.99,Petrol,Automatic,1984.0,14.86,5.0,4.6,Premium,Large Engine,Low Mileage,18.644153225806452,Excellent,1,7.489919354838709,https://www.carwale.com/skoda-cars/kodiaq/
+Skoda Kushaq,Skoda,10.69,Petrol,Automatic,999.0,19.09,5.0,4.8,Mid-Range,Small Engine,Medium Mileage,10.700700700700699,Excellent,1,19.10910910910911,https://www.carwale.com/skoda-cars/kushaq/
+Skoda Kylaq,Skoda,7.59,Petrol,Automatic,999.0,19.68,5.0,4.0,Budget,Small Engine,Medium Mileage,7.597597597597598,Good,1,19.6996996996997,https://www.carwale.com/skoda-cars/kylaq/
+Skoda Laura,Skoda,12.58,Diesel,Automatic,1968.0,10.94,5.0,3.9,Mid-Range,Large Engine,Low Mileage,6.392276422764228,Good,1,5.558943089430894,https://www.carwale.com/skoda-cars/laura/
+Skoda New Superb,Skoda,55.0,Petrol,Automatic,2000.0,,,,Luxury,Large Engine,,27.5,,1,,https://www.carwale.com/skoda-cars/new-superb/
+Skoda Car News,Skoda,10.0,Diesel,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/skoda-cars/news/
+Skoda Octavia Facelift,Skoda,35.0,Petrol,Automatic,2000.0,,,4.2,Premium,Large Engine,,17.5,Very Good,1,,https://www.carwale.com/skoda-cars/octavia-facelift/
+2021 Skoda Octavia,Skoda,27.35,Petrol,Automatic,1984.0,15.8,,3.9,Premium,Large Engine,Medium Mileage,13.785282258064518,Good,1,7.963709677419354,https://www.carwale.com/skoda-cars/octavia/
+Skoda Octavia RS,Skoda,4.8,Petrol,Automatic,1984.0,8.54,5.0,4.8,Budget,Large Engine,Low Mileage,2.4193548387096775,Excellent,1,4.304435483870967,https://www.carwale.com/skoda-cars/octaviars/
+2024 Skoda Kushaq,Skoda,10.66,Petrol,Automatic,999.0,19.76,5.0,4.4,Mid-Range,Small Engine,Medium Mileage,10.67067067067067,Very Good,1,19.77977977977978,https://www.carwale.com/skoda-cars/old-generation-kushaq-2024/
+2024 Skoda Slavia,Skoda,10.0,Petrol,Automatic,999.0,20.32,,4.7,Mid-Range,Small Engine,Medium Mileage,10.01001001001001,Excellent,1,20.34034034034034,https://www.carwale.com/skoda-cars/old-generation-slavia-2024/
+Skoda Peaq,Skoda,41.0,Electric,Automatic,1984.0,,,5.0,Luxury,Large Engine,,20.66532258064516,Excellent,1,,https://www.carwale.com/skoda-cars/peaq/
+Skoda Rapid TSI,Skoda,7.8,Petrol,Automatic,999.0,16.23,5.0,4.2,Budget,Small Engine,Medium Mileage,7.807807807807808,Very Good,1,16.246246246246248,https://www.carwale.com/skoda-cars/rapid-tsi/
+Skoda Slavia,Skoda,9.99,Petrol,Automatic,999.0,18.79,5.0,4.7,Mid-Range,Small Engine,Medium Mileage,10.0,Excellent,1,18.80880880880881,https://www.carwale.com/skoda-cars/slavia/
+2024 Skoda Superb,Skoda,54.0,Petrol,Automatic,1984.0,12.5,,3.6,Luxury,Large Engine,Low Mileage,27.217741935483872,Good,1,6.300403225806451,https://www.carwale.com/skoda-cars/superb-2024/
+Videos,Skoda,11.32,Diesel,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/skoda-cars/videos/
+Skoda Yeti,Skoda,21.85,Diesel,Manual,1968.0,14.0,5.0,4.3,Premium,Large Engine,Low Mileage,11.102642276422765,Very Good,0,7.113821138211382,https://www.carwale.com/skoda-cars/yeti/
+Tata 1991 Sierra [1991-2003],Tata,25.0,,Manual,1900.0,14.0,,4.2,Premium,Large Engine,Low Mileage,13.157894736842104,Very Good,0,7.368421052631579,https://www.carwale.com/tata-cars/1991-sierra-1991-2003/
+Tata Aeris EV,Tata,12.49,Electric,Automatic,1498.0,,,3.8,Mid-Range,Medium Engine,,8.337783711615486,Good,1,,https://www.carwale.com/tata-cars/aeris-ev/
+Tata Aeris,Tata,5.29,CNG,Automatic,1199.0,19.2,5.0,4.7,Budget,Small Engine,Medium Mileage,4.412010008340284,Excellent,1,16.013344453711426,https://www.carwale.com/tata-cars/aeris/
+2020 Tata Altroz,Tata,6.0,CNG,Automatic,1199.0,19.04,,4.6,Budget,Small Engine,Medium Mileage,5.004170141784821,Excellent,1,15.879899916597163,https://www.carwale.com/tata-cars/altroz-2020-2025/
+Tata Altroz EV,Tata,12.0,Electric,Automatic,1333.0,,,4.5,Mid-Range,Medium Engine,,9.00225056264066,Very Good,1,,https://www.carwale.com/tata-cars/altroz-ev/
+Tata Altroz,Tata,6.0,CNG,Automatic,1199.0,19.8,5.0,4.7,Budget,Small Engine,Medium Mileage,5.004170141784821,Excellent,1,16.51376146788991,https://www.carwale.com/tata-cars/altroz/
+Tata Aria [2014-2017],Tata,11.43,Diesel,Manual,2179.0,15.0,7.0,3.4,Mid-Range,Large Engine,Medium Mileage,5.245525470399266,Good,0,6.883891693437357,https://www.carwale.com/tata-cars/aria-2014-2017/
+Tata Avinya,Tata,45.0,Electric,Automatic,,,4.0,4.5,Luxury,,,,Very Good,1,,https://www.carwale.com/tata-cars/avinya/
+Tata Bolt,Tata,5.25,Diesel,Manual,1248.0,17.57,5.0,4.0,Budget,Medium Engine,Medium Mileage,4.206730769230769,Good,0,14.078525641025642,https://www.carwale.com/tata-cars/bolt/
+Tata Curvv EV,Tata,17.19,Electric,Automatic,1497.0,,5.0,4.5,Mid-Range,Medium Engine,,11.482965931863728,Very Good,1,,https://www.carwale.com/tata-cars/curvv-ev/
+Tata Curvv,Tata,9.99,Petrol,Automatic,1199.0,18.0,5.0,4.7,Mid-Range,Small Engine,Medium Mileage,8.331943286071727,Excellent,1,15.012510425354462,https://www.carwale.com/tata-cars/curvv/
+Tata Estate,Tata,7.08,,Manual,,14.0,,4.0,Budget,,Low Mileage,,Good,0,,https://www.carwale.com/tata-cars/estate/
+Expert Reviews,Tata,,CNG,Automatic,,,,,,,,,,1,,https://www.carwale.com/tata-cars/expert-reviews/
+Tata Harrier EV,Tata,21.79,Electric,Automatic,1956.0,17.0,5.0,4.6,Premium,Large Engine,Medium Mileage,11.140081799591002,Excellent,1,8.691206543967281,https://www.carwale.com/tata-cars/harrier-ev/
+Tata Harrier Old Generation [2023-2023],Tata,15.2,Diesel,Automatic,1956.0,16.35,,4.8,Mid-Range,Large Engine,Medium Mileage,7.770961145194274,Excellent,1,8.358895705521473,https://www.carwale.com/tata-cars/harrier-old-generation/
+Tata Harrier,Tata,13.0,Diesel,Automatic,1498.0,16.8,5.0,4.7,Mid-Range,Medium Engine,Medium Mileage,8.678237650200266,Excellent,1,11.214953271028039,https://www.carwale.com/tata-cars/harrier/
+Tata Hexa,Tata,13.69,Diesel,Automatic,2179.0,14.4,6.0,4.7,Mid-Range,Large Engine,Low Mileage,6.282698485543827,Excellent,1,6.608536025699863,https://www.carwale.com/tata-cars/hexa/
+Tata Indica eV2 [2012-2013],Tata,4.06,Diesel,Manual,1396.0,25.0,5.0,4.8,Budget,Medium Engine,High Mileage,2.9083094555873923,Excellent,0,17.908309455587393,https://www.carwale.com/tata-cars/indica-ev2-2012-2013/
+Tata Indigo eCS [2013-2018],Tata,5.13,Diesel,Manual,1405.0,18.24,5.0,3.7,Budget,Medium Engine,Medium Mileage,3.6512455516014235,Good,0,12.98220640569395,https://www.carwale.com/tata-cars/indigo-ecs-2013-2018/
+Tata Manza [2011-2015],Tata,5.8,Petrol,Manual,1368.0,14.1,5.0,3.5,Budget,Medium Engine,Low Mileage,4.239766081871345,Good,0,10.307017543859649,https://www.carwale.com/tata-cars/manza-2011-2015/
+Tata Movus,Tata,7.88,Petrol,Manual,2179.0,,7.0,2.5,Budget,Large Engine,,3.6163377696190913,Low,0,,https://www.carwale.com/tata-cars/movus/
+Tata Nano GenX,Tata,2.47,Petrol,Automatic,624.0,21.9,5.0,4.5,Budget,Small Engine,Medium Mileage,3.9583333333333335,Very Good,1,35.09615384615385,https://www.carwale.com/tata-cars/nano-genx/
+Tata Car News,Tata,0.11,Petrol,,,,,,Budget,,,,,0,,https://www.carwale.com/tata-cars/news/
+2020 Tata Nexon,Tata,7.79,Petrol,Automatic,1199.0,17.39,,4.5,Budget,Small Engine,Medium Mileage,6.497080900750626,Very Good,1,14.50375312760634,https://www.carwale.com/tata-cars/nexon-2020-2023/
+Tata Nexon EV Prime,Tata,14.49,Electric,Automatic,,,,4.8,Mid-Range,,,,Excellent,1,,https://www.carwale.com/tata-cars/nexon-ev-prime/
+Tata Nexon EV,Tata,12.49,Electric,Automatic,2000.0,,5.0,4.4,Mid-Range,Large Engine,,6.245,Very Good,1,,https://www.carwale.com/tata-cars/nexon-ev/
+Tata Nexon,Tata,9.99,CNG,Automatic,1199.0,17.0,5.0,4.0,Mid-Range,Small Engine,Medium Mileage,8.331943286071727,Good,1,14.178482068390325,https://www.carwale.com/tata-cars/nexon/
+2021 Tata Punch,Tata,5.5,CNG,Automatic,1199.0,20.34,,4.4,Budget,Small Engine,Medium Mileage,4.587155963302752,Very Good,1,16.96413678065054,https://www.carwale.com/tata-cars/old-generation-punch-2021/
+2024 Tata Punch EV,Tata,9.99,Electric,Automatic,1000.0,,,4.4,Mid-Range,Small Engine,,9.99,Very Good,1,,https://www.carwale.com/tata-cars/old-generation-punch-ev-2024/
+2022 Tata Tiago EV,Tata,7.99,Electric,Automatic,1000.0,,,4.5,Budget,Small Engine,,7.99,Very Good,1,,https://www.carwale.com/tata-cars/old-generation-tiago-ev-2022/
+Tata Old Generation Tigor 2020,Tata,5.7,CNG,Automatic,1199.0,19.2,,4.5,Budget,Small Engine,Medium Mileage,4.75396163469558,Very Good,1,16.013344453711426,https://www.carwale.com/tata-cars/old-generation-tigor-2020/
+Tata Punch EV,Tata,9.79,Electric,Automatic,1199.0,24.0,5.0,4.5,Mid-Range,Small Engine,Medium Mileage,8.1651376146789,Very Good,1,20.016680567139282,https://www.carwale.com/tata-cars/punch-ev/
+Tata Punch,Tata,5.75,CNG,Automatic,1199.0,19.0,5.0,4.7,Budget,Small Engine,Medium Mileage,4.795663052543786,Excellent,1,15.8465387823186,https://www.carwale.com/tata-cars/punch/
+Tata Safari EV,Tata,26.0,Electric,Automatic,,,,4.9,Premium,,,,Excellent,1,,https://www.carwale.com/tata-cars/safari-ev/
+Tata Safari Old Generation [2023-2023],Tata,15.85,Electric,Automatic,1956.0,16.14,7.0,4.8,Mid-Range,Large Engine,Medium Mileage,8.10327198364008,Excellent,1,8.251533742331288,https://www.carwale.com/tata-cars/safari-old-generation/
+Tata Safari,Tata,13.4,Petrol,Automatic,1498.0,16.3,7.0,4.6,Mid-Range,Medium Engine,Medium Mileage,8.945260347129505,Excellent,1,10.881174899866489,https://www.carwale.com/tata-cars/safari/
+Tata Sierra EV,Tata,18.79,Electric,Automatic,2000.0,,5.0,4.0,Mid-Range,Large Engine,,9.395,Good,1,,https://www.carwale.com/tata-cars/sierra-ev/
+Tata Sierra,Tata,11.49,Petrol,Automatic,1498.0,21.26,5.0,4.7,Mid-Range,Medium Engine,Medium Mileage,7.67022696929239,Excellent,1,14.192256341789054,https://www.carwale.com/tata-cars/sierra/
+Tata Sumo Gold,Tata,5.26,Diesel,Manual,2956.0,14.65,10.0,4.4,Budget,Very Large Engine,Low Mileage,1.7794316644113666,Very Good,0,4.956021650879567,https://www.carwale.com/tata-cars/sumo-gold/
+Tata Tiago EV,Tata,,Electric,Automatic,1199.0,26.0,5.0,4.5,,Small Engine,High Mileage,,Very Good,1,21.68473728106756,https://www.carwale.com/tata-cars/tiago-ev/
+Tata Tiago JTP,Tata,6.39,Petrol,Manual,1199.0,23.84,5.0,4.5,Budget,Small Engine,Medium Mileage,5.329441201000834,Very Good,0,19.88323603002502,https://www.carwale.com/tata-cars/tiago-jtp/
+Tata Tiago NRG [2018-2020],Tata,5.98,Diesel,Automatic,1199.0,23.84,5.0,4.3,Budget,Small Engine,Medium Mileage,4.987489574645538,Very Good,1,19.88323603002502,https://www.carwale.com/tata-cars/tiago-nrg-2018-2020/
+Tata Tiago NRG,Tata,6.5,CNG,Automatic,1199.0,20.09,5.0,4.7,Budget,Small Engine,Medium Mileage,5.42118432026689,Excellent,1,16.755629691409506,https://www.carwale.com/tata-cars/tiago-nrg/
+Tata Tiago,Tata,4.77,CNG,Automatic,1199.0,17.0,5.0,4.5,Budget,Small Engine,Medium Mileage,3.978315262718932,Very Good,1,14.178482068390325,https://www.carwale.com/tata-cars/tiago/
+2021 Tata Tigor EV,Tata,12.49,Electric,Automatic,,,,3.9,Mid-Range,,,,Good,1,,https://www.carwale.com/tata-cars/tigor-ev-2021-2022/
+Tata Tigor EV,Tata,12.49,Electric,Automatic,1498.0,20.0,5.0,3.8,Mid-Range,Medium Engine,Medium Mileage,8.337783711615486,Good,1,13.35113484646195,https://www.carwale.com/tata-cars/tigor-ev/
+Tata Tigor JTP,Tata,7.49,Petrol,Manual,1199.0,15.87,5.0,4.3,Budget,Small Engine,Medium Mileage,6.246872393661384,Very Good,0,13.236030025020849,https://www.carwale.com/tata-cars/tigor-jtp/
+Tata TL,Tata,40.0,,Manual,,,,,Luxury,,,,,0,,https://www.carwale.com/tata-cars/tl/
+Tata Venture,Tata,4.37,Diesel,Manual,1405.0,15.42,7.0,4.0,Budget,Medium Engine,Medium Mileage,3.110320284697509,Good,0,10.97508896797153,https://www.carwale.com/tata-cars/venture/
+Videos,Tata,13.99,CNG,Automatic,,,,,Mid-Range,,,,,1,,https://www.carwale.com/tata-cars/videos/
+Tata Vista Tech,Tata,5.08,Diesel,Manual,1405.0,19.1,5.0,4.3,Budget,Medium Engine,Medium Mileage,3.6156583629893237,Very Good,0,13.594306049822066,https://www.carwale.com/tata-cars/vistatech/
+Tata Winger [2011-2016],Tata,4.51,Diesel,Automatic,1948.0,10.67,7.0,3.9,Budget,Large Engine,Low Mileage,2.315195071868583,Good,1,5.47741273100616,https://www.carwale.com/tata-cars/winger-2011-2016/
+Tata Xenon XT,Tata,9.37,Diesel,Automatic,2179.0,13.49,5.0,4.1,Mid-Range,Large Engine,Low Mileage,4.3001376778338685,Very Good,1,6.1909132629646635,https://www.carwale.com/tata-cars/xenonxt/
+Tata Zest,Tata,5.82,Diesel,Automatic,1248.0,17.58,5.0,4.0,Budget,Medium Engine,Medium Mileage,4.663461538461539,Good,1,14.08653846153846,https://www.carwale.com/tata-cars/zest/
+Toyota Belta,Toyota,10.0,Petrol,Automatic,1462.0,20.04,5.0,,Mid-Range,Medium Engine,Medium Mileage,6.839945280437757,,1,13.707250341997263,https://www.carwale.com/toyota-cars/belta/
+Toyota BZ4X,Toyota,60.0,Electric,,,,,,Luxury,,,,,0,,https://www.carwale.com/toyota-cars/bz4x/
+2022 Toyota Camry,Toyota,46.17,Hybrid,Automatic,2487.0,19.1,,4.4,Luxury,Large Engine,Medium Mileage,18.56453558504222,Very Good,1,7.679935665460395,https://www.carwale.com/toyota-cars/camry-2022-2024/
+Toyota Camry,Toyota,48.69,Hybrid,Automatic,2487.0,25.49,5.0,4.7,Luxury,Large Engine,High Mileage,19.577804583835945,Excellent,1,10.249296340973059,https://www.carwale.com/toyota-cars/camry/
+Toyota Celica,Toyota,24.0,Hybrid,Manual,,,,,Premium,,,,,0,,https://www.carwale.com/toyota-cars/celica/
+Toyota Commuter,Toyota,58.0,,Automatic,,,13.0,,Luxury,,,,,1,,https://www.carwale.com/toyota-cars/commuter/
+Toyota Corolla Altis,Toyota,16.46,Petrol,Automatic,1798.0,16.7,5.0,4.6,Mid-Range,Large Engine,Medium Mileage,9.154616240266963,Excellent,1,9.2880978865406,https://www.carwale.com/toyota-cars/corolla-altis/
+Toyota Corolla Ceres,Toyota,0.8,Petrol,Automatic,,13.0,5.0,2.0,Budget,,Low Mileage,,Low,1,,https://www.carwale.com/toyota-cars/corollaceres/
+Toyota Corona,Toyota,5.25,Diesel,Manual,,20.0,5.0,4.0,Budget,,Medium Mileage,,Good,0,,https://www.carwale.com/toyota-cars/corona/
+Toyota Cressida,Toyota,200.0,Petrol,Automatic,,,,,Luxury,,,,,1,,https://www.carwale.com/toyota-cars/cressida/
+Toyota Cresta,Toyota,19.99,Diesel,Manual,2446.0,,5.0,,Mid-Range,Large Engine,,8.172526573998363,,0,,https://www.carwale.com/toyota-cars/cresta/
+Toyota Crown,Toyota,10.14,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/toyota-cars/crown/
+Toyota Cynos,Toyota,3.08,,Manual,,13.0,,4.0,Budget,,Low Mileage,,Good,0,,https://www.carwale.com/toyota-cars/cynos/
+Toyota Estima,Toyota,12.0,Petrol,Automatic,1000.0,,,,Mid-Range,Small Engine,,12.0,,1,,https://www.carwale.com/toyota-cars/estima/
+Toyota Etios Liva,Toyota,5.68,Petrol,Manual,1364.0,18.16,5.0,4.3,Budget,Medium Engine,Medium Mileage,4.164222873900293,Very Good,0,13.313782991202345,https://www.carwale.com/toyota-cars/etios-liva/
+Expert Reviews,Toyota,,Hybrid,Manual,,,,,,,,,,0,,https://www.carwale.com/toyota-cars/expert-reviews/
+2016 Toyota Fortuner,Toyota,28.18,Petrol,Automatic,2694.0,10.01,,4.7,Premium,Very Large Engine,Low Mileage,10.460282108389013,Excellent,1,3.7156644394951743,https://www.carwale.com/toyota-cars/fortuner-2016-2021/
+Toyota Fortuner Facelift,Toyota,34.16,Diesel,Automatic,2694.0,,,4.5,Premium,Very Large Engine,,12.680029695619895,Very Good,1,,https://www.carwale.com/toyota-cars/fortuner-facelift/
+Toyota Fortuner Legender,Toyota,42.92,Diesel,Automatic,2755.0,14.4,7.0,4.8,Luxury,Very Large Engine,Low Mileage,15.578947368421053,Excellent,1,5.226860254083485,https://www.carwale.com/toyota-cars/fortuner-legender/
+Toyota Fortuner,Toyota,34.76,Diesel,Automatic,2694.0,14.6,7.0,4.5,Premium,Very Large Engine,Low Mileage,12.902746844840385,Very Good,1,5.419450631031923,https://www.carwale.com/toyota-cars/fortuner/
+2019 Toyota Glanza,Toyota,7.7,Petrol,Automatic,1197.0,21.96,,4.5,Budget,Small Engine,Medium Mileage,6.432748538011697,Very Good,1,18.345864661654137,https://www.carwale.com/toyota-cars/glanza-2019-2022/
+Toyota Glanza Facelift,Toyota,6.46,Hybrid,,,,,,Budget,,,,,0,,https://www.carwale.com/toyota-cars/glanza-facelift/
+Toyota Glanza,Toyota,6.73,Petrol,Automatic,1197.0,14.0,5.0,4.6,Budget,Small Engine,Low Mileage,5.622389306599834,Excellent,1,11.695906432748536,https://www.carwale.com/toyota-cars/glanza/
+Toyota Hiace,Toyota,35.0,,Manual,,,,5.0,Premium,,,,Excellent,0,,https://www.carwale.com/toyota-cars/hiace/
+Toyota Hilux,Toyota,31.99,Diesel,Automatic,2755.0,15.0,5.0,2.6,Premium,Very Large Engine,Medium Mileage,11.611615245009075,Low,1,5.44464609800363,https://www.carwale.com/toyota-cars/hilux/
+Toyota Urban Cruiser Hyryder,Toyota,11.31,Hybrid,Automatic,1462.0,16.7,5.0,4.5,Mid-Range,Medium Engine,Medium Mileage,7.735978112175102,Very Good,1,11.422708618331054,https://www.carwale.com/toyota-cars/hyryder/
+Toyota Innova [2015-2016],Toyota,13.22,Diesel,Automatic,2494.0,13.75,7.0,4.6,Mid-Range,Large Engine,Low Mileage,5.300721732157177,Excellent,1,5.513231756214916,https://www.carwale.com/toyota-cars/innova-2015-2016/
+2023 Toyota Innova Crysta,Toyota,19.18,Diesel,Automatic,2393.0,14.15,7.0,4.7,Mid-Range,Large Engine,Low Mileage,8.015043877977433,Excellent,1,5.91307981613038,https://www.carwale.com/toyota-cars/innova-crysta-2023-2026/
+Toyota Innova Crysta,Toyota,19.72,Diesel,Automatic,2393.0,23.0,7.0,5.0,Mid-Range,Large Engine,Medium Mileage,8.240702047638946,Excellent,1,9.61136648558295,https://www.carwale.com/toyota-cars/innova-crysta/
+Toyota Innova Hycross Facelift,Toyota,20.0,,,,,,,Premium,,,,,0,,https://www.carwale.com/toyota-cars/innova-hycross-facelift/
+Toyota Innova Hycross,Toyota,19.53,Hybrid,Automatic,1987.0,13.1,7.0,4.6,Mid-Range,Large Engine,Low Mileage,9.828887770508304,Excellent,1,6.592853548062405,https://www.carwale.com/toyota-cars/innova-hycross/
+2015 Toyota Land Cruiser,Toyota,147.0,Diesel,Automatic,4461.0,4.0,,4.7,Luxury,Very Large Engine,Low Mileage,32.95225285810356,Excellent,1,0.8966599417171037,https://www.carwale.com/toyota-cars/land-cruiser-2015-2020/
+Toyota Land Cruiser,Toyota,218.00000000000003,Diesel,Automatic,3346.0,15.0,5.0,4.8,Luxury,Very Large Engine,Medium Mileage,65.15242080095638,Excellent,1,4.482964734010759,https://www.carwale.com/toyota-cars/land-cruiser/
+Toyota Land Cruiser Prado,Toyota,96.3,Petrol,Automatic,2982.0,11.13,7.0,4.6,Luxury,Very Large Engine,Low Mileage,32.29376257545272,Excellent,1,3.7323943661971835,https://www.carwale.com/toyota-cars/landcruiserprado/
+Toyota Lexus,Toyota,35.0,,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/toyota-cars/lexus/
+Toyota Majesta,Toyota,20.02,,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/toyota-cars/majesta/
+Toyota Mark II,Toyota,46.17,,Manual,,,,,Luxury,,,,,0,,https://www.carwale.com/toyota-cars/markii/
+Toyota MasterAce,Toyota,1.0,Diesel,Manual,,,,,Budget,,,,,0,,https://www.carwale.com/toyota-cars/masterace/
+Toyota MR2,Toyota,25.0,Hybrid,Automatic,,,,5.0,Premium,,,,Excellent,1,,https://www.carwale.com/toyota-cars/mr2/
+Toyota New Land Cruiser FJ,Toyota,20.0,Petrol,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/toyota-cars/new-land-cruiser-fj/
+Toyota New Rumion,Toyota,11.0,Petrol,Automatic,,20.3,,,Mid-Range,,Medium Mileage,,,1,,https://www.carwale.com/toyota-cars/new-rumion/
+Toyota New Toyota Rumion,Toyota,2.8,,,,,,,Budget,,,,,0,,https://www.carwale.com/toyota-cars/new-toyota-rumion/
+Toyota Car News,Toyota,1.27,,,,,,,Budget,,,,,0,,https://www.carwale.com/toyota-cars/news/
+Toyota Old Generation Hilux 2022,Toyota,28.52,Diesel,Automatic,2755.0,11.25,,4.2,Premium,Very Large Engine,Low Mileage,10.352087114337568,Very Good,1,4.083484573502722,https://www.carwale.com/toyota-cars/old-generation-hilux-2022/
+Toyota Platinum Etios,Toyota,7.04,Diesel,Automatic,1496.0,16.78,5.0,4.5,Budget,Medium Engine,Medium Mileage,4.705882352941177,Very Good,1,11.216577540106952,https://www.carwale.com/toyota-cars/platinum-etios/
+Toyota Prius,Toyota,45.43,Hybrid,Automatic,1798.0,23.91,5.0,3.8,Luxury,Large Engine,Medium Mileage,25.266963292547274,Good,1,13.298109010011123,https://www.carwale.com/toyota-cars/prius/
+Toyota Qualis [2002-2004],Toyota,3.8,,Manual,,,7.0,4.1,Budget,,,,Very Good,0,,https://www.carwale.com/toyota-cars/qualis-2002-2004/
+Toyota RAV-4,Toyota,35.0,Petrol,Automatic,,,,,Premium,,,,,1,,https://www.carwale.com/toyota-cars/rav4/
+Toyota Rumion,Toyota,,CNG,Automatic,1462.0,26.1,7.0,4.7,,Medium Engine,High Mileage,,Excellent,1,17.852257181942544,https://www.carwale.com/toyota-cars/rumion/
+Toyota Rush,Toyota,9.5,,,,,,,Mid-Range,,,,,0,,https://www.carwale.com/toyota-cars/rush/
+Toyota Sera,Toyota,15.0,Hybrid,Manual,,9.0,5.0,4.0,Mid-Range,,Low Mileage,,Good,0,,https://www.carwale.com/toyota-cars/sera/
+Toyota Urban Cruiser Taisor,Toyota,7.43,Petrol,Automatic,1197.0,21.18,5.0,4.6,Budget,Small Engine,Medium Mileage,6.207184628237259,Excellent,1,17.694235588972433,https://www.carwale.com/toyota-cars/taisor/
+Toyota Tercel,Toyota,4.5,,,,,,,Budget,,,,,0,,https://www.carwale.com/toyota-cars/tercel/
+Toyota Tundra,Toyota,140.0,Petrol,Automatic,1000.0,,5.0,,Luxury,Small Engine,,140.0,,1,,https://www.carwale.com/toyota-cars/tundra/
+Toyota Urban Cruiser Ebella,Toyota,23.6,Electric,Automatic,,,5.0,3.1,Premium,,,,Good,1,,https://www.carwale.com/toyota-cars/urban-cruiser-ebella/
+Toyota Urban Cruiser Hyryder 7 seater,Toyota,21.0,Hybrid,Automatic,,,7.0,4.6,Premium,,,,Excellent,1,,https://www.carwale.com/toyota-cars/urban-cruiser-hyryder-7-seater/
+Toyota Urban Cruiser Taisor Facelift,Toyota,7.25,Petrol,,,,,,Budget,,,,,0,,https://www.carwale.com/toyota-cars/urban-cruiser-taisor-facelift/
+Toyota Urban Cruiser,Toyota,9.02,Petrol,Automatic,1462.0,17.01,5.0,4.2,Mid-Range,Medium Engine,Medium Mileage,6.169630642954856,Very Good,1,11.634746922024625,https://www.carwale.com/toyota-cars/urban-cruiser/
+Toyota Vellfire [2014],Toyota,19.95,Petrol,Automatic,1000.0,,,,Mid-Range,Small Engine,,19.95,,1,,https://www.carwale.com/toyota-cars/vellfire-2014/
+2020 Toyota Vellfire,Toyota,96.55,Hybrid,Automatic,2494.0,16.3,,4.4,Luxury,Large Engine,Medium Mileage,38.712910986367284,Very Good,1,6.535685645549318,https://www.carwale.com/toyota-cars/vellfire-2020-2023/
+Toyota Vellfire,Toyota,120.0,Hybrid,Automatic,2487.0,19.28,7.0,4.9,Luxury,Large Engine,Medium Mileage,48.25090470446321,Excellent,1,7.752312022517089,https://www.carwale.com/toyota-cars/vellfire/
+Toyota Ventury,Toyota,1.0,Petrol,Manual,1000.0,,5.0,,Budget,Small Engine,,1.0,,0,,https://www.carwale.com/toyota-cars/ventury/
+Videos,Toyota,31.99,Hybrid,,,,,,Premium,,,,,0,,https://www.carwale.com/toyota-cars/videos/
+Toyota Yaris,Toyota,8.76,Petrol,Automatic,1496.0,17.11,5.0,4.3,Mid-Range,Medium Engine,Medium Mileage,5.855614973262032,Very Good,1,11.437165775401068,https://www.carwale.com/toyota-cars/yaris/
